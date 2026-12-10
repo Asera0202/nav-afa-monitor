@@ -222,6 +222,36 @@ elakadunk valamelyik részletnél.
   `manageInvoice`-hívás → `queryInvoiceData`-val visszaellenőrzés → párhuzamos
   pilot-teszt egy valós vállalkozáson).
 
+## 7b. A teljes `ManageInvoiceRequest` boríték — két új felismerés
+
+A NAV hivatalos API-mintájából (`sample/API sample/manageInvoice.xml`)
+kiderült két dolog, ami a meglévő (olvasó oldali) `nav-afa-monitor`
+kódunkból **nem volt ismert**:
+
+1. A `software` blokk manageInvoice esetén **két extra mezőt** is
+   tartalmaz a meglévő `buildCommonHeaderXml`-hez képest:
+   `softwareDevCountryCode` (pl. "HU") és `softwareDevTaxNumber`.
+2. Van egy **`exchangeToken` elem közvetlenül a kérés törzsében**
+   (`</software>` után, `<invoiceOperations>` előtt) — ez a nem-manageInvoice
+   lekérdezéseknél (queryInvoiceDigest, queryInvoiceData stb.) NEM jelenik
+   meg így, csak manageInvoice/manageAnnulment esetén.
+
+A teljes boríték felépítése (lényegretörően):
+
+```
+ManageInvoiceRequest
+├── common:header (requestId, timestamp, requestVersion=3.0, headerVersion=1.0)
+├── common:user (login, passwordHash SHA-512, taxNumber, requestSignature SHA3-512)
+├── software (+ softwareDevCountryCode, softwareDevTaxNumber)
+├── exchangeToken
+└── invoiceOperations
+    ├── compressedContent (true/false)
+    └── invoiceOperation[] (index, operation CREATE/MODIFY/STORNO, invoiceData base64, [electronicInvoiceHash])
+```
+
+Ez (és a 3. mérföldkő idáig) a `cegfokusz-szamlazo` repóban implementálva
+és tesztelve: `src/manage-invoice-request.ts`.
+
 ## 8. Nyitott kérdések / következő lépések
 
 1. **Saját NAV-fiókodban ellenőrizni:** a meglévő technikai felhasználód
