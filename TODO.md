@@ -341,7 +341,33 @@
     - SZÉP-kártyás fizetések külön nyilvántartása — ez csak a bankszámla-
       kivonaton látszik, nincs benne sem a pénztárgép-, sem a
       számla-adatokban, tehát ugyanaz a banki integráció kellene hozzá.
-    Egyik sincs még kidolgozva/megbeszélve részletesen a felhasználóval.
+    **Banki (PSD2) integráció kutatása — JÉGRE TÉVE (2026.12.10),** megépítés
+    nélkül, a kutatás eredménye itt marad referenciának:
+    - **Jogi oldal tisztázva** (MNB hivatalos PSD2 GYIK alapján, mnb.hu): nem
+      kell saját AISP-engedély, ha egy már engedélyezett aggregátort
+      (Salt Edge, Enable Banking) használunk, és az adatot a felhasználó által
+      jóváhagyott harmadik félként kapjuk tőlük (az MNB GYIK-je kifejezetten
+      az "pl. egy könyvelőnek" példát hozza erre) — ez nem helyettesíti az
+      ügyvédi megerősítést élesítés előtt.
+    - **Lefedettség:** Enable Banking dokumentációja megerősíti OTP/K&H/
+      Raiffeisen/MBH/Oberbank lefedettségét; Salt Edge-nél a CIB Bank is
+      megerősítve — a Billingo (versenytárs) pontosan ezt használja, CIB-et
+      is elérve rajta keresztül.
+    - **Mit adna ténylegesen:** csak a bankszámla-tranzakciótörténetet
+      (PSD2 Account Information Service hatálya) — ezt automatizálná,
+      folyamatosan, visszamenőleges 6 hónapos korlát nélkül.
+    - **Mit NEM adna:** a kártyaelfogadói (POS/eCommerce) tételes elszámolást
+      jutalékbontással — ez jogilag külön payment service kategória
+      (merchant acquiring), amit egyetlen PSD2-aggregátor sem ad, mert nem
+      a bankszámla-adat része (ezt a CIB saját dokumentációja is külön
+      kezeli: "Analitika"/"Kereskedői kivonat" a Bankszámlakivonattól
+      elkülönítve). Ez marad kézi export a CIB Business Online-ból.
+    - **Döntés (2026.12.10):** mivel a nehezebb/értékesebb fele (kártyás
+      egyeztetés) úgysem oldható meg vele, a könnyebb fele pedig ma is csak
+      pár perces, néhány havonta elvégzendő kézi feladat, a befektetés/
+      haszon arány most nem indokolja a megépítést. Ár sincs publikálva
+      egyik aggregátornál sem (egyedi ajánlatkérés kellene). Újra elővehető,
+      ha ez sok ügyfélnél valódi, visszatérő fájdalomponttá válik.
 17b. ⏸️ NAV-kompatibilis számlázás beépítése (Billingo/Számlázz.hu API) —
     JÉGRE TÉVE (2026.11.20), kutatás megvan, ha később előkerül.
     **Kutatás eredménye:** saját NAV-kompatibilis számlázó motor építése
