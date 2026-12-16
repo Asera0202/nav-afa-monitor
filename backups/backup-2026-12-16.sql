@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict tGcGlAI6ul5jZO4DAJMQ5stN2UOWMqHDMNcFl0EP9BtWetJ2a7ANIdww4v6JUfK
+\restrict acSIb95ET4J2I6diAddFoYf79mMGBYGeHCFFfZNVkCEEj4UpOdUFTWqKhfHH153
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12 (Ubuntu 17.12-1.pgdg26.04+1)
@@ -5947,6 +5947,7 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5393	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-21606	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-02	Komissiózási díj (1000.-)	1	db	1000	1000	0.27	270	1270	\N	\N	2026-11-20 13:53:05.821518+00
 5394	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-21606	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-02	Kivizsír Házi Libazsír 250gr	6	db	461	2766	0.27	747	3513	\N	\N	2026-11-20 13:53:05.821518+00
 5395	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-21606	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-02	PA-ROL fokhagymás tepertő	2	kg	2440.15	4880	0.27	1318	6198	\N	\N	2026-11-20 13:53:05.821518+00
+5698	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	9	Észak-Kelet N.S. Energy Kft.	2026-11-13	SWISS 750ml ISOTONIC "V"  HU CHP	18	db	174.8	3146	0.27	849	3995	\N	\N	2026-11-20 13:53:06.418776+00
 5396	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-21606	5	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-02	PA-ROL tepertő	8	kg	2361.41	18891	0.27	5101	23992	\N	\N	2026-11-20 13:53:05.821518+00
 5397	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-21606	6	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-02	Kivizsír Házi Kacsazsír 250gr	6	db	461	2766	0.27	747	3513	\N	\N	2026-11-20 13:53:05.821518+00
 5398	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-21606	7	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-02	Kp. kerekítés 5- Ft-ra	1	db	-2.47	-2	0	0	-2	\N	\N	2026-11-20 13:53:05.821518+00
@@ -6016,11 +6017,53 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5649	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22166	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-09	PA-ROL tepertő	8	kg	2361.41	18891	0.27	5101	23992	\N	\N	2026-11-20 13:53:06.418776+00
 5650	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22166	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-09	Kp. kerekítés 5- Ft-ra	1	db	1.2	1	0	0	1	\N	\N	2026-11-20 13:53:06.418776+00
 5654	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA4412159	1	GALOVICS-BARKAY BARBARA	2026-11-06	BÜXIRUP 2DL	32	PIECE	800	0	0	0	0	\N	\N	2026-11-20 13:53:06.418776+00
+5699	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	10	Észak-Kelet N.S. Energy Kft.	2026-11-13	SWISS 750ml RELAX ZERO "V" HU CHP	18	db	174.8	3146	0.27	849	3995	\N	\N	2026-11-20 13:53:06.418776+00
+5700	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	11	Észak-Kelet N.S. Energy Kft.	2026-11-13	SWISS 750ml VITAMINS ZERO "V" HU CHP	18	db	174.8	3146	0.27	849	3995	\N	\N	2026-11-20 13:53:06.418776+00
+5701	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	12	Észak-Kelet N.S. Energy Kft.	2026-11-13	XIXO 250ml SD COLA ZERO "V"  HU CHP	24	db	109.45	2627	0.27	708	3335	\N	\N	2026-11-20 13:53:06.418776+00
 5655	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400156/0668/00010	1	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-10	YTONG ELŐFALAZÓ LAP, 68101110	3	PIECE	679	0	0	0	0	\N	\N	2026-11-20 13:53:06.418776+00
+5728	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005978	3	Hangony Hús Kft.	2026-11-16	Hangonyi Csemege kolbász	6.7	kg	2125.98	14244.1	0.27	3845.9	18090	\N	\N	2026-11-20 13:53:06.418776+00
+5760	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	24	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Delma tégelyes szendvics 450g	2	darab	274.8	549.6	0.27	148.39	697.99	\N	\N	2026-11-20 13:53:06.418776+00
+5761	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	25	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Delma tégelyes sós 450g	2	darab	385.04	770.08	0.27	207.92	978	\N	\N	2026-11-20 13:53:06.418776+00
+5774	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	38	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.fodros nagykocka 500g	6	darab	306.3	1837.8	0.27	496.21	2334.01	\N	\N	2026-11-20 13:53:06.418776+00
+5775	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	39	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.orsó 500g	6	darab	306.3	1837.8	0.27	496.21	2334.01	\N	\N	2026-11-20 13:53:06.418776+00
+5776	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	40	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Baron nagylyukú tömbsajt cca.2,2kg	3.194	kilogramm	2312.71	7386.8	0.18	1329.62	8716.42	\N	\N	2026-11-20 13:53:06.418776+00
 5400	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005946	2	Hangony Hús Kft.	2026-11-02	Sütnivaló kolbász	18	kg	1574.8	28346.4	0.27	7653.5	35999.9	\N	\N	2026-11-20 13:53:05.821518+00
 5622	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	24	Kevaimpex Zrt.	2026-11-09	Milka meggyes 100g	3	PIECE	377.173228	1131.52	0.27	305.51	1437.03	\N	\N	2026-11-20 13:53:06.418776+00
-19381	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	10	Fine Sweet Kft	2026-12-07	Horváth 350gr Hólabda	4	DB	974.5763	3898.31	0.18	701.69	4600	\N	\N	2026-12-07 16:44:38.481807+00
+5783	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	47	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát fűszer babérlevél egész 5g	4	darab	85.83	343.32	0.27	92.7	436.02	\N	\N	2026-11-20 13:53:06.418776+00
+5784	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	48	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát fahéj őrölt 20g	3	darab	85.83	257.49	0.27	69.52	327.01	\N	\N	2026-11-20 13:53:06.418776+00
+5787	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	51	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Lucullus kaporlevél szárított 5g	3	darab	98.43	295.29	0.27	79.73	375.02	\N	\N	2026-11-20 13:53:06.418776+00
+5788	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	52	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.szélesmetélt 200g	4	darab	207.874	831.5	0.27	224.5	1056	\N	\N	2026-11-20 13:53:06.418776+00
+5789	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	53	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 8t.gépi csiga 200g	4	darab	287.4	1149.6	0.27	310.39	1459.99	\N	\N	2026-11-20 13:53:06.418776+00
+5790	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	54	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.cérnamet.200g	4	darab	207.874	831.5	0.27	224.5	1056	\N	\N	2026-11-20 13:53:06.418776+00
+5795	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	59	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.szarvacska 500g	5	darab	306.3	1531.5	0.27	413.51	1945.01	\N	\N	2026-11-20 13:53:06.418776+00
+5797	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	61	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.olaszcsavart 500g	5	darab	306.3	1531.5	0.27	413.51	1945.01	\N	\N	2026-11-20 13:53:06.418776+00
+5798	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	62	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.penne 500g	5	darab	306.3	1531.5	0.27	413.51	1945.01	\N	\N	2026-11-20 13:53:06.418776+00
+5801	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	3	Hús Depó	2026-11-19	CSIRKE PARIZSI FUST.IZU 2200g MASTER GOOD	2.2	KILOGRAM	1639	3605.8	0.27	973.57	4579.37	\N	\N	2026-11-20 13:53:06.418776+00
+5805	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	7	Hús Depó	2026-11-19	EXTRA SONKA 5.4kg-os PAPAI HUS	5.4	KILOGRAM	2999	16194.6	0.27	4372.54	20567.14	\N	\N	2026-11-20 13:53:06.418776+00
+5812	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A06600366/5214/00022	1	OBI HUNGARY RETAIL KFT.	2026-11-18	LAM.POS.SZWR 72H	18	PIECE	13775	0	0	0	0	\N	\N	2026-11-20 13:53:06.418776+00
+5813	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A06600366/5214/00022	2	OBI HUNGARY RETAIL KFT.	2026-11-18	Alátétf.Isofoam	1	PIECE	26450	0	0	0	0	\N	\N	2026-11-20 13:53:06.418776+00
+5814	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-445	1	J & E KFT.	2026-11-19	"A" minőségű étkezési tojás L méret	720	PIECE	61.9047619048	44571.43	0.05	2228.57	46800	\N	\N	2026-11-20 13:53:06.418776+00
+5818	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	Komissiózási díj (1.-)	1	db	0.79	1	0.27	0	1	\N	\N	2026-11-20 13:53:06.418776+00
+5819	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	5	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	Krasno Ősi cseh szalonna	6.14	kg	2652.116	16284	0.27	4397	20681	\N	\N	2026-11-20 13:53:06.418776+00
+5820	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	6	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	PA-ROL fűszeres tepertő	8	kg	2440.15	19521	0.27	5271	24792	\N	\N	2026-11-20 13:53:06.418776+00
+5821	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	7	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	Duda löncshús kb. 1400 gr.	2.7	kg	1570.444	4240	0.27	1145	5385	\N	\N	2026-11-20 13:53:06.418776+00
+5822	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	8	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	PA-ROL göngyölt sült hasaszalonna	3.15	kg	2755	8678	0.27	2343	11021	\N	\N	2026-11-20 13:53:06.418776+00
+5823	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	1	ABAÚJTEJ Kft.	2026-11-20	Abaúj ESL tej 2,8% 1/1	20	PIECE	276.22	5248	0.05	262	5510	\N	\N	2026-11-20 13:53:06.418776+00
+5824	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	2	ABAÚJTEJ Kft.	2026-11-20	Abaúj ESL tej 1,5% 1/1	10	PIECE	276.22	2624	0.05	131	2755	\N	\N	2026-11-20 13:53:06.418776+00
+5825	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	3	ABAÚJTEJ Kft.	2026-11-20	Abaúj Kaukázusi kefír dob.450g ZS	10	PIECE	237.56	2257	0.18	407	2664	\N	\N	2026-11-20 13:53:06.418776+00
+5826	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	4	ABAÚJTEJ Kft.	2026-11-20	Abaúj TÚRÓ 450g fzs	2	PIECE	517.06	982	0.18	177	1159	\N	\N	2026-11-20 13:53:06.418776+00
+5827	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	5	ABAÚJTEJ Kft.	2026-11-20	Abaúj Túró 1/4  tasakos	2	PIECE	345.25	656	0.18	118	774	\N	\N	2026-11-20 13:53:06.418776+00
+5828	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	6	ABAÚJTEJ Kft.	2026-11-20	Abaúj Dar.Füst. Gomolya sajt	0.21	KILOGRAM	2757.92	550	0.18	99	649	\N	\N	2026-11-20 13:53:06.418776+00
+5829	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	7	ABAÚJTEJ Kft.	2026-11-20	Abaúj Dar.Füst. Gomolya sajt	0.27	KILOGRAM	2757.92	708	0.18	127	835	\N	\N	2026-11-20 13:53:06.418776+00
+5831	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	9	ABAÚJTEJ Kft.	2026-11-20	Abaúj Dar.Zöldf.Gomolya sajt	0.33	KILOGRAM	2757.92	864	0.18	156	1020	\N	\N	2026-11-20 13:53:06.418776+00
+5833	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	11	ABAÚJTEJ Kft.	2026-11-20	Abaúj Dar.Nat. Gomolya sajt	0.22	KILOGRAM	2757.92	577	0.18	104	681	\N	\N	2026-11-20 13:53:06.418776+00
 5488	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22033	8	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-05	Kp. kerekítés 5- Ft-ra	1	db	0.96	1	0	0	1	\N	\N	2026-11-20 13:53:05.821518+00
+5834	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	12	ABAÚJTEJ Kft.	2026-11-20	Abaúj Tejföl 20% 315g	12	PIECE	319.77	3645	0.18	656	4301	\N	\N	2026-11-20 13:53:06.418776+00
+5836	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049303	1	Hús Depó	2026-11-20	IZES MAJAS 200g KAISER	-10	PIECE	235	-2350	0.27	-634.5	-2984.5	\N	\N	2026-11-20 13:53:06.418776+00
+6553	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227570	1	SZÉKELY ERZSÉBET	2026-11-18	Kocsonya	50	PIECE	1000	50000	0	0	50000	\N	\N	2026-11-21 13:17:02.585149+00
+6567	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	4	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 13	16	darab	50	800	0	0	800	\N	\N	2026-11-21 13:17:02.585149+00
+6569	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	6	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 13	12	darab	50	600	0	0	600	\N	\N	2026-11-21 13:17:02.585149+00
+19381	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	10	Fine Sweet Kft	2026-12-07	Horváth 350gr Hólabda	4	DB	974.5763	3898.31	0.18	701.69	4600	\N	\N	2026-12-07 16:44:38.481807+00
 5525	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26103813	33	Italkereskedő-Ház ZRt. Miskolc	2026-11-06	Márka 2,0l Szőlő DRS	6	PIECE	265.3543	1497.63	0.27	404.36	1901.98	\N	\N	2026-11-20 13:53:05.821518+00
 5531	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26103813	39	Italkereskedő-Ház ZRt. Miskolc	2026-11-06	Mizse Mentes 1,5l DRS	60	PIECE	98.4252	5905.51	0.27	1594.49	7500	\N	\N	2026-11-20 13:53:05.821518+00
 5671	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22469	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	Kométa Útravaló sertés virsli kb.1800gr.	2.12	kg	1416.9	3004	0.27	811	3815	\N	\N	2026-11-20 13:53:06.418776+00
@@ -6028,6 +6071,162 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5663	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400156/0668/00010	9	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-10	ENGEDMÉNY	1	PIECE	-1349	0	0	0	0	\N	\N	2026-11-20 13:53:06.418776+00
 5473	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046893	9	Hús Depó	2026-11-05	E2.LADA	2	PIECE	0.01	0.02	0.27	0.01	0.03	\N	\N	2026-11-20 13:53:05.821518+00
 5664	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400156/0668/00010	10	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-10	ENGEDMÉNY	1	PIECE	-1499	0	0	0	0	\N	\N	2026-11-20 13:53:06.418776+00
+6570	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	7	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Fanta narancs pet sz.üdítő 1,75l DRS	16	darab	487.4	7798.4	0.27	2105.57	9903.97	\N	\N	2026-11-21 13:17:02.585149+00
+6571	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 14	16	darab	50	800	0	0	800	\N	\N	2026-11-21 13:17:02.585149+00
+6572	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Márka kaktusz limonádé pet 2l DRS	12	darab	271.65	3259.8	0.27	880.15	4139.95	\N	\N	2026-11-21 13:17:02.585149+00
+6573	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	10	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 13	12	darab	50	600	0	0	600	\N	\N	2026-11-21 13:17:02.585149+00
+6577	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	14	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 13	12	darab	50	600	0	0	600	\N	\N	2026-11-21 13:17:02.585149+00
+6578	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	15	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Márka cola 2l pet DRS	12	darab	271.65	3259.8	0.27	880.15	4139.95	\N	\N	2026-11-21 13:17:02.585149+00
+6579	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	16	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 13	12	darab	50	600	0	0	600	\N	\N	2026-11-21 13:17:02.585149+00
+6580	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	17	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Kinley tonic zero pet.sz.üdítő 1,5l DRS	8	darab	487.4	3899.2	0.27	1052.78	4951.98	\N	\N	2026-11-21 13:17:02.585149+00
+7362	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Eduscho FAMILY 250g	12	darab	959.84	11518.08	0.27	3109.88	14627.96	\N	\N	2026-11-22 13:08:05.946776+00
+7363	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	10	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöske szirup szamócapet 1l DRS	6	darab	566.14	3396.84	0.27	917.15	4313.99	\N	\N	2026-11-22 13:08:05.946776+00
+7364	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	11	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
+7372	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	19	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
+7373	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	20	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöske szirup cseresznye pet 1l DRS	6	darab	566.14	3396.84	0.27	917.15	4313.99	\N	\N	2026-11-22 13:08:05.946776+00
+7374	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	21	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
+7378	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	25	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát ételecet 20% 1l	6	darab	303.15	1818.9	0.27	491.1	2310	\N	\N	2026-11-22 13:08:05.946776+00
+7379	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	26	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Olympos Citromlé 40% 1l DRS	12	darab	263.78	3165.36	0.27	854.65	4020.01	\N	\N	2026-11-22 13:08:05.946776+00
+7380	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	27	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 06	12	darab	50	600	0	0	600	\N	\N	2026-11-22 13:08:05.946776+00
+7381	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	28	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Sunny étolaj napraforgó 1l	20	darab	594.49	11889.8	0.27	3210.25	15100.05	\N	\N	2026-11-22 13:08:05.946776+00
+7384	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	31	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Laskodi tészta nagykocka 4t.250g	10	darab	329.92	3299.2	0.27	890.78	4189.98	\N	\N	2026-11-22 13:08:05.946776+00
+7385	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	32	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Laskodi tészta cérnametélt 4t.250g	5	darab	306.3	1531.5	0.27	413.51	1945.01	\N	\N	2026-11-22 13:08:05.946776+00
+7388	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	35	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Laskodi 4tojásos rövidcsö 400g	5	darab	392.91	1964.55	0.27	530.43	2494.98	\N	\N	2026-11-22 13:08:05.946776+00
+7389	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	36	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Laskodi kiskocka 8tojásos 200g	5	darab	298.43	1492.15	0.27	402.88	1895.03	\N	\N	2026-11-22 13:08:05.946776+00
+7390	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	37	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Kometa sertésvirsli műbeles vg.	2.106	kilogramm	1463.78	3082.72	0.27	832.33	3915.06	\N	\N	2026-11-22 13:08:05.946776+00
+7391	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	38	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát tészta 4t.szarvacska 500g	4	darab	306.2992	1225.2	0.27	330.8	1556	\N	\N	2026-11-22 13:08:05.946776+00
+7392	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	39	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát tészta 4t.kagyló 500g	4	darab	306.2992	1225.2	0.27	330.8	1556	\N	\N	2026-11-22 13:08:05.946776+00
+7393	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	40	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát tészta 4t.orsó 500g	4	darab	306.2992	1225.2	0.27	330.8	1556	\N	\N	2026-11-22 13:08:05.946776+00
+7394	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	41	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Coffeeta classic kávéfehérítő ut.200g	3	darab	303.15	909.45	0.27	245.55	1155	\N	\N	2026-11-22 13:08:05.946776+00
+7400	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	47	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát tészta 4t.penne 500g	4	darab	306.2992	1225.2	0.27	330.8	1556	\N	\N	2026-11-22 13:08:05.946776+00
+7413	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	60	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Milka csok.bubbly 90g	3	darab	361.42	1084.26	0.27	292.75	1377.01	\N	\N	2026-11-22 13:08:05.946776+00
+7414	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	61	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Milka csok.bubbly white 95g	3	darab	361.42	1084.26	0.27	292.75	1377.01	\N	\N	2026-11-22 13:08:05.946776+00
+5383	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	BTEEA 0157640	1	MARCZIS ATTILA	2026-10-30	Lays 60g	84	PIECE	369	0	0	0	0	\N	\N	2026-11-20 13:53:05.821518+00
+5722	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02400	8	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-14	Vizes zsemle 260 g 5 db	20	cs	245	4900	0.18	882	5782	\N	\N	2026-11-20 13:53:06.418776+00
+7415	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	62	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Kinder Meglepetés 20g	47	darab	298.43	14026.21	0.27	3787.08	17813.29	\N	\N	2026-11-22 13:08:05.946776+00
+8174	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7024096735	4	ÉRV. Zrt.	2026-11-23	Vízmérőn mért ivóvíz fogyasztással arányos díj	0	CUBIC_METER	623	0	0.27	0	0	\N	\N	2026-11-23 15:44:52.334209+00
+8176	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7024096735	6	ÉRV. Zrt.	2026-11-23	Áthárított vízterhelési díj	0	CUBIC_METER	4.28	0	0.27	0	0	\N	\N	2026-11-23 15:44:52.334209+00
+8177	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7024096736	1	ÉRV. Zrt.	2026-11-23	Ivóvíz szolgáltatás  alapdíj*  vagy átalánydíj	2	MONTH	910	1820	0.27	491	2311	\N	\N	2026-11-23 15:44:52.334209+00
+8186	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7024096736	10	ÉRV. Zrt.	2026-11-23	Áthárított vízterhelési díj	-2	CUBIC_METER	4.28	-9	0.27	-2	-11	\N	\N	2026-11-23 15:44:52.334209+00
+8187	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23298	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-23	PA-ROL fokhagymás tepertő	2	kg	2440.15	4880	0.27	1318	6198	\N	\N	2026-11-23 15:44:52.334209+00
+8188	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23298	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-23	PA-ROL tepertő	8	kg	2361.41	18891	0.27	5101	23992	\N	\N	2026-11-23 15:44:52.334209+00
+8192	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23298	6	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-23	Kométa Téli szalámi kis rúd "A" 400gr. egaliz.	4	db	1574.4	6298	0.27	1700	7998	\N	\N	2026-11-23 15:44:52.334209+00
+8193	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23298	7	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-23	Kp. kerekítés 5- Ft-ra	1	db	2.25	2	0	0	2	\N	\N	2026-11-23 15:44:52.334209+00
+8922	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	1	Hangony Hús Kft.	2026-11-23	Májas Hurka	22	kg	1102.36	24251.9	0.27	6548	30799.9	\N	\N	2026-11-24 15:36:25.266604+00
+9657	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	2	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna f.f.vf.	2.12	kilogramm	2125.2	4505.42	0.27	1216.46	5721.89	\N	\N	2026-11-25 15:21:14.845896+00
+9658	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	3	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna paprikás f.f.vf.	1.31	kilogramm	2125.2	2784.01	0.27	751.68	3535.7	\N	\N	2026-11-25 15:21:14.845896+00
+9660	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	5	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna f.f.vf.	1.64	kilogramm	2125.2	3485.33	0.27	941.04	4426.37	\N	\N	2026-11-25 15:21:14.845896+00
+9661	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	6	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna paprikás f.f.vf.	2.33	kilogramm	2125.2	4951.72	0.27	1336.96	6288.68	\N	\N	2026-11-25 15:21:14.845896+00
+9664	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Duda löncshús	1.339	kilogramm	1652.76	2213.05	0.27	597.52	2810.57	\N	\N	2026-11-25 15:21:14.845896+00
+9670	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	15	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kubu Play s.répa-málna-lime 0,4l DRS	12	darab	188.19	2258.28	0.27	609.74	2868.02	\N	\N	2026-11-25 15:21:14.845896+00
+9671	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	16	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Visszaváltási díj DRS 12	12	darab	50	600	0	0	600	\N	\N	2026-11-25 15:21:14.845896+00
+9672	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	17	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Benei nápolyi vaníliás ldg 4kg	4	kilogramm	2361.42	9445.68	0.27	2550.33	11996.01	\N	\N	2026-11-25 15:21:14.845896+00
+9673	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	18	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	7Days croissant midi sárgabarack 60g	20	darab	160.17	3203.4	0.18	576.61	3780.01	\N	\N	2026-11-25 15:21:14.845896+00
+9674	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	19	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	7Days midi croissant pezsgőkrémes 60g	20	darab	160.17	3203.4	0.18	576.61	3780.01	\N	\N	2026-11-25 15:21:14.845896+00
+9675	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	20	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	7Days croissant oreo 60g	20	darab	160.17	3203.4	0.18	576.61	3780.01	\N	\N	2026-11-25 15:21:14.845896+00
+9676	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	21	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	7Days croissant kakaós 60g	30	darab	160.17	4805.1	0.18	864.92	5670.02	\N	\N	2026-11-25 15:21:14.845896+00
+9679	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	24	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Zott protein drink pisztácia 250ml	1	darab	300	300	0.18	54	354	\N	\N	2026-11-25 15:21:14.845896+00
+9680	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	25	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Privát babkonerv vörös kidney 400g/240g	12	darab	311.02	3732.24	0.27	1007.7	4739.94	\N	\N	2026-11-25 15:21:14.845896+00
+9681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	26	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Tauris király szalámi vg.cca.0,6kg	0.654	kilogramm	3227.56	2110.82	0.27	569.92	2680.75	\N	\N	2026-11-25 15:21:14.845896+00
+9682	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	27	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Tauris canada vg.cca.1kg	1.488	kilogramm	2833.86	4216.78	0.27	1138.53	5355.32	\N	\N	2026-11-25 15:21:14.845896+00
+9693	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	38	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Chimax édes-csipős chili szósz 250ml	2	darab	574.02	1148.04	0.27	309.97	1458.01	\N	\N	2026-11-25 15:21:14.845896+00
+9694	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	39	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Chimax csípős chili szósz fokh.250ml	2	darab	731.5	1463	0.27	395.01	1858.01	\N	\N	2026-11-25 15:21:14.845896+00
+5541	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02356	5	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-07	Rétes, meggyes csom. 100 g	9	db	340	3060	0.18	551	3611	\N	\N	2026-11-20 13:53:05.821518+00
+9695	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	40	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kaiser májas pizzás 120g	2	darab	185.83	371.66	0.27	100.35	472.01	\N	\N	2026-11-25 15:21:14.845896+00
+5726	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005978	1	Hangony Hús Kft.	2026-11-16	Májas Hurka	15	kg	1102.36	16535.4	0.27	4464.6	21000	\N	\N	2026-11-20 13:53:06.418776+00
+5802	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	4	Hús Depó	2026-11-19	EGRI  SERTES PARIZSI 2 Kg PASZTORHUS	4	KILOGRAM	1929	7716	0.27	2083.32	9799.32	\N	\N	2026-11-20 13:53:06.418776+00
+9696	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	41	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kaiser májas 120g	3	darab	185.83	557.49	0.27	150.52	708.01	\N	\N	2026-11-25 15:21:14.845896+00
+9698	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	43	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kaiser májas csabai kolbászos 120g	3	darab	156.69	470.07	0.27	126.92	596.99	\N	\N	2026-11-25 15:21:14.845896+00
+9699	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	44	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kaiser májas majorannás 120g	4	darab	185.83	743.32	0.27	200.7	944.02	\N	\N	2026-11-25 15:21:14.845896+00
+9705	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	50	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Orbit drazsé peppermint bottle 64g	1	darab	736.22	736.22	0.27	198.78	935	\N	\N	2026-11-25 15:21:14.845896+00
+9706	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	51	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Delma tégelyes joghurt ízű 450g	2	darab	385.04	770.08	0.27	207.92	978	\N	\N	2026-11-25 15:21:14.845896+00
+9707	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	52	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Delma tégelyes multivitamin 450g	2	darab	385.04	770.08	0.27	207.92	978	\N	\N	2026-11-25 15:21:14.845896+00
+23179	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	1	Hús Depó	2026-12-11	BACON SZELETELT 200g ZADOR HUS  15/#	4	PIECE	635	2540	0.27	685.8	3225.8	\N	\N	2026-12-11 21:45:27.031284+00
+23180	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	2	Hús Depó	2026-12-11	FOKHAGYMAS UTRAVALO SZELET KOMETA	2.25	KILOGRAM	1689	3800.25	0.27	1026.07	4826.32	\N	\N	2026-12-11 21:45:27.031284+00
+9708	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	53	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Delma tégelyes szendvics 450g	2	darab	274.8	549.6	0.27	148.39	697.99	\N	\N	2026-11-25 15:21:14.845896+00
+9709	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	54	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Delma tégelyes vajízű 450g	2	darab	385.04	770.08	0.27	207.92	978	\N	\N	2026-11-25 15:21:14.845896+00
+9710	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	55	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Rama sütőmargarin 250g	3	darab	298.43	895.29	0.27	241.73	1137.02	\N	\N	2026-11-25 15:21:14.845896+00
+9711	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	56	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Royal Hollandia gouda sajt cca.3kg	3.218	kilogramm	1948.31	6269.66	0.18	1128.54	7398.2	\N	\N	2026-11-25 15:21:14.845896+00
+9712	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	57	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Jager sajt hasáb cca.2,5kg	2.484	kilogramm	1686.44	4189.12	0.18	754.04	4943.16	\N	\N	2026-11-25 15:21:14.845896+00
+9713	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	58	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Mecom toast sonkás szelet cca.3,6kg	3.586	kilogramm	1707.87	6124.42	0.27	1653.59	7778.02	\N	\N	2026-11-25 15:21:14.845896+00
+9714	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	59	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Chimax Marha erős chili szósz 0,5l	6	darab	1038.58	6231.48	0.27	1682.5	7913.98	\N	\N	2026-11-25 15:21:14.845896+00
+9715	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	60	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Jager sajt hasáb cca.2,5kg	2.3	kilogramm	1686.44	3878.81	0.18	698.19	4577	\N	\N	2026-11-25 15:21:14.845896+00
+9716	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	61	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Chili marha extr.fokhagymás szósz 500ml	6	darab	1243.31	7459.86	0.27	2014.16	9474.02	\N	\N	2026-11-25 15:21:14.845896+00
+9717	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	62	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Gala Édes csípős chili szósz 655g	4	darab	833.86	3335.44	0.27	900.57	4236.01	\N	\N	2026-11-25 15:21:14.845896+00
+9729	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375388	1	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-11-24	DF KOLBÁSZ	2.1	KILOGRAM	2755.91	5787.41	0.27	1562.6	7350.01	\N	\N	2026-11-25 15:21:14.845896+00
+9730	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375388	2	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-11-24	DV KOLBÁSZ	4.1	KILOGRAM	2755.91	11299.23	0.27	3050.79	14350.02	\N	\N	2026-11-25 15:21:14.845896+00
+10516	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KS-726016S-2026/1015	1	MÁLYI KÖZSÉG ÖNKORMÁNYZATA	2026-11-26	piac helypénz	4	alkalom	2362.204724	9449	0.27	2551	12000	\N	\N	2026-11-26 14:48:08.39464+00
+10517	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Milka csok.bubbly white 95g	30	darab	361.42	10842.6	0.27	2927.5	13770.1	\N	\N	2026-11-26 14:48:08.39464+00
+10520	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	4	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Snickers szelet 50g	100	darab	214.17	21417	0.27	5782.59	27199.59	\N	\N	2026-11-26 14:48:08.39464+00
+10521	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	5	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Sport szelet white 31g	91	darab	121.26	11034.66	0.27	2979.36	14014.02	\N	\N	2026-11-26 14:48:08.39464+00
+10522	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	6	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Bounty szelet tejcsok.57g	102	darab	214.17	21845.34	0.27	5898.24	27743.58	\N	\N	2026-11-26 14:48:08.39464+00
+12138	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	7	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Unicum 0,5 40% DRS	4	PIECE	3936.2205	15744.88	0.27	4251.12	19996	\N	\N	2026-11-28 13:58:03.662701+00
+12139	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	8	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	4	PIECE	50	200	0	0	200	\N	\N	2026-11-28 13:58:03.662701+00
+12140	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	9	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Jim Beam 0,5 40% DRS Bourbon.W.	1	PIECE	4837.7953	4837.8	0.27	1306.2	6144	\N	\N	2026-11-28 13:58:03.662701+00
+12141	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	10	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	1	PIECE	50	50	0	0	50	\N	\N	2026-11-28 13:58:03.662701+00
+5733	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005978	8	Hangony Hús Kft.	2026-11-16	Hangonyi Főtt Füstölt Császárszalonna	2.3	kg	1968.5039	4527.6	0.27	1222.5	5750.1	\N	\N	2026-11-20 13:53:06.418776+00
+12142	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	11	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Jack Daniel&apos;s 0,5l 40% DRS	1	PIECE	5255.1181	5255.12	0.27	1418.88	6674	\N	\N	2026-11-28 13:58:03.662701+00
+12145	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	14	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	1	PIECE	50	50	0	0	50	\N	\N	2026-11-28 13:58:03.662701+00
+12146	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	15	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Zubrowka Biala 0,2l 37,5% DRS 24/#	10	PIECE	952.7559	9527.56	0.27	2572.44	12100	\N	\N	2026-11-28 13:58:03.662701+00
+12147	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	16	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	10	PIECE	50	500	0	0	500	\N	\N	2026-11-28 13:58:03.662701+00
+12148	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	17	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Royal Vodka 0,2L 37,5% 24/#	10	PIECE	952.7559	9527.56	0.27	2572.44	12100	\N	\N	2026-11-28 13:58:03.662701+00
+12149	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	18	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Royal Meggy 0,2l 26% 24/#	5	PIECE	952.7559	4763.78	0.27	1286.22	6050	\N	\N	2026-11-28 13:58:03.662701+00
+12150	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	19	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Royal Sárgabarack 0,2l 26% 24/#	5	PIECE	952.7559	4763.78	0.27	1286.22	6050	\N	\N	2026-11-28 13:58:03.662701+00
+12151	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	20	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Kunság szilva ízű szi. 0,2 33%	5	PIECE	711.0236	3555.12	0.27	959.88	4515	\N	\N	2026-11-28 13:58:03.662701+00
+12165	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23703	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-27	Kp. kerekítés 5- Ft-ra	1	db	-2.4	-2	0	0	-2	\N	\N	2026-11-28 13:58:03.662701+00
+12166	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227571	1	SZÉKELY ERZSÉBET	2026-11-26	kocsnya	40	PIECE	1000	40000	0	0	40000	\N	\N	2026-11-28 13:58:03.662701+00
+12168	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227571	3	SZÉKELY ERZSÉBET	2026-11-26	franciasaláta	5	PIECE	1200	6000	0	0	6000	\N	\N	2026-11-28 13:58:03.662701+00
+12169	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400152/0910/00009	1	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-460	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12170	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400152/0910/00009	2	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-460	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12171	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400152/0910/00009	3	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	KÜLSŐSAROKL355, L201, 39269097	5	PIECE	2299	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12172	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400152/0910/00009	4	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-2299	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12173	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400152/0910/00009	5	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	KÜLSŐSAROKL355, L201, 39269097	1	PIECE	2299	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12174	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400152/0910/00009	6	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	KÜLSŐSAROKL355, L201, 39269097	1	PIECE	2299	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12175	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	1	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	ALUPEX KULCSOS CSATL, 74122000	1	PIECE	999	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12176	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	2	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	MESTER AKRIL TÖMÍTŐ, 32149000	1	PIECE	1299	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12177	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	3	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-5598	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12184	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	10	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	SAROKSZELEP 1/2-1/2", 84818081	1	PIECE	2599	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12190	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	16	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-520	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12192	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	18	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-520	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12193	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	19	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-200	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12194	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	20	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-200	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12198	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0711/00001	1	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	-VISSZAVÁLTÁSI DÍJ, 22021000	1	PIECE	50	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12199	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0711/00001	2	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	*ABT SZERELŐRAGASZTÓ, 35061000	1	PIECE	2199	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12200	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0711/00001	3	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	-VISSZAVÁLTÁSI DÍJ, 22021000	-1	PIECE	50	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12201	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0711/00001	4	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	COCA-COLA ZERO 0,5L, 22021000	1	PIECE	579	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12202	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0711/00001	5	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	KÜLSŐ SAROK VIGO 60, 39269097	4	PIECE	969	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+12203	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0711/00001	6	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	COCA-COLA ZERO 0,5L, 2202100	-1	PIECE	579	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+13927	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	7	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Nat. Gomolya sajt	0.3	KILOGRAM	2757.92	786	0.18	142	928	\N	\N	2026-11-30 16:39:28.761476+00
+19390	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	19	Fine Sweet Kft	2026-12-07	Kézműves Tallér Köményes 2kg	2	DB	6406.7797	12813.56	0.18	2306.44	15120	\N	\N	2026-12-07 16:44:38.481807+00
+19391	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	20	Fine Sweet Kft	2026-12-07	Kézműves Tallér Sajtos 2kg	2	DB	6406.7797	12813.56	0.18	2306.44	15120	\N	\N	2026-12-07 16:44:38.481807+00
+5696	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	7	Észak-Kelet N.S. Energy Kft.	2026-11-13	HELL2 250ml ZERO ZÖLD ALMA "V"  HU CHP	24	db	164.57	3950	0.27	1067	5017	\N	\N	2026-11-20 13:53:06.418776+00
+5804	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	6	Hús Depó	2026-11-19	VIRSLI SERTES VENDEGVARO KOMETA	4.58	KILOGRAM	1429	6544.82	0.27	1767.1	8311.92	\N	\N	2026-11-20 13:53:06.418776+00
+8924	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	3	Hangony Hús Kft.	2026-11-23	Hangonyi Csemege kolbász	10.9	kg	2125.98	23173.2	0.27	6256.8	29430	\N	\N	2026-11-24 15:36:25.266604+00
+8931	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	10	Hangony Hús Kft.	2026-11-23	Hangonyi Cserkészkolbász	2.3	kg	3149.61	7244.1	0.27	1955.9	9200	\N	\N	2026-11-24 15:36:25.266604+00
+8932	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	LAF-2026-372	1	La-Farm Foods Kft.	2026-11-23	Konyhakész baromfi	9.7	KILOGRAM	1904.7619047619	18476.19	0.05	923.81	19400	\N	\N	2026-11-24 15:36:25.266604+00
+8933	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	V/A06600316/5060/00002	1	OBI HUNGARY RETAIL KFT.	2026-11-23	LAM.POS.SZWR 72H	-3	PIECE	13775	0	0	0	0	\N	\N	2026-11-24 15:36:25.266604+00
+9656	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna f.f.vf.	2.49	kilogramm	2125.2	5291.75	0.27	1428.77	6720.52	\N	\N	2026-11-25 15:21:14.845896+00
+9665	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	10	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Duda löncshús	1.347	kilogramm	1652.76	2226.27	0.27	601.09	2827.36	\N	\N	2026-11-25 15:21:14.845896+00
+19392	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	21	Fine Sweet Kft	2026-12-07	Mogyi 300gr. mogyoró sós	2	DB	795.2756	1590.55	0.27	429.45	2020	\N	\N	2026-12-07 16:44:38.481807+00
+19393	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	22	Fine Sweet Kft	2026-12-07	Mogyi 150gr Sósmogyoró	3	DB	464.5669	1393.7	0.27	376.3	1770	\N	\N	2026-12-07 16:44:38.481807+00
+19424	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006036	5	Hangony Hús Kft.	2026-12-07	Hangonyi Főtt Füstölt Császárszalonna	4	kg	1968.5039	7874	0.27	2126	10000	\N	\N	2026-12-07 16:44:38.481807+00
+20377	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	5	MVM Next Energiakereskedelmi Zrt.	2026-12-08	Elosztói forgalmi díj "A1"	980	KWH	20.01	19610	0.27	5295	24905	\N	\N	2026-12-08 16:19:06.215617+00
+20378	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	6	MVM Next Energiakereskedelmi Zrt.	2026-12-08	Elosztói alapdíj "A1"*	1	hó	120.5	121	0.27	33	154	\N	\N	2026-12-08 16:19:06.215617+00
+20380	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	8	MVM Next Energiakereskedelmi Zrt.	2026-12-08	Kapcsolt termelésszerkezet átalakítás	980	KWH	1.45	1421	0	0	1421	\N	\N	2026-12-08 16:19:06.215617+00
+22266	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400015/1558/00003	2	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-09	*FÚRÓSZÁR CSAVAR.KLT., 82079030	1	PIECE	9999	0	0	0	0	\N	\N	2026-12-10 20:39:01.07116+00
+5735	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/111211	2	Kevaimpex Zrt.	2026-11-18	Horváth süti 350-450g	53	PIECE	851.686441	45139.38	0.18	8125.09	53264.47	\N	\N	2026-11-20 13:53:06.418776+00
+5786	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	50	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Lucullus oregáno morzsolt 5g	3	darab	93.7	281.1	0.27	75.9	357	\N	\N	2026-11-20 13:53:06.418776+00
+5796	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	60	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.copfocska 500g	4	darab	306.3	1225.2	0.27	330.8	1556	\N	\N	2026-11-20 13:53:06.418776+00
+5800	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	2	Hús Depó	2026-11-19	BACON SZELETELT 200g ZADOR HUS  15/#	3	PIECE	675	2025	0.27	546.75	2571.75	\N	\N	2026-11-20 13:53:06.418776+00
+6555	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227570	3	SZÉKELY ERZSÉBET	2026-11-18	Francia saláta	5	PIECE	1200	6000	0	0	6000	\N	\N	2026-11-21 13:17:02.585149+00
+6556	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	1	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Fehér kenyér 0,50 kg szeletelt csomagolt	20	db	335	6700	0.18	1206	7906	\N	\N	2026-11-21 13:17:02.585149+00
+6557	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	2	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Fehér kenyér 1 kg szeletelt csomagolt	10	db	590	5900	0.18	1062	6962	\N	\N	2026-11-21 13:17:02.585149+00
+9677	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	22	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Red Bull advent.kalendárium 24x0,25l DRS	1	darab	9921.26	9921.26	0.27	2678.74	12600	\N	\N	2026-11-25 15:21:14.845896+00
+9678	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	23	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Visszaváltási díj DRS 06	24	darab	50	1200	0	0	1200	\N	\N	2026-11-25 15:21:14.845896+00
+13928	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	8	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Nat. Gomolya sajt	0.3	KILOGRAM	2757.92	786	0.18	142	928	\N	\N	2026-11-30 16:39:28.761476+00
+13929	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	9	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Nat. Gomolya sajt	0.36	KILOGRAM	2757.92	943	0.18	170	1113	\N	\N	2026-11-30 16:39:28.761476+00
+13930	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	10	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Nat. Gomolya sajt	0.31	KILOGRAM	2757.92	812	0.18	146	958	\N	\N	2026-11-30 16:39:28.761476+00
+13947	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02509	8	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-30	Vizes zsemle 260 g 5 db	24	cs	245	5880	0.18	1058	6938	\N	\N	2026-11-30 16:39:28.761476+00
 13957	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006018	4	Hangony Hús Kft.	2026-11-30	Csemege Szalonna	21	kg	1299.2126	27283.5	0.27	7366.5	34650	\N	\N	2026-11-30 16:39:28.761476+00
 13958	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006018	5	Hangony Hús Kft.	2026-11-30	Csécsi Szalonna	3.3	kg	1417.3228	4677.2	0.27	1262.8	5940	\N	\N	2026-11-30 16:39:28.761476+00
 15628	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	4	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Privát zöldborsó üveges 660g/440g	8	darab	366.14	2929.12	0.27	790.86	3719.98	\N	\N	2026-12-03 04:41:39.740697+00
@@ -6040,68 +6239,9 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 15656	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	32	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Maggi Finom Fal.tejszínes csirke sz.152g	2	darab	515.75	1031.5	0.27	278.51	1310.01	\N	\N	2026-12-03 04:41:39.740697+00
 15658	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	34	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Visszaváltási díj DRS 14	8	darab	50	400	0	0	400	\N	\N	2026-12-03 04:41:39.740697+00
 15659	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	35	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Coca cola pet 2x1,75l DRS	4	darab	849.61	3398.44	0.27	917.58	4316.02	\N	\N	2026-12-03 04:41:39.740697+00
-15660	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	36	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Visszaváltási díj DRS 13	8	darab	50	400	0	0	400	\N	\N	2026-12-03 04:41:39.740697+00
-15661	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	37	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Pilóta kakaós karika 150g	2	darab	471.65	943.3	0.27	254.69	1197.99	\N	\N	2026-12-03 04:41:39.740697+00
-15662	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	38	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Pilóta vanílás karika ét 150g	2	darab	471.65	943.3	0.27	254.69	1197.99	\N	\N	2026-12-03 04:41:39.740697+00
-15663	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	39	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	CBA Piros Petit Beurre keksz 300g	2	darab	337.8	675.6	0.27	182.41	858.01	\N	\N	2026-12-03 04:41:39.740697+00
-15664	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	40	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Győri Édes mézes 150g	4	darab	243.31	973.24	0.27	262.77	1236.01	\N	\N	2026-12-03 04:41:39.740697+00
-15665	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	41	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Győri Édes keksz duplajó kakaós 150g	2	darab	416.54	833.08	0.27	224.93	1058.01	\N	\N	2026-12-03 04:41:39.740697+00
-15667	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	43	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Oreo keksz vaníliás 154g	4	darab	421.26	1685.04	0.27	454.96	2140	\N	\N	2026-12-03 04:41:39.740697+00
-15668	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	44	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Oreo Hotteok roll karamell vanília 157g	2	darab	416.54	833.08	0.27	224.93	1058.01	\N	\N	2026-12-03 04:41:39.740697+00
-15669	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	45	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Milka cake sensations oreo creme 156g	2	darab	629.13	1258.26	0.27	339.73	1597.99	\N	\N	2026-12-03 04:41:39.740697+00
-15670	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	46	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Milka cake sensation choco 156g	2	darab	629.13	1258.26	0.27	339.73	1597.99	\N	\N	2026-12-03 04:41:39.740697+00
-15671	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	47	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Milka cake choco sticks 112g	2	darab	629.13	1258.26	0.27	339.73	1597.99	\N	\N	2026-12-03 04:41:39.740697+00
-19389	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	18	Fine Sweet Kft	2026-12-07	Kazy 2kg Sajtos rudacskák	3	DB	7305.0847	21915.25	0.18	3944.75	25860	\N	\N	2026-12-07 16:44:38.481807+00
-5383	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	BTEEA 0157640	1	MARCZIS ATTILA	2026-10-30	Lays 60g	84	PIECE	369	0	0	0	0	\N	\N	2026-11-20 13:53:05.821518+00
-5722	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02400	8	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-14	Vizes zsemle 260 g 5 db	20	cs	245	4900	0.18	882	5782	\N	\N	2026-11-20 13:53:06.418776+00
-5541	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02356	5	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-07	Rétes, meggyes csom. 100 g	9	db	340	3060	0.18	551	3611	\N	\N	2026-11-20 13:53:05.821518+00
-5726	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005978	1	Hangony Hús Kft.	2026-11-16	Májas Hurka	15	kg	1102.36	16535.4	0.27	4464.6	21000	\N	\N	2026-11-20 13:53:06.418776+00
-5802	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	4	Hús Depó	2026-11-19	EGRI  SERTES PARIZSI 2 Kg PASZTORHUS	4	KILOGRAM	1929	7716	0.27	2083.32	9799.32	\N	\N	2026-11-20 13:53:06.418776+00
-23179	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	1	Hús Depó	2026-12-11	BACON SZELETELT 200g ZADOR HUS  15/#	4	PIECE	635	2540	0.27	685.8	3225.8	\N	\N	2026-12-11 21:45:27.031284+00
-23180	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	2	Hús Depó	2026-12-11	FOKHAGYMAS UTRAVALO SZELET KOMETA	2.25	KILOGRAM	1689	3800.25	0.27	1026.07	4826.32	\N	\N	2026-12-11 21:45:27.031284+00
-5733	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005978	8	Hangony Hús Kft.	2026-11-16	Hangonyi Főtt Füstölt Császárszalonna	2.3	kg	1968.5039	4527.6	0.27	1222.5	5750.1	\N	\N	2026-11-20 13:53:06.418776+00
-5696	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	7	Észak-Kelet N.S. Energy Kft.	2026-11-13	HELL2 250ml ZERO ZÖLD ALMA "V"  HU CHP	24	db	164.57	3950	0.27	1067	5017	\N	\N	2026-11-20 13:53:06.418776+00
-5804	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	6	Hús Depó	2026-11-19	VIRSLI SERTES VENDEGVARO KOMETA	4.58	KILOGRAM	1429	6544.82	0.27	1767.1	8311.92	\N	\N	2026-11-20 13:53:06.418776+00
-8924	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	3	Hangony Hús Kft.	2026-11-23	Hangonyi Csemege kolbász	10.9	kg	2125.98	23173.2	0.27	6256.8	29430	\N	\N	2026-11-24 15:36:25.266604+00
-8931	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	10	Hangony Hús Kft.	2026-11-23	Hangonyi Cserkészkolbász	2.3	kg	3149.61	7244.1	0.27	1955.9	9200	\N	\N	2026-11-24 15:36:25.266604+00
-8932	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	LAF-2026-372	1	La-Farm Foods Kft.	2026-11-23	Konyhakész baromfi	9.7	KILOGRAM	1904.7619047619	18476.19	0.05	923.81	19400	\N	\N	2026-11-24 15:36:25.266604+00
-8933	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	V/A06600316/5060/00002	1	OBI HUNGARY RETAIL KFT.	2026-11-23	LAM.POS.SZWR 72H	-3	PIECE	13775	0	0	0	0	\N	\N	2026-11-24 15:36:25.266604+00
-9656	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna f.f.vf.	2.49	kilogramm	2125.2	5291.75	0.27	1428.77	6720.52	\N	\N	2026-11-25 15:21:14.845896+00
-9665	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	10	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Duda löncshús	1.347	kilogramm	1652.76	2226.27	0.27	601.09	2827.36	\N	\N	2026-11-25 15:21:14.845896+00
-19390	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	19	Fine Sweet Kft	2026-12-07	Kézműves Tallér Köményes 2kg	2	DB	6406.7797	12813.56	0.18	2306.44	15120	\N	\N	2026-12-07 16:44:38.481807+00
-19391	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	20	Fine Sweet Kft	2026-12-07	Kézműves Tallér Sajtos 2kg	2	DB	6406.7797	12813.56	0.18	2306.44	15120	\N	\N	2026-12-07 16:44:38.481807+00
-19392	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	21	Fine Sweet Kft	2026-12-07	Mogyi 300gr. mogyoró sós	2	DB	795.2756	1590.55	0.27	429.45	2020	\N	\N	2026-12-07 16:44:38.481807+00
-19393	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	22	Fine Sweet Kft	2026-12-07	Mogyi 150gr Sósmogyoró	3	DB	464.5669	1393.7	0.27	376.3	1770	\N	\N	2026-12-07 16:44:38.481807+00
-19424	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006036	5	Hangony Hús Kft.	2026-12-07	Hangonyi Főtt Füstölt Császárszalonna	4	kg	1968.5039	7874	0.27	2126	10000	\N	\N	2026-12-07 16:44:38.481807+00
-20377	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	5	MVM Next Energiakereskedelmi Zrt.	2026-12-08	Elosztói forgalmi díj "A1"	980	KWH	20.01	19610	0.27	5295	24905	\N	\N	2026-12-08 16:19:06.215617+00
-20378	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	6	MVM Next Energiakereskedelmi Zrt.	2026-12-08	Elosztói alapdíj "A1"*	1	hó	120.5	121	0.27	33	154	\N	\N	2026-12-08 16:19:06.215617+00
-20380	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	8	MVM Next Energiakereskedelmi Zrt.	2026-12-08	Kapcsolt termelésszerkezet átalakítás	980	KWH	1.45	1421	0	0	1421	\N	\N	2026-12-08 16:19:06.215617+00
-22266	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400015/1558/00003	2	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-09	*FÚRÓSZÁR CSAVAR.KLT., 82079030	1	PIECE	9999	0	0	0	0	\N	\N	2026-12-10 20:39:01.07116+00
-22267	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400015/1558/00003	3	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-09	KOMBINÁLT FOGÓ 152MM, 82032000	1	PIECE	1799	0	0	0	0	\N	\N	2026-12-10 20:39:01.07116+00
-22268	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400015/1558/00003	4	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-09	MÉRŐSZALAG 5M, 90178010	1	PIECE	999	0	0	0	0	\N	\N	2026-12-10 20:39:01.07116+00
-22269	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400015/1558/00003	5	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-09	+SZERSZÁMOSLÁDA 16", 39269097	1	PIECE	3999	0	0	0	0	\N	\N	2026-12-10 20:39:01.07116+00
-22270	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400015/1558/00003	6	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-09	LAK.KALAPÁCS 300GR, 82052000	1	PIECE	2499	0	0	0	0	\N	\N	2026-12-10 20:39:01.07116+00
-22279	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24637	8	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-10	PA-ROL Pörc (kb. 250gr/db)	1.2	kg	2467.75	2961	0.27	800	3761	\N	\N	2026-12-10 20:39:01.07116+00
-22280	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24637	9	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-10	Kaiser Hungária szalámi eg.300gr.	4	db	1023.2	4093	0.27	1105	5198	\N	\N	2026-12-10 20:39:01.07116+00
-23181	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	3	Hús Depó	2026-12-11	KINGA SAJTOS TAVASZI ROLAD 2kg	2	KILOGRAM	2049	4098	0.27	1106.46	5204.46	\N	\N	2026-12-11 21:45:27.031284+00
-23182	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	4	Hús Depó	2026-12-11	OLASZ  UTRAVALO FELVAGOTT KOMETA	2.25	KILOGRAM	1689	3800.25	0.27	1026.07	4826.32	\N	\N	2026-12-11 21:45:27.031284+00
-23183	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	5	Hús Depó	2026-12-11	VIRSLI SERTES VENDEGVARO KOMETA	2.1	KILOGRAM	1429	3000.9	0.27	810.24	3811.14	\N	\N	2026-12-11 21:45:27.031284+00
-23184	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	6	Hús Depó	2026-12-11	DUDA  LONCS     KB. 1,4KG	1.38	KILOGRAM	1559	2151.42	0.27	580.88	2732.3	\N	\N	2026-12-11 21:45:27.031284+00
-23185	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	7	Hús Depó	2026-12-11	EXTRA KOMETA SONKA 2,7kg KOMETA	5.05	KILOGRAM	2469	12468.45	0.27	3366.48	15834.93	\N	\N	2026-12-11 21:45:27.031284+00
-23186	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	8	Hús Depó	2026-12-11	PIKANS SZALAMI LEDIG MECOM	2.6	KILOGRAM	2559	6653.4	0.27	1796.42	8449.82	\N	\N	2026-12-11 21:45:27.031284+00
-5735	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/111211	2	Kevaimpex Zrt.	2026-11-18	Horváth süti 350-450g	53	PIECE	851.686441	45139.38	0.18	8125.09	53264.47	\N	\N	2026-11-20 13:53:06.418776+00
-5786	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	50	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Lucullus oregáno morzsolt 5g	3	darab	93.7	281.1	0.27	75.9	357	\N	\N	2026-11-20 13:53:06.418776+00
-5796	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	60	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.copfocska 500g	4	darab	306.3	1225.2	0.27	330.8	1556	\N	\N	2026-11-20 13:53:06.418776+00
-5800	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	2	Hús Depó	2026-11-19	BACON SZELETELT 200g ZADOR HUS  15/#	3	PIECE	675	2025	0.27	546.75	2571.75	\N	\N	2026-11-20 13:53:06.418776+00
-6555	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227570	3	SZÉKELY ERZSÉBET	2026-11-18	Francia saláta	5	PIECE	1200	6000	0	0	6000	\N	\N	2026-11-21 13:17:02.585149+00
-6556	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	1	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Fehér kenyér 0,50 kg szeletelt csomagolt	20	db	335	6700	0.18	1206	7906	\N	\N	2026-11-21 13:17:02.585149+00
-6557	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	2	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Fehér kenyér 1 kg szeletelt csomagolt	10	db	590	5900	0.18	1062	6962	\N	\N	2026-11-21 13:17:02.585149+00
-9677	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	22	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Red Bull advent.kalendárium 24x0,25l DRS	1	darab	9921.26	9921.26	0.27	2678.74	12600	\N	\N	2026-11-25 15:21:14.845896+00
-9678	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	23	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Visszaváltási díj DRS 06	24	darab	50	1200	0	0	1200	\N	\N	2026-11-25 15:21:14.845896+00
 5623	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	25	Kevaimpex Zrt.	2026-11-09	Milka Oreo Sandwich  92g	3	PIECE	377.173228	1131.52	0.27	305.51	1437.03	\N	\N	2026-11-20 13:53:06.418776+00
 5624	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	26	Kevaimpex Zrt.	2026-11-09	Milka Oreo tejcs-kekszd.100g	3	PIECE	345.669291	1037.01	0.27	279.99	1317	\N	\N	2026-11-20 13:53:06.418776+00
 5625	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	27	Kevaimpex Zrt.	2026-11-09	Pilóta dellisima 147g	4	PIECE	355.076271	1420.31	0.18	255.65	1675.96	\N	\N	2026-11-20 13:53:06.418776+00
-5626	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	28	Kevaimpex Zrt.	2026-11-09	Pilóta vaniliás karika 150g	2	PIECE	392.913386	785.83	0.27	212.17	998	\N	\N	2026-11-20 13:53:06.418776+00
 5737	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Medve kördobozos sajt natúr 140g	6	darab	456.78	2740.68	0.18	493.32	3234	\N	\N	2026-11-20 13:53:06.418776+00
 5738	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	2	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Medve kördobozos sajt csípőspapr.140g	3	darab	456.78	1370.34	0.18	246.66	1617	\N	\N	2026-11-20 13:53:06.418776+00
 5739	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	3	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Diamant kristálycukor 1kg	10	darab	257.48	2574.8	0.27	695.2	3270	\N	\N	2026-11-20 13:53:06.418776+00
@@ -6115,6 +6255,11 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 12134	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	3	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Royal Vodka 0,5l DRS 37,5% 15/#	4	PIECE	2389.7638	9559.06	0.27	2580.94	12140	\N	\N	2026-11-28 13:58:03.662701+00
 12135	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	4	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	4	PIECE	50	200	0	0	200	\N	\N	2026-11-28 13:58:03.662701+00
 12137	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	6	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	3	PIECE	50	150	0	0	150	\N	\N	2026-11-28 13:58:03.662701+00
+15660	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	36	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Visszaváltási díj DRS 13	8	darab	50	400	0	0	400	\N	\N	2026-12-03 04:41:39.740697+00
+5626	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	28	Kevaimpex Zrt.	2026-11-09	Pilóta vaniliás karika 150g	2	PIECE	392.913386	785.83	0.27	212.17	998	\N	\N	2026-11-20 13:53:06.418776+00
+15661	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	37	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Pilóta kakaós karika 150g	2	darab	471.65	943.3	0.27	254.69	1197.99	\N	\N	2026-12-03 04:41:39.740697+00
+15662	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	38	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Pilóta vanílás karika ét 150g	2	darab	471.65	943.3	0.27	254.69	1197.99	\N	\N	2026-12-03 04:41:39.740697+00
+15663	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	39	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	CBA Piros Petit Beurre keksz 300g	2	darab	337.8	675.6	0.27	182.41	858.01	\N	\N	2026-12-03 04:41:39.740697+00
 5751	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	15	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Vellinger erdélyi szalonna f.f.vf.	1.64	kilogramm	2125.2	3485.33	0.27	941.04	4426.37	\N	\N	2026-11-20 13:53:06.418776+00
 5752	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	16	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Vellinger erdélyi szalonna paprikás f.f.vf.	1.925	kilogramm	2125.2	4091.01	0.27	1104.57	5195.58	\N	\N	2026-11-20 13:53:06.418776+00
 5799	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	1	Hús Depó	2026-11-19	IZES MAJAS 200g KAISER	10	PIECE	235	2350	0.27	634.5	2984.5	\N	\N	2026-11-20 13:53:06.418776+00
@@ -6124,10 +6269,27 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 9691	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	36	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Hellmanns szósz BBQ flakonos 285g	2	darab	589.76	1179.52	0.27	318.47	1497.99	\N	\N	2026-11-25 15:21:14.845896+00
 9692	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	37	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Hellmanns szósz chilis 255g	2	darab	589.76	1179.52	0.27	318.47	1497.99	\N	\N	2026-11-25 15:21:14.845896+00
 9697	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	42	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kaiser májas chilis 120g	4	darab	185.83	743.32	0.27	200.7	944.02	\N	\N	2026-11-25 15:21:14.845896+00
-15620	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	11	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	1,5l Pet Szentkirályi Dús DRS 1/6	12	PIECE	117.3228	1407.87	0.27	380.13	1788	\N	\N	2026-12-03 04:41:39.740697+00
-15621	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	12	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	+  DRS díj PEPSI	12	PIECE	50	600	0	0	600	\N	\N	2026-12-03 04:41:39.740697+00
+15664	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	40	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Győri Édes mézes 150g	4	darab	243.31	973.24	0.27	262.77	1236.01	\N	\N	2026-12-03 04:41:39.740697+00
+15665	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	41	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Győri Édes keksz duplajó kakaós 150g	2	darab	416.54	833.08	0.27	224.93	1058.01	\N	\N	2026-12-03 04:41:39.740697+00
+15667	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	43	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Oreo keksz vaníliás 154g	4	darab	421.26	1685.04	0.27	454.96	2140	\N	\N	2026-12-03 04:41:39.740697+00
+15668	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	44	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Oreo Hotteok roll karamell vanília 157g	2	darab	416.54	833.08	0.27	224.93	1058.01	\N	\N	2026-12-03 04:41:39.740697+00
+15669	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	45	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Milka cake sensations oreo creme 156g	2	darab	629.13	1258.26	0.27	339.73	1597.99	\N	\N	2026-12-03 04:41:39.740697+00
+15670	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	46	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Milka cake sensation choco 156g	2	darab	629.13	1258.26	0.27	339.73	1597.99	\N	\N	2026-12-03 04:41:39.740697+00
+15671	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	47	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Milka cake choco sticks 112g	2	darab	629.13	1258.26	0.27	339.73	1597.99	\N	\N	2026-12-03 04:41:39.740697+00
+18419	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400154/0718/00002	3	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-05	ÁLLVÁNYCSAVAR, 73181100	1	PIECE	1499	0	0	0	0	\N	\N	2026-12-06 14:14:08.547821+00
+18420	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400154/0718/00002	4	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-05	FALHOROG, 73181300	1	PIECE	2299	0	0	0	0	\N	\N	2026-12-06 14:14:08.547821+00
+18421	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400154/0718/00002	5	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-05	FÉMPOLC 5 FAPOLCCAL, 94032080	1	PIECE	15990	0	0	0	0	\N	\N	2026-12-06 14:14:08.547821+00
+19389	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	18	Fine Sweet Kft	2026-12-07	Kazy 2kg Sajtos rudacskák	3	DB	7305.0847	21915.25	0.18	3944.75	25860	\N	\N	2026-12-07 16:44:38.481807+00
+19403	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	7	Kevaimpex Zrt.	2026-12-07	Fekete áfonya ízű teas.dob.1Kg	2	PIECE	1967.716535	3935.43	0.27	1062.57	4998	\N	\N	2026-12-07 16:44:38.481807+00
+19404	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	8	Kevaimpex Zrt.	2026-12-07	Gofri domino 100g	4	PIECE	219.491525	877.97	0.18	158.03	1036	\N	\N	2026-12-07 16:44:38.481807+00
 5815	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	PA-ROL fokhagymás tepertő	2	kg	2440.15	4880	0.27	1318	6198	\N	\N	2026-11-20 13:53:06.418776+00
 5816	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	PA-ROL tepertő	10	kg	2361.41	23614	0.27	6376	29990	\N	\N	2026-11-20 13:53:06.418776+00
+5817	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	Tauris Mediterrán szalámi kb. 950g	1.04	kg	3881.702	4037	0.27	1090	5127	\N	\N	2026-11-20 13:53:06.418776+00
+15620	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	11	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	1,5l Pet Szentkirályi Dús DRS 1/6	12	PIECE	117.3228	1407.87	0.27	380.13	1788	\N	\N	2026-12-03 04:41:39.740697+00
+15621	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	12	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	+  DRS díj PEPSI	12	PIECE	50	600	0	0	600	\N	\N	2026-12-03 04:41:39.740697+00
+15622	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	13	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	Logisztikai díj	1	PIECE	1409.44	1409.44	0.27	380.55	1789.99	\N	\N	2026-12-03 04:41:39.740697+00
+19405	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	9	Kevaimpex Zrt.	2026-12-07	Gofri friss tojásos 125g	4	PIECE	253.389831	1013.56	0.18	182.44	1196	\N	\N	2026-12-07 16:44:38.481807+00
+22267	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400015/1558/00003	3	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-09	KOMBINÁLT FOGÓ 152MM, 82032000	1	PIECE	1799	0	0	0	0	\N	\N	2026-12-10 20:39:01.07116+00
 12182	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	8	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-600	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
 12183	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	9	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	ZUMBA II MOSOGATÓCST, 84818011	1	PIECE	27990	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
 13945	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02509	6	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-30	Rétes, túrós csom. 100 g	21	db	340	7140	0.18	1285	8425	\N	\N	2026-11-30 16:39:28.761476+00
@@ -6137,12 +6299,19 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 15610	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	1	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	Mizse Mentes 1,5l DRS	72	PIECE	98.4252	7086.61	0.27	1913.39	9000	\N	\N	2026-12-03 04:41:39.740697+00
 15611	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	2	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	+ DRS Hulladék gazdálkodási díj	72	PIECE	50	3600	0	0	3600	\N	\N	2026-12-03 04:41:39.740697+00
 15612	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	3	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	Mizse Dús 1,5L DRS	36	PIECE	98.4252	3543.31	0.27	956.69	4500	\N	\N	2026-12-03 04:41:39.740697+00
+22268	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400015/1558/00003	4	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-09	MÉRŐSZALAG 5M, 90178010	1	PIECE	999	0	0	0	0	\N	\N	2026-12-10 20:39:01.07116+00
 15615	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	6	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-03 04:41:39.740697+00
 15616	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	7	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	Naturaqua dús 1,5l DRS	12	PIECE	119.685	1436.22	0.27	387.78	1824	\N	\N	2026-12-03 04:41:39.740697+00
 15617	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	8	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-03 04:41:39.740697+00
 15618	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	9	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	1,5l Pet Szentkirályi Mentes DRS 1/6	12	PIECE	117.3228	1407.87	0.27	380.13	1788	\N	\N	2026-12-03 04:41:39.740697+00
-15622	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	13	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	Logisztikai díj	1	PIECE	1409.44	1409.44	0.27	380.55	1789.99	\N	\N	2026-12-03 04:41:39.740697+00
-5817	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	Tauris Mediterrán szalámi kb. 950g	1.04	kg	3881.702	4037	0.27	1090	5127	\N	\N	2026-11-20 13:53:06.418776+00
+22269	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400015/1558/00003	5	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-09	+SZERSZÁMOSLÁDA 16", 39269097	1	PIECE	3999	0	0	0	0	\N	\N	2026-12-10 20:39:01.07116+00
+22270	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400015/1558/00003	6	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-09	LAK.KALAPÁCS 300GR, 82052000	1	PIECE	2499	0	0	0	0	\N	\N	2026-12-10 20:39:01.07116+00
+22279	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24637	8	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-10	PA-ROL Pörc (kb. 250gr/db)	1.2	kg	2467.75	2961	0.27	800	3761	\N	\N	2026-12-10 20:39:01.07116+00
+23187	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	9	Hús Depó	2026-12-11	PAPRIKAS DIAKCSEMEGE EGESZ MECOM	2.5	KILOGRAM	2559	6397.5	0.27	1727.33	8124.83	\N	\N	2026-12-11 21:45:27.031284+00
+23188	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	10	Hús Depó	2026-12-11	KIRALY SZALAMI TAURIS	0.7	KILOGRAM	3249	2274.3	0.27	614.06	2888.36	\N	\N	2026-12-11 21:45:27.031284+00
+23189	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	11	Hús Depó	2026-12-11	CSIRKEMELL SONKA HERZ	1.54	KILOGRAM	2899	4464.46	0.27	1205.4	5669.86	\N	\N	2026-12-11 21:45:27.031284+00
+23190	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	12	Hús Depó	2026-12-11	CSIRKEMELL  CSEMEGE KINGA  2 kg	2	KILOGRAM	2399	4798	0.27	1295.46	6093.46	\N	\N	2026-12-11 21:45:27.031284+00
+23191	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	13	Hús Depó	2026-12-11	KINGA SZENDVICS SZELET 2kg KINGA	2	KILOGRAM	1879	3758	0.27	1014.66	4772.66	\N	\N	2026-12-11 21:45:27.031284+00
 5832	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	10	ABAÚJTEJ Kft.	2026-11-20	Abaúj Dar.Nat. Gomolya sajt	0.21	KILOGRAM	2757.92	550	0.18	99	649	\N	\N	2026-11-20 13:53:06.418776+00
 5835	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	13	ABAÚJTEJ Kft.	2026-11-20	Abaúj Tejföl 20% 175gr	20	PIECE	196.46	3733	0.18	672	4405	\N	\N	2026-11-20 13:53:06.418776+00
 7382	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	29	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Kinder maxi king T3 105g	2	darab	613.39	1226.78	0.27	331.23	1558.01	\N	\N	2026-11-22 13:08:05.946776+00
@@ -6157,39 +6326,93 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 9702	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	47	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Visszaváltási díj DRS 10	1	darab	50	50	0	0	50	\N	\N	2026-11-25 15:21:14.845896+00
 9703	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	48	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kinder maxi king T3 105g	2	darab	613.39	1226.78	0.27	331.23	1558.01	\N	\N	2026-11-25 15:21:14.845896+00
 9704	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	49	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kinder pingui T4 120g	2	darab	605.08	1210.16	0.18	217.83	1427.99	\N	\N	2026-11-25 15:21:14.845896+00
-23187	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	9	Hús Depó	2026-12-11	PAPRIKAS DIAKCSEMEGE EGESZ MECOM	2.5	KILOGRAM	2559	6397.5	0.27	1727.33	8124.83	\N	\N	2026-12-11 21:45:27.031284+00
-23188	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	10	Hús Depó	2026-12-11	KIRALY SZALAMI TAURIS	0.7	KILOGRAM	3249	2274.3	0.27	614.06	2888.36	\N	\N	2026-12-11 21:45:27.031284+00
-23189	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	11	Hús Depó	2026-12-11	CSIRKEMELL SONKA HERZ	1.54	KILOGRAM	2899	4464.46	0.27	1205.4	5669.86	\N	\N	2026-12-11 21:45:27.031284+00
-23190	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	12	Hús Depó	2026-12-11	CSIRKEMELL  CSEMEGE KINGA  2 kg	2	KILOGRAM	2399	4798	0.27	1295.46	6093.46	\N	\N	2026-12-11 21:45:27.031284+00
-23191	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	13	Hús Depó	2026-12-11	KINGA SZENDVICS SZELET 2kg KINGA	2	KILOGRAM	1879	3758	0.27	1014.66	4772.66	\N	\N	2026-12-11 21:45:27.031284+00
-15632	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Privát tészta 4t.fodros nagykocka 500g	6	darab	329.92	1979.52	0.27	534.47	2513.99	\N	\N	2026-12-03 04:41:39.740697+00
-15633	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Privát prémium hántolt árpa 500g	3	darab	224.41	673.23	0.27	181.77	855	\N	\N	2026-12-03 04:41:39.740697+00
-7399	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	46	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát tészta 4t.rövidcső 500g	4	darab	306.2992	1225.2	0.27	330.8	1556	\N	\N	2026-11-22 13:08:05.946776+00
-8170	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FO09973/2026	1	Parketta Technika Shop Kft.	2026-11-23	K469KO C,8mm Aqua 2,26/cs Atlantic	51.98	m2	3011.14	156519	0.27	42260	198779	\N	\N	2026-11-23 15:44:52.334209+00
-12143	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	12	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	1	PIECE	50	50	0	0	50	\N	\N	2026-11-28 13:58:03.662701+00
-23192	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	14	Hús Depó	2026-12-11	TURISTA  SERTES VCS.MECOM	0.98	KILOGRAM	2079	2037.42	0.27	550.1	2587.52	\N	\N	2026-12-11 21:45:27.031284+00
+22280	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24637	9	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-10	Kaiser Hungária szalámi eg.300gr.	4	db	1023.2	4093	0.27	1105	5198	\N	\N	2026-12-10 20:39:01.07116+00
+23181	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	3	Hús Depó	2026-12-11	KINGA SAJTOS TAVASZI ROLAD 2kg	2	KILOGRAM	2049	4098	0.27	1106.46	5204.46	\N	\N	2026-12-11 21:45:27.031284+00
+23182	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	4	Hús Depó	2026-12-11	OLASZ  UTRAVALO FELVAGOTT KOMETA	2.25	KILOGRAM	1689	3800.25	0.27	1026.07	4826.32	\N	\N	2026-12-11 21:45:27.031284+00
+23183	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	5	Hús Depó	2026-12-11	VIRSLI SERTES VENDEGVARO KOMETA	2.1	KILOGRAM	1429	3000.9	0.27	810.24	3811.14	\N	\N	2026-12-11 21:45:27.031284+00
+23184	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	6	Hús Depó	2026-12-11	DUDA  LONCS     KB. 1,4KG	1.38	KILOGRAM	1559	2151.42	0.27	580.88	2732.3	\N	\N	2026-12-11 21:45:27.031284+00
+23185	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	7	Hús Depó	2026-12-11	EXTRA KOMETA SONKA 2,7kg KOMETA	5.05	KILOGRAM	2469	12468.45	0.27	3366.48	15834.93	\N	\N	2026-12-11 21:45:27.031284+00
+23186	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	8	Hús Depó	2026-12-11	PIKANS SZALAMI LEDIG MECOM	2.6	KILOGRAM	2559	6653.4	0.27	1796.42	8449.82	\N	\N	2026-12-11 21:45:27.031284+00
 23193	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	15	Hús Depó	2026-12-11	E2.LADA	2	PIECE	0.01	0.02	0.27	0.01	0.03	\N	\N	2026-12-11 21:45:27.031284+00
 23194	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	16	Hús Depó	2026-12-11	RAKOMANYKEZELESI DIJ	1	PIECE	315	315	0.27	85.05	400.05	\N	\N	2026-12-11 21:45:27.031284+00
 23195	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	1	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Zubrowka Biala 0,5l DRS 37,5% 15/#	6	PIECE	2259.0551	13147.71	0.27	3549.88	16697.59	\N	\N	2026-12-11 21:45:27.031284+00
 23196	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	2	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	6	PIECE	50	300	0	0	300	\N	\N	2026-12-11 21:45:27.031284+00
 23197	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	3	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Kalinka vodka 0,5 37,5% DRS	4	PIECE	2385.0394	9540.16	0.27	2575.84	12116	\N	\N	2026-12-11 21:45:27.031284+00
+23198	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	4	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	4	PIECE	50	200	0	0	200	\N	\N	2026-12-11 21:45:27.031284+00
+23199	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	5	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Royal Vodka 0,5l DRS 37,5% 15/#	4	PIECE	2389.7638	9272.3	0.27	2503.52	11775.81	\N	\N	2026-12-11 21:45:27.031284+00
+23200	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	6	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	4	PIECE	50	200	0	0	200	\N	\N	2026-12-11 21:45:27.031284+00
+23201	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	7	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Unicum 0,5 40% DRS	2	PIECE	3936.2205	7872.44	0.27	2125.56	9998	\N	\N	2026-12-11 21:45:27.031284+00
+23202	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	8	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	2	PIECE	50	100	0	0	100	\N	\N	2026-12-11 21:45:27.031284+00
+23203	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	9	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Mizse Mentes 1,5l DRS	60	PIECE	98.4252	5905.51	0.27	1594.49	7500	\N	\N	2026-12-11 21:45:27.031284+00
+23204	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	10	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	60	PIECE	50	3000	0	0	3000	\N	\N	2026-12-11 21:45:27.031284+00
+23205	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	11	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Mizse Dús 1,5L DRS	36	PIECE	98.4252	3543.31	0.27	956.69	4500	\N	\N	2026-12-11 21:45:27.031284+00
+23206	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	12	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	36	PIECE	50	1800	0	0	1800	\N	\N	2026-12-11 21:45:27.031284+00
+23207	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	13	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Naturaqua dús 1,5l DRS	12	PIECE	119.685	1436.22	0.27	387.78	1824	\N	\N	2026-12-11 21:45:27.031284+00
+23221	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	27	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Kőbányai 2l Pet DRS	6	PIECE	678.7402	4072.44	0.27	1099.56	5172	\N	\N	2026-12-11 21:45:27.031284+00
+23222	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	28	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	6	PIECE	50	300	0	0	300	\N	\N	2026-12-11 21:45:27.031284+00
+23223	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	29	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Borsodi Sör 0,5l dob. DRS	24	PIECE	274.0157	6576.38	0.27	1775.62	8352	\N	\N	2026-12-11 21:45:27.031284+00
+23224	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	30	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-12-11 21:45:27.031284+00
+23225	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	31	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Kőbányai 0,5 dob DRS	24	PIECE	248.8189	5971.65	0.27	1612.35	7584	\N	\N	2026-12-11 21:45:27.031284+00
+23226	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	32	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-12-11 21:45:27.031284+00
+23227	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	33	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Löwenbrau 0,5l dob. DRS	24	PIECE	257.4803	6179.53	0.27	1668.47	7848	\N	\N	2026-12-11 21:45:27.031284+00
+23228	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	34	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-12-11 21:45:27.031284+00
+23229	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	35	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Rocky Cellar 0,5 dob.DRS	24	PIECE	185.0394	4440.95	0.27	1199.06	5640	\N	\N	2026-12-11 21:45:27.031284+00
+23230	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	36	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-12-11 21:45:27.031284+00
+23240	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	46	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
+23241	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	47	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Márka 2,0l Szőlő DRS	12	PIECE	265.3543	3089.81	0.27	834.25	3924.06	\N	\N	2026-12-11 21:45:27.031284+00
+23242	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	48	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
+23243	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	49	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Coca Creamy Vanilla 1,75 pet DRS 1/8	16	PIECE	484.252	7748.03	0.27	2091.97	9840	\N	\N	2026-12-11 21:45:27.031284+00
+23244	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	50	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	16	PIECE	50	800	0	0	800	\N	\N	2026-12-11 21:45:27.031284+00
+23245	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	51	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Burn 0,25l Can DRS	12	PIECE	214.1732	2192.08	0.27	591.86	2783.94	\N	\N	2026-12-11 21:45:27.031284+00
+23246	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	52	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
+24208	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	1	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Fehér kenyér 0,50 kg szeletelt csomagolt	20	db	335	6700	0.18	1206	7906	\N	\N	2026-12-12 20:29:02.693325+00
+7399	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	46	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát tészta 4t.rövidcső 500g	4	darab	306.2992	1225.2	0.27	330.8	1556	\N	\N	2026-11-22 13:08:05.946776+00
+8170	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FO09973/2026	1	Parketta Technika Shop Kft.	2026-11-23	K469KO C,8mm Aqua 2,26/cs Atlantic	51.98	m2	3011.14	156519	0.27	42260	198779	\N	\N	2026-11-23 15:44:52.334209+00
+12143	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	12	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	1	PIECE	50	50	0	0	50	\N	\N	2026-11-28 13:58:03.662701+00
 12144	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	13	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Jameson ír whisky 0,5 40% DRS 1/12	1	PIECE	4722.0472	4722.05	0.27	1274.95	5997	\N	\N	2026-11-28 13:58:03.662701+00
 12204	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	V/A27400152/0910/00007	1	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	KÜLSŐ SAROK VIGO 60, 39269097	-3	PIECE	969	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
 13921	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	1	ABAÚJTEJ Kft.	2026-11-30	Abaúj ESL tej 2,8% 1/1	10	PIECE	276.22	2624	0.05	131	2755	\N	\N	2026-11-30 16:39:28.761476+00
 13922	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	2	ABAÚJTEJ Kft.	2026-11-30	Abaúj ESL tej 1,5% 1/1	6	PIECE	276.22	1574	0.05	79	1653	\N	\N	2026-11-30 16:39:28.761476+00
 13923	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	3	ABAÚJTEJ Kft.	2026-11-30	Abaúj Tejföl 20% 315g	15	PIECE	319.77	4557	0.18	820	5377	\N	\N	2026-11-30 16:39:28.761476+00
 15613	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	4	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	+ DRS Hulladék gazdálkodási díj	36	PIECE	50	1800	0	0	1800	\N	\N	2026-12-03 04:41:39.740697+00
-15614	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	5	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	Naturaqua Csendes 1,5l DRS	12	PIECE	119.685	1436.22	0.27	387.78	1824	\N	\N	2026-12-03 04:41:39.740697+00
 15619	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	10	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	+  DRS díj PEPSI	12	PIECE	50	600	0	0	600	\N	\N	2026-12-03 04:41:39.740697+00
 15623	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	RKZPL-2026-998	1	Erkazo-Plusz Kft	2026-12-02	Könyvelési díj	1	hó	63000	63000	0.27	17010	0	\N	\N	2026-12-03 04:41:39.740697+00
 15624	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	RKZPL-2026-998	2	Erkazo-Plusz Kft	2026-12-02	Bérszámfejtés	3	fő	5250	15750	0.27	4253	0	\N	\N	2026-12-03 04:41:39.740697+00
+15614	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105523	5	Italkereskedő-Ház ZRt. Miskolc	2026-12-02	Naturaqua Csendes 1,5l DRS	12	PIECE	119.685	1436.22	0.27	387.78	1824	\N	\N	2026-12-03 04:41:39.740697+00
 15625	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Meggle creme patisserie spray 248ml	12	darab	431.36	5176.32	0.18	931.74	6108.06	\N	\N	2026-12-03 04:41:39.740697+00
 15626	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	2	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Privát K.mexikói chilisbab 400g	6	darab	487.4	2924.4	0.27	789.59	3713.99	\N	\N	2026-12-03 04:41:39.740697+00
 15627	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	3	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Privát sárgahüvelyű bab üv.720ml/360g	4	darab	471.65	1886.6	0.27	509.38	2395.98	\N	\N	2026-12-03 04:41:39.740697+00
-23198	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	4	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	4	PIECE	50	200	0	0	200	\N	\N	2026-12-11 21:45:27.031284+00
+15632	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Privát tészta 4t.fodros nagykocka 500g	6	darab	329.92	1979.52	0.27	534.47	2513.99	\N	\N	2026-12-03 04:41:39.740697+00
+15633	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Privát prémium hántolt árpa 500g	3	darab	224.41	673.23	0.27	181.77	855	\N	\N	2026-12-03 04:41:39.740697+00
+23192	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052338	14	Hús Depó	2026-12-11	TURISTA  SERTES VCS.MECOM	0.98	KILOGRAM	2079	2037.42	0.27	550.1	2587.52	\N	\N	2026-12-11 21:45:27.031284+00
 12136	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	5	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Kalinka vodka 0,5 37,5% DRS	3	PIECE	2385.0394	7155.12	0.27	1931.88	9087	\N	\N	2026-11-28 13:58:03.662701+00
 12167	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227571	2	SZÉKELY ERZSÉBET	2026-11-26	burgonyasaláta	5	PIECE	1200	6000	0	0	6000	\N	\N	2026-11-28 13:58:03.662701+00
 15647	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	23	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Győri édes zabfalatok 188g	2	darab	262.99	525.98	0.27	142.01	667.99	\N	\N	2026-12-03 04:41:39.740697+00
+24209	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	2	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Fehér kenyér 1 kg szeletelt csomagolt	10	db	590	5900	0.18	1062	6962	\N	\N	2026-12-12 20:29:02.693325+00
+24210	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	3	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Rétes almás csom. 100 g	5	db	340	1700	0.18	306	2006	\N	\N	2026-12-12 20:29:02.693325+00
+24211	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	4	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Rétes, mákos csom. 100 g	5	db	340	1700	0.18	306	2006	\N	\N	2026-12-12 20:29:02.693325+00
+24212	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	5	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Rétes, meggyes csom. 100 g	5	db	340	1700	0.18	306	2006	\N	\N	2026-12-12 20:29:02.693325+00
+24213	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	6	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Rétes, túrós csom. 100 g	15	db	340	5100	0.18	918	6018	\N	\N	2026-12-12 20:29:02.693325+00
+24214	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	7	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Tejes kifli 5 db/ csomag	20	cs	245	4900	0.18	882	5782	\N	\N	2026-12-12 20:29:02.693325+00
+24215	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	8	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Vizes zsemle 260 g 5 db	20	cs	245	4900	0.18	882	5782	\N	\N	2026-12-12 20:29:02.693325+00
+24216	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375399	1	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-12-08	DF KOLBÁSZ	4	KILOGRAM	2755.91	11023.64	0.27	2976.38	14000.02	\N	\N	2026-12-12 20:29:02.693325+00
+24217	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375399	2	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-12-08	DCS KOLBÁSZ	4.1	KILOGRAM	2755.91	11299.23	0.27	3050.79	14350.02	\N	\N	2026-12-12 20:29:02.693325+00
+24218	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375399	3	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-12-08	DV KOLBÁSZ	4.2	KILOGRAM	2755.91	11574.82	0.27	3125.2	14700.02	\N	\N	2026-12-12 20:29:02.693325+00
+26050	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052569	1	Hús Depó	2026-12-14	EXTRA KOMETA SONKA 2,7kg KOMETA	-5.05	KILOGRAM	2469	-12468.45	0.27	-3366.48	-15834.93	\N	\N	2026-12-14 22:02:23.256924+00
+26052	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-481	1	J & E KFT.	2026-12-14	"A" minőségű étkezési tojás L méret	360	PIECE	61.9047619048	22285.71	0.05	1114.29	23400	\N	\N	2026-12-14 22:02:23.256924+00
+26053	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	1	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Csalamádé 870 ml	30	PIECE	866.14	25984	0.27	7016	0	\N	\N	2026-12-14 22:02:23.256924+00
+26054	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	2	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Ecetes ropogós karfiol 870 ml	30	PIECE	944.88	28346	0.27	7653	0	\N	\N	2026-12-14 22:02:23.256924+00
+26055	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	3	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Ecetes almapaprika 870 ml	20	PIECE	944.88	18898	0.27	5102	0	\N	\N	2026-12-14 22:02:23.256924+00
+26056	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	4	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Töltött almapaprika 870 ml	20	PIECE	1102.36	22047	0.27	5953	0	\N	\N	2026-12-14 22:02:23.256924+00
+26057	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	5	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Vegyes savanyúság 870 ml	25	PIECE	866.14	21654	0.27	5847	0	\N	\N	2026-12-14 22:02:23.256924+00
+26058	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	6	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Csemege uborka 720 ml	10	PIECE	944.88	9449	0.27	2551	0	\N	\N	2026-12-14 22:02:23.256924+00
+26059	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	7	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Sárgabaracklekvár 370 ml	8	PIECE	1181.1	9449	0.27	2551	0	\N	\N	2026-12-14 22:02:23.256924+00
+26060	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	8	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Sárgabaracklekvár 720 ml	3	PIECE	2362.2	7087	0.27	1913	0	\N	\N	2026-12-14 22:02:23.256924+00
+26061	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	9	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Szilvalekvár 370 ml	8	PIECE	1181.1	9449	0.27	2551	0	\N	\N	2026-12-14 22:02:23.256924+00
+26062	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	10	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Szilvalekvár 720 ml	3	PIECE	2362.2	7087	0.27	1913	0	\N	\N	2026-12-14 22:02:23.256924+00
+26063	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	11	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Savanyúkáposzta apró	30	KILOGRAM	708.66	21260	0.27	5740	0	\N	\N	2026-12-14 22:02:23.256924+00
+26064	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	12	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Savanyú Fejeskáposzta	45	KILOGRAM	787.4	35433	0.27	9567	0	\N	\N	2026-12-14 22:02:23.256924+00
+26065	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	13	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Zöldparadicsom 720 ml	10	PIECE	708.66	7087	0.27	1913	0	\N	\N	2026-12-14 22:02:23.256924+00
 5123	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7023930399	1	ÉRV. Zrt.	2026-10-19	250454856 számú vízmérőn mért ivóvíz fogyasztással arányos díj	0	CUBIC_METER	623	0	0.27	0	0	\N	\N	2026-11-20 13:53:05.821518+00
 5124	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7023930399	2	ÉRV. Zrt.	2026-10-19	Elvezetett mennyiséggel arányos szennyvízdíj	0	CUBIC_METER	954	0	0.27	0	0	\N	\N	2026-11-20 13:53:05.821518+00
 5125	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7023930399	3	ÉRV. Zrt.	2026-10-19	Áthárított vízterhelési díj	0	CUBIC_METER	4.28	0	0.27	0	0	\N	\N	2026-11-20 13:53:05.821518+00
@@ -6213,27 +6436,44 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5259	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-20946	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-10-21	Krasno Ősi cseh szalonna	5.88	kg	2791.7	16415	0.27	4432	20847	\N	\N	2026-11-20 13:53:05.821518+00
 5260	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-20946	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-10-21	PA-ROL tepertő	8	kg	2361.41	18891	0.27	5101	23992	\N	\N	2026-11-20 13:53:05.821518+00
 16574	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24146	5	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	PA-ROL fűszeres tepertő	2	kg	2440.15	4880	0.27	1318	6198	\N	\N	2026-12-04 05:47:23.362764+00
+26066	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	14	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	10 % kedvezmény	1	PIECE	-22322	-22322	0.27	-6027	0	\N	\N	2026-12-14 22:02:23.256924+00
+26067	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	1	ABAÚJTEJ Kft.	2026-12-14	Abaúj Tejföl 20% 315g	22	PIECE	319.77	6683	0.18	1203	7886	\N	\N	2026-12-14 22:02:23.256924+00
+26068	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	2	ABAÚJTEJ Kft.	2026-12-14	Abaúj Kefír 175gr	6	PIECE	106.04	604	0.18	108	712	\N	\N	2026-12-14 22:02:23.256924+00
+26069	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	3	ABAÚJTEJ Kft.	2026-12-14	Abaúj Natúr joghurt 150g	6	PIECE	81.37	464	0.18	84	548	\N	\N	2026-12-14 22:02:23.256924+00
+26070	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	4	ABAÚJTEJ Kft.	2026-12-14	Abaúj ESL tej 2,8% 1/1	20	PIECE	276.22	5248	0.05	262	5510	\N	\N	2026-12-14 22:02:23.256924+00
+26071	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	5	ABAÚJTEJ Kft.	2026-12-14	Abaúj Túró 1/4 fzs	3	PIECE	361.7	1031	0.18	185	1216	\N	\N	2026-12-14 22:02:23.256924+00
+26072	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	6	ABAÚJTEJ Kft.	2026-12-14	Abaúj TÚRÓ 450g fzs	3	PIECE	517.06	1473	0.18	265	1738	\N	\N	2026-12-14 22:02:23.256924+00
+26073	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	7	ABAÚJTEJ Kft.	2026-12-14	Abaúj Dar.Füst. Gomolya sajt	0.3	KILOGRAM	2757.92	786	0.18	142	928	\N	\N	2026-12-14 22:02:23.256924+00
+26074	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	8	ABAÚJTEJ Kft.	2026-12-14	Abaúj Dar.Nat. Gomolya sajt	0.27	KILOGRAM	2757.92	708	0.18	127	835	\N	\N	2026-12-14 22:02:23.256924+00
+26075	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	9	ABAÚJTEJ Kft.	2026-12-14	Abaúj Dar.Füst. Gomolya sajt	0.21	KILOGRAM	2757.92	550	0.18	99	649	\N	\N	2026-12-14 22:02:23.256924+00
+26076	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	10	ABAÚJTEJ Kft.	2026-12-14	Abaúj Dar.Zöldf.Gomolya sajt	0.23	KILOGRAM	2757.92	602	0.18	108	710	\N	\N	2026-12-14 22:02:23.256924+00
+26077	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	11	ABAÚJTEJ Kft.	2026-12-14	Abaúj Dar.Zöldf.Gomolya sajt	0.3	KILOGRAM	2757.92	786	0.18	142	928	\N	\N	2026-12-14 22:02:23.256924+00
+26078	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	12	ABAÚJTEJ Kft.	2026-12-14	Abaúj Dar.Nat. Gomolya sajt	0.3	KILOGRAM	2757.92	786	0.18	142	928	\N	\N	2026-12-14 22:02:23.256924+00
+26079	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	13	ABAÚJTEJ Kft.	2026-12-14	Élesztő Budafoki 50g  (50 db)	5	PIECE	99	470	0.27	127	597	\N	\N	2026-12-14 22:02:23.256924+00
+26080	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	14	ABAÚJTEJ Kft.	2026-12-14	Abaúj Tea vaj 10dkg	6	PIECE	245.79	1401	0.18	253	1654	\N	\N	2026-12-14 22:02:23.256924+00
+26084	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	18	ABAÚJTEJ Kft.	2026-12-14	Hajdúsági vajkrém magyaros 200g  ( 12 db )	1	PIECE	463	440	0.18	79	519	\N	\N	2026-12-14 22:02:23.256924+00
+26085	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	19	ABAÚJTEJ Kft.	2026-12-14	Hajdúsági vajkrém natúr 200g  ( 12 db )	1	PIECE	463	440	0.18	79	519	\N	\N	2026-12-14 22:02:23.256924+00
 5261	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-401	1	J & E KFT.	2026-10-22	"A" minőségű étkezési tojás L méret	360	PIECE	61.9047619048	22285.71	0.05	1114.29	23400	\N	\N	2026-11-20 13:53:05.821518+00
+26086	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	20	ABAÚJTEJ Kft.	2026-12-14	Hajdúsági vajkrém natúr 200g  ( 12 db )	1	PIECE	463	440	0.18	79	519	\N	\N	2026-12-14 22:02:23.256924+00
+26087	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Koronás kristálycukor 1kg	10	darab	274.8	2748	0.27	741.96	3489.96	\N	\N	2026-12-14 22:02:23.256924+00
 19360	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504962/2026	6	ABAÚJTEJ Kft.	2026-12-07	Abaúj TÚRÓ 450g fzs	2	PIECE	517.06	982	0.18	177	1159	\N	\N	2026-12-07 16:44:38.481807+00
-26130	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	5	Hangony Hús Kft.	2026-12-14	Füstölt Tarja	3	kg	2204.7244	6614.2	0.27	1785.8	8400	\N	\N	2026-12-14 22:02:23.256924+00
-26131	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	6	Hangony Hús Kft.	2026-12-14	Füstölt darabolt comb	2.8	kg	1889.7638	5291.3	0.27	1428.7	6720	\N	\N	2026-12-14 22:02:23.256924+00
-26132	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	7	Hangony Hús Kft.	2026-12-14	Füstölt Paprikás Szalonna	5.3	kg	1456.69	7720.5	0.27	2084.5	9805	\N	\N	2026-12-14 22:02:23.256924+00
-26133	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	8	Hangony Hús Kft.	2026-12-14	Csemege Szalonna	10.8	kg	1299.2126	14031.5	0.27	3788.5	17820	\N	\N	2026-12-14 22:02:23.256924+00
-26134	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	9	Hangony Hús Kft.	2026-12-14	Parasztmájas	1.6	kg	1574.8	2519.7	0.27	680.3	3200	\N	\N	2026-12-14 22:02:23.256924+00
-26135	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	10	Hangony Hús Kft.	2026-12-14	Füstölt csont nélküli csülök	17.8	kg	1377.9528	24527.6	0.27	6622.5	31150.1	\N	\N	2026-12-14 22:02:23.256924+00
-27076	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1566	1	COMPKERNET KFT.	2026-12-15	bejgli diós-mákos	24	PIECE	1949.1525423729	46779.66	0.18	8420.34	55200	\N	\N	2026-12-16 00:57:56.823119+00
-27077	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1566	2	COMPKERNET KFT.	2026-12-15	bejgli pisztáciás	2	PIECE	2711.8644067797	5423.73	0.18	976.27	6400	\N	\N	2026-12-16 00:57:56.823119+00
-27078	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1567	1	COMPKERNET KFT.	2026-12-15	bejgli diós-mákos	-24	PIECE	1949.1525423729	-46779.66	0.18	-8420.34	-55200	\N	\N	2026-12-16 00:57:56.823119+00
-27079	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1567	2	COMPKERNET KFT.	2026-12-15	bejgli pisztáciás	-2	PIECE	2711.8644067797	-5423.73	0.18	-976.27	-6400	\N	\N	2026-12-16 00:57:56.823119+00
-27080	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1568	1	COMPKERNET KFT.	2026-12-15	bejgli diós-mákos	22	PIECE	1949.1525423729	42881.36	0.18	7718.64	50600	\N	\N	2026-12-16 00:57:56.823119+00
-27081	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1568	2	COMPKERNET KFT.	2026-12-15	bejgli pisztáciás	2	PIECE	2711.8644067797	5423.73	0.18	976.27	6400	\N	\N	2026-12-16 00:57:56.823119+00
-27082	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227572	1	SZÉKELY ERZSÉBET	2026-12-15	kocsonya	50	PIECE	1000	50000	0	0	50000	\N	\N	2026-12-16 00:57:56.823119+00
-27083	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227572	2	SZÉKELY ERZSÉBET	2026-12-15	franciasaláta	10	PIECE	1200	12000	0	0	12000	\N	\N	2026-12-16 00:57:56.823119+00
-27084	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227572	3	SZÉKELY ERZSÉBET	2026-12-15	sertéspörkölt	3	PIECE	2500	7500	0	0	7500	\N	\N	2026-12-16 00:57:56.823119+00
-27085	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227572	4	SZÉKELY ERZSÉBET	2026-12-15	töltött káposzta	4	PIECE	2800	11200	0	0	11200	\N	\N	2026-12-16 00:57:56.823119+00
-11338	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	1	KORCSMÁRSZKI GERGŐ	2026-11-26	Hypo 5l	20	PIECE	1574.8031496063	31496.06	0.27	8503.94	40000	\N	\N	2026-11-27 14:46:37.676312+00
-11339	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	2	KORCSMÁRSZKI GERGŐ	2026-11-26	Domestos	20	PIECE	1574.8031496063	31496.06	0.27	8503.94	40000	\N	\N	2026-11-27 14:46:37.676312+00
-11340	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	3	KORCSMÁRSZKI GERGŐ	2026-11-26	Ultra sol	20	PIECE	1574.8031496063	31496.06	0.27	8503.94	40000	\N	\N	2026-11-27 14:46:37.676312+00
+26088	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	2	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Tena napraforgó étolaj 100% 1l	10	darab	594.49	5944.9	0.27	1605.12	7550.02	\N	\N	2026-12-14 22:02:23.256924+00
+26089	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	3	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Parmen chilipaprika csípős 720ml/340g	4	darab	507.87	2031.48	0.27	548.5	2579.98	\N	\N	2026-12-14 22:02:23.256924+00
+26090	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	4	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Szatmár aranya vitaminsaláta 380g	6	darab	463.78	2782.68	0.27	751.32	3534	\N	\N	2026-12-14 22:02:23.256924+00
+26091	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	5	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Szatmári cseresznyepaprika csípős 720ml/350g	4	darab	665.35	2661.4	0.27	718.58	3379.98	\N	\N	2026-12-14 22:02:23.256924+00
+26092	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	6	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Meggle creme patisserie spray 248ml	8	darab	431.36	3450.88	0.18	621.16	4072.04	\N	\N	2026-12-14 22:02:23.256924+00
+26093	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	7	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Olympos Citromlé 50% 1l DRS	6	darab	366.14	2196.84	0.27	593.15	2789.99	\N	\N	2026-12-14 22:02:23.256924+00
+26094	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Visszaváltási díj DRS 06	6	darab	50	300	0	0	300	\N	\N	2026-12-14 22:02:23.256924+00
+26095	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Privát csemegekuk.szup.édes 340g/285g	9	darab	240.16	2161.44	0.27	583.59	2745.03	\N	\N	2026-12-14 22:02:23.256924+00
+26096	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	10	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Privát Max újrah.ingvállas táska 60x60cm	1	darab	103.94	103.94	0.27	28.06	132	\N	\N	2026-12-14 22:02:23.256924+00
+26097	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	11	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Camping sajt lapka natúr 100g	4	darab	236.44	945.76	0.18	170.24	1116	\N	\N	2026-12-14 22:02:23.256924+00
+26098	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	12	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Camping sajt lapka füstölt 100g	4	darab	236.44	945.76	0.18	170.24	1116	\N	\N	2026-12-14 22:02:23.256924+00
+26099	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	13	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Talléros tömlős sajt natúr 100g	7	darab	151.69	1061.83	0.18	191.13	1252.96	\N	\N	2026-12-14 22:02:23.256924+00
+26100	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	14	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Talléros tömlős sajt sonkás 100g	4	darab	151.69	606.76	0.18	109.22	715.98	\N	\N	2026-12-14 22:02:23.256924+00
+26101	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	15	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Talléros tömlős sajt füstölt 100g	3	darab	151.69	455.07	0.18	81.91	536.98	\N	\N	2026-12-14 22:02:23.256924+00
+26102	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	16	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Privát prémium hántolt árpa 500g	9	darab	224.41	2019.69	0.27	545.32	2565.01	\N	\N	2026-12-14 22:02:23.256924+00
+26103	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	17	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Meggle UHT főzőtejszín 10% 200ml	2	darab	211.02	422.04	0.18	75.97	498.01	\N	\N	2026-12-14 22:02:23.256924+00
+26104	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	18	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Meggle UHT főzőtejszín 10% 500ml	2	darab	465.25	930.5	0.18	167.49	1097.99	\N	\N	2026-12-14 22:02:23.256924+00
 9719	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	64	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Herz csirkemell sonka cca.1,5kg	1.542	kilogramm	2676.38	4126.98	0.27	1114.28	5241.26	\N	\N	2026-11-25 15:21:14.845896+00
 9720	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	65	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kometa sertésvirsli műbeles vg.	2.09	kilogramm	1463.78	3059.3	0.27	826.01	3885.31	\N	\N	2026-11-25 15:21:14.845896+00
 10518	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	2	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Milka csok.epres-joghurtos 100g	66	darab	361.42	23853.72	0.27	6440.5	30294.22	\N	\N	2026-11-26 14:48:08.39464+00
@@ -6248,6 +6488,13 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 22275	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24637	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-10	Komissiózási díj (1.-)	1	db	0.79	1	0.27	0	1	\N	\N	2026-12-10 20:39:01.07116+00
 22276	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24637	5	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-10	Kp. kerekítés 5- Ft-ra	1	db	1.84	2	0	0	2	\N	\N	2026-12-10 20:39:01.07116+00
 22277	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24637	6	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-10	PA-ROL fokhagymás tepertő	2	kg	2440.15	4880	0.27	1318	6198	\N	\N	2026-12-10 20:39:01.07116+00
+26105	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	19	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Vellinger erdélyi szalonna paprikás f.f.vf.	1.915	kilogramm	2125.2	4069.76	0.27	1098.83	5168.59	\N	\N	2026-12-14 22:02:23.256924+00
+26106	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	20	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Vellinger erdélyi szalonna f.f.vf.	1.63	kilogramm	2125.2	3464.08	0.27	935.3	4399.38	\N	\N	2026-12-14 22:02:23.256924+00
+26108	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	22	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Vellinger erdélyi szalonna paprikás f.f.vf.	2.06	kilogramm	2125.2	4377.91	0.27	1182.04	5559.95	\N	\N	2026-12-14 22:02:23.256924+00
+26110	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	2	Kevaimpex Zrt.	2026-12-14	Horváth süti 350-450-500g	7	PIECE	791.338583	5539.37	0.27	1495.63	7035	\N	\N	2026-12-14 22:02:23.256924+00
+11338	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	1	KORCSMÁRSZKI GERGŐ	2026-11-26	Hypo 5l	20	PIECE	1574.8031496063	31496.06	0.27	8503.94	40000	\N	\N	2026-11-27 14:46:37.676312+00
+11339	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	2	KORCSMÁRSZKI GERGŐ	2026-11-26	Domestos	20	PIECE	1574.8031496063	31496.06	0.27	8503.94	40000	\N	\N	2026-11-27 14:46:37.676312+00
+11340	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	3	KORCSMÁRSZKI GERGŐ	2026-11-26	Ultra sol	20	PIECE	1574.8031496063	31496.06	0.27	8503.94	40000	\N	\N	2026-11-27 14:46:37.676312+00
 5377	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504356/2026	1	ABAÚJTEJ Kft.	2026-10-30	Abaúj ESL tej 2,8% 1/1	10	PIECE	276.22	2665	0.05	133	2798	\N	\N	2026-11-20 13:53:05.821518+00
 5378	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504356/2026	2	ABAÚJTEJ Kft.	2026-10-30	Abaúj Dobozos kakaó 450 ml	7	PIECE	188.24	1272	0.18	229	1501	\N	\N	2026-11-20 13:53:05.821518+00
 5379	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504356/2026	3	ABAÚJTEJ Kft.	2026-10-30	Abaúj Tejföl 20% 315g	12	PIECE	319.77	3703	0.18	667	4370	\N	\N	2026-11-20 13:53:05.821518+00
@@ -6261,13 +6508,25 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5771	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	35	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.spagetti 500g	5	darab	306.3	1531.5	0.27	413.51	1945.01	\N	\N	2026-11-20 13:53:06.418776+00
 5772	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	36	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.tarhonya 500g	6	darab	306.3	1837.8	0.27	496.21	2334.01	\N	\N	2026-11-20 13:53:06.418776+00
 5773	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	37	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.rövidcső 500g	6	darab	306.3	1837.8	0.27	496.21	2334.01	\N	\N	2026-11-20 13:53:06.418776+00
+26111	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	3	Kevaimpex Zrt.	2026-12-14	Horváth süti 350-450g	52	PIECE	851.686441	44287.69	0.18	7971.79	52259.48	\N	\N	2026-12-14 22:02:23.256924+00
+26112	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	4	Kevaimpex Zrt.	2026-12-14	Irma fésü                 /50/	1	PIECE	251.181102	251.18	0.27	67.82	319	\N	\N	2026-12-14 22:02:23.256924+00
+26113	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	5	Kevaimpex Zrt.	2026-12-14	Kefe nagy sasson	1	PIECE	392.913386	392.91	0.27	106.09	499	\N	\N	2026-12-14 22:02:23.256924+00
+26114	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	6	Kevaimpex Zrt.	2026-12-14	Melegszendvicskr. Mexicói 290g	6	PIECE	471.653543	2829.92	0.27	764.08	3594	\N	\N	2026-12-14 22:02:23.256924+00
+26115	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	7	Kevaimpex Zrt.	2026-12-14	Melegszendvicskr. Pizzás 290g	6	PIECE	471.653543	2829.92	0.27	764.08	3594	\N	\N	2026-12-14 22:02:23.256924+00
+26116	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	8	Kevaimpex Zrt.	2026-12-14	Melegszendvicskr. Provan.290g	6	PIECE	479.527559	2877.17	0.27	776.83	3654	\N	\N	2026-12-14 22:02:23.256924+00
+26117	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	9	Kevaimpex Zrt.	2026-12-14	Nagy bontó fésü	1	PIECE	259.062992	259.06	0.27	69.95	329.01	\N	\N	2026-12-14 22:02:23.256924+00
+26118	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	10	Kevaimpex Zrt.	2026-12-14	Tis mosogató 1L	1	PIECE	361.417323	361.42	0.27	97.58	459	\N	\N	2026-12-14 22:02:23.256924+00
+26119	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	11	Kevaimpex Zrt.	2026-12-14	Ultra Sol fert.lemoso 500ml	2	PIECE	566.141732	1132.28	0.27	305.72	1438	\N	\N	2026-12-14 22:02:23.256924+00
+26120	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	12	Kevaimpex Zrt.	2026-12-14	Well D.hideg zsírold.hab.750ml	1	PIECE	862.19685	862.2	0.27	232.79	1094.99	\N	\N	2026-12-14 22:02:23.256924+00
+26121	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	PA-ROL tepertő	8	kg	2361.41	18892	0.27	5101	23993	\N	\N	2026-12-14 22:02:23.256924+00
+26122	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	Komissiózási díj (1000.-)	1	db	1000	1000	0.27	270	1270	\N	\N	2026-12-14 22:02:23.256924+00
+26123	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	PA-ROL fűszeres tepertő	6	kg	2440.15	14641	0.27	3953	18594	\N	\N	2026-12-14 22:02:23.256924+00
+26124	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	PA-ROL Füstölt sertés bordaporc kb. 800 gr.	5.31	kg	1399.5	7431	0.27	2006	9437	\N	\N	2026-12-14 22:02:23.256924+00
+26125	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	5	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	Kp. kerekítés 5- Ft-ra	1	db	1.33	1	0	0	1	\N	\N	2026-12-14 22:02:23.256924+00
+26126	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	1	Hangony Hús Kft.	2026-12-14	Májas Hurka	28	kg	1102.36	30866.1	0.27	8333.8	39199.9	\N	\N	2026-12-14 22:02:23.256924+00
 17472	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	4	Észak-Kelet N.S. Energy Kft.	2026-12-04	SWISS 750ml ISOTONIC "V"  HU CHP	12	db	174.8	2098	0.27	566	2664	\N	\N	2026-12-05 14:04:15.509397+00
 17473	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	5	Észak-Kelet N.S. Energy Kft.	2026-12-04	SWISS 750ml RELAX ZERO "V" HU CHP	12	db	174.8	2098	0.27	566	2664	\N	\N	2026-12-05 14:04:15.509397+00
 17474	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	6	Észak-Kelet N.S. Energy Kft.	2026-12-04	SWISS 750ml VITAMINS ZERO "V" HU CHP	12	db	174.8	2098	0.27	566	2664	\N	\N	2026-12-05 14:04:15.509397+00
-17475	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	7	Észak-Kelet N.S. Energy Kft.	2026-12-04	XIXO 1500ml TEA BARACK "V"  HU CHP	6	db	228.35	1370	0.27	370	1740	\N	\N	2026-12-05 14:04:15.509397+00
-17476	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	8	Észak-Kelet N.S. Energy Kft.	2026-12-04	XIXO 1500ml TEA CITROM "V"  HU CHP	6	db	228.35	1370	0.27	370	1740	\N	\N	2026-12-05 14:04:15.509397+00
-17477	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	9	Észak-Kelet N.S. Energy Kft.	2026-12-04	XIXO 1500ml TEA EPER "V"  HU CHP	6	db	228.35	1370	0.27	370	1740	\N	\N	2026-12-05 14:04:15.509397+00
-17478	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	10	Észak-Kelet N.S. Energy Kft.	2026-12-04	XIXO 1500ml TEA FEKETERIBIZLI "V"  HU CHP	6	db	228.35	1370	0.27	370	1740	\N	\N	2026-12-05 14:04:15.509397+00
 5537	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02356	1	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-07	Fehér kenyér 0,50 kg szeletelt csomagolt	20	db	335	6700	0.18	1206	7906	\N	\N	2026-11-20 13:53:05.821518+00
 5538	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02356	2	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-07	Fehér kenyér 1 kg szeletelt csomagolt	10	db	590	5900	0.18	1062	6962	\N	\N	2026-11-20 13:53:05.821518+00
 5539	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02356	3	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-07	Rétes almás csom. 100 g	9	db	340	3060	0.18	551	3611	\N	\N	2026-11-20 13:53:05.821518+00
@@ -6282,9 +6541,15 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5575	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	13	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Sió piros szőlő 20% 1l	4	darab	369.29	1477.16	0.27	398.83	1875.99	\N	\N	2026-11-20 13:53:05.821518+00
 5576	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	14	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Sió rostos meggy-szilva-alma 12% 1l	4	darab	350.39	1401.56	0.27	378.42	1779.98	\N	\N	2026-11-20 13:53:05.821518+00
 5577	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	15	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Roberto kenyér szel.telj.ki.400g	2	darab	482.2	964.4	0.18	173.59	1137.99	\N	\N	2026-11-20 13:53:05.821518+00
+17475	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	7	Észak-Kelet N.S. Energy Kft.	2026-12-04	XIXO 1500ml TEA BARACK "V"  HU CHP	6	db	228.35	1370	0.27	370	1740	\N	\N	2026-12-05 14:04:15.509397+00
+17476	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	8	Észak-Kelet N.S. Energy Kft.	2026-12-04	XIXO 1500ml TEA CITROM "V"  HU CHP	6	db	228.35	1370	0.27	370	1740	\N	\N	2026-12-05 14:04:15.509397+00
+17477	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	9	Észak-Kelet N.S. Energy Kft.	2026-12-04	XIXO 1500ml TEA EPER "V"  HU CHP	6	db	228.35	1370	0.27	370	1740	\N	\N	2026-12-05 14:04:15.509397+00
+17478	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	10	Észak-Kelet N.S. Energy Kft.	2026-12-04	XIXO 1500ml TEA FEKETERIBIZLI "V"  HU CHP	6	db	228.35	1370	0.27	370	1740	\N	\N	2026-12-05 14:04:15.509397+00
 17479	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	11	Észak-Kelet N.S. Energy Kft.	2026-12-04	XIXO 1500ml TEA GDINNYE MÁLNA "V"  HU CHP	6	db	228.35	1370	0.27	370	1740	\N	\N	2026-12-05 14:04:15.509397+00
 17480	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	12	Észak-Kelet N.S. Energy Kft.	2026-12-04	XIXO 1500ml TEA KÖRTE "V"  HU CHP	6	db	228.35	1370	0.27	370	1740	\N	\N	2026-12-05 14:04:15.509397+00
 17483	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	15	Észak-Kelet N.S. Energy Kft.	2026-12-04	XIXO 1500ml TEA SZILVA "V"  HU CHP	6	db	228.35	1370	0.27	370	1740	\N	\N	2026-12-05 14:04:15.509397+00
+26127	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	2	Hangony Hús Kft.	2026-12-14	Sütnivaló kolbász	20	kg	1574.8	31496	0.27	8503.9	39999.9	\N	\N	2026-12-14 22:02:23.256924+00
+26128	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	3	Hangony Hús Kft.	2026-12-14	Hangonyi Főtt Füstölt Császárszalonna	5.5	kg	1968.5039	10826.8	0.27	2923.2	13750	\N	\N	2026-12-14 22:02:23.256924+00
 5408	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-117	1	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-11-03	Csalamádé 870 ml	40	PIECE	866.14	34646	0.27	9354	0	\N	\N	2026-11-20 13:53:05.821518+00
 5409	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-117	2	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-11-03	Ecetes, ropogós karfiol 870 ml	30	PIECE	944.88	28346	0.27	7653	0	\N	\N	2026-11-20 13:53:05.821518+00
 5410	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-117	3	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-11-03	Ecetes Almapaprika csemege 870 ml	10	PIECE	944.88	9449	0.27	2551	0	\N	\N	2026-11-20 13:53:05.821518+00
@@ -6333,6 +6598,11 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5465	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046893	1	Hús Depó	2026-11-05	EGRI  SERTES PARIZSI 2 Kg PASZTORHUS	6	KILOGRAM	1899	11394	0.27	3076.38	14470.38	\N	\N	2026-11-20 13:53:05.821518+00
 5466	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046893	2	Hús Depó	2026-11-05	OLASZ  UTRAVALO FELVAGOTT KOMETA	2.25	KILOGRAM	1689	3800.25	0.27	1026.07	4826.32	\N	\N	2026-11-20 13:53:05.821518+00
 5467	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046893	3	Hús Depó	2026-11-05	VIRSLI SERTES VENDEGVARO KOMETA	2.18	KILOGRAM	1429	3115.22	0.27	841.11	3956.33	\N	\N	2026-11-20 13:53:05.821518+00
+26129	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	4	Hangony Hús Kft.	2026-12-14	Főtt Fűszeres Fej	2.4	kg	708.66	1700.8	0.27	459.2	2160	\N	\N	2026-12-14 22:02:23.256924+00
+26130	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	5	Hangony Hús Kft.	2026-12-14	Füstölt Tarja	3	kg	2204.7244	6614.2	0.27	1785.8	8400	\N	\N	2026-12-14 22:02:23.256924+00
+26131	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	6	Hangony Hús Kft.	2026-12-14	Füstölt darabolt comb	2.8	kg	1889.7638	5291.3	0.27	1428.7	6720	\N	\N	2026-12-14 22:02:23.256924+00
+26132	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	7	Hangony Hús Kft.	2026-12-14	Füstölt Paprikás Szalonna	5.3	kg	1456.69	7720.5	0.27	2084.5	9805	\N	\N	2026-12-14 22:02:23.256924+00
+26133	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	8	Hangony Hús Kft.	2026-12-14	Csemege Szalonna	10.8	kg	1299.2126	14031.5	0.27	3788.5	17820	\N	\N	2026-12-14 22:02:23.256924+00
 5450	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504428/2026	7	ABAÚJTEJ Kft.	2026-11-03	Abaúj TÚRÓ 450g fzs	2	PIECE	517.06	982	0.18	177	1159	\N	\N	2026-11-20 13:53:05.821518+00
 5451	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504428/2026	8	ABAÚJTEJ Kft.	2026-11-03	Delma joghurtos 450g /12/	1	PIECE	410.4	389	0.27	105	494	\N	\N	2026-11-20 13:53:05.821518+00
 5452	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504428/2026	9	ABAÚJTEJ Kft.	2026-11-03	Delma multivitaminos 450g /12/	1	PIECE	410.4	389	0.27	105	494	\N	\N	2026-11-20 13:53:05.821518+00
@@ -6346,9 +6616,20 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5460	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504428/2026	17	ABAÚJTEJ Kft.	2026-11-03	Edami sajt 1 kg	2	KILOGRAM	2139.83	4066	0.18	731	4797	\N	\N	2026-11-20 13:53:05.821518+00
 5461	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504428/2026	18	ABAÚJTEJ Kft.	2026-11-03	Tömbsajt Crown 1kg	2	KILOGRAM	2139.83	4066	0.18	731	4797	\N	\N	2026-11-20 13:53:05.821518+00
 5462	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504428/2026	19	ABAÚJTEJ Kft.	2026-11-03	Kerekítési különbözet	1	-	-2	-2	0	0	-2	\N	\N	2026-11-20 13:53:05.821518+00
+26134	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	9	Hangony Hús Kft.	2026-12-14	Parasztmájas	1.6	kg	1574.8	2519.7	0.27	680.3	3200	\N	\N	2026-12-14 22:02:23.256924+00
+26135	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	10	Hangony Hús Kft.	2026-12-14	Füstölt csont nélküli csülök	17.8	kg	1377.9528	24527.6	0.27	6622.5	31150.1	\N	\N	2026-12-14 22:02:23.256924+00
+27076	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1566	1	COMPKERNET KFT.	2026-12-15	bejgli diós-mákos	24	PIECE	1949.1525423729	46779.66	0.18	8420.34	55200	\N	\N	2026-12-16 00:57:56.823119+00
+27077	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1566	2	COMPKERNET KFT.	2026-12-15	bejgli pisztáciás	2	PIECE	2711.8644067797	5423.73	0.18	976.27	6400	\N	\N	2026-12-16 00:57:56.823119+00
+27078	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1567	1	COMPKERNET KFT.	2026-12-15	bejgli diós-mákos	-24	PIECE	1949.1525423729	-46779.66	0.18	-8420.34	-55200	\N	\N	2026-12-16 00:57:56.823119+00
+27079	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1567	2	COMPKERNET KFT.	2026-12-15	bejgli pisztáciás	-2	PIECE	2711.8644067797	-5423.73	0.18	-976.27	-6400	\N	\N	2026-12-16 00:57:56.823119+00
+27080	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1568	1	COMPKERNET KFT.	2026-12-15	bejgli diós-mákos	22	PIECE	1949.1525423729	42881.36	0.18	7718.64	50600	\N	\N	2026-12-16 00:57:56.823119+00
+27081	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1568	2	COMPKERNET KFT.	2026-12-15	bejgli pisztáciás	2	PIECE	2711.8644067797	5423.73	0.18	976.27	6400	\N	\N	2026-12-16 00:57:56.823119+00
 5468	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046893	4	Hús Depó	2026-11-05	EXTRA SONKA 5.4kg-os PAPAI HUS	5.4	KILOGRAM	2999	16194.6	0.27	4372.54	20567.14	\N	\N	2026-11-20 13:53:05.821518+00
+27082	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227572	1	SZÉKELY ERZSÉBET	2026-12-15	kocsonya	50	PIECE	1000	50000	0	0	50000	\N	\N	2026-12-16 00:57:56.823119+00
+27083	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227572	2	SZÉKELY ERZSÉBET	2026-12-15	franciasaláta	10	PIECE	1200	12000	0	0	12000	\N	\N	2026-12-16 00:57:56.823119+00
+27084	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227572	3	SZÉKELY ERZSÉBET	2026-12-15	sertéspörkölt	3	PIECE	2500	7500	0	0	7500	\N	\N	2026-12-16 00:57:56.823119+00
+27085	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227572	4	SZÉKELY ERZSÉBET	2026-12-15	töltött káposzta	4	PIECE	2800	11200	0	0	11200	\N	\N	2026-12-16 00:57:56.823119+00
 5469	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046893	5	Hús Depó	2026-11-05	CANADA TAURIS	1.65	KILOGRAM	2899	4783.35	0.27	1291.5	6074.85	\N	\N	2026-11-20 13:53:05.821518+00
-5482	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22033	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-05	PA-ROL fűszeres tepertő	8	kg	2440.15	19521	0.27	5271	24792	\N	\N	2026-11-20 13:53:05.821518+00
 15672	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	48	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Detki háztartási keksz 200g	4	darab	206.3	825.2	0.27	222.8	1048	\N	\N	2026-12-03 04:41:39.740697+00
 16572	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24146	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	Komissiózási díj (1.-)	1	db	0.79	1	0.27	0	1	\N	\N	2026-12-04 05:47:23.362764+00
 16573	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24146	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	Krasno Ősi cseh szalonna	4.9	kg	2652.114	12995	0.27	3509	16504	\N	\N	2026-12-04 05:47:23.362764+00
@@ -6365,9 +6646,7 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 17488	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-466	1	J & E KFT.	2026-12-04	"A" minőségű étkezési tojás L méret	360	PIECE	61.9047619048	22285.71	0.05	1114.29	23400	\N	\N	2026-12-05 14:04:15.509397+00
 18417	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400154/0718/00002	1	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-05	BEFÚRHATÓ AJTÓPÁNT, 83024190	3	PIECE	1999	0	0	0	0	\N	\N	2026-12-06 14:14:08.547821+00
 18418	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400154/0718/00002	2	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-05	BEFÚRHATÓ AJTÓPÁNT, 83024190	1	PIECE	1999	0	0	0	0	\N	\N	2026-12-06 14:14:08.547821+00
-18419	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400154/0718/00002	3	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-05	ÁLLVÁNYCSAVAR, 73181100	1	PIECE	1499	0	0	0	0	\N	\N	2026-12-06 14:14:08.547821+00
-18420	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400154/0718/00002	4	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-05	FALHOROG, 73181300	1	PIECE	2299	0	0	0	0	\N	\N	2026-12-06 14:14:08.547821+00
-18421	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400154/0718/00002	5	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-12-05	FÉMPOLC 5 FAPOLCCAL, 94032080	1	PIECE	15990	0	0	0	0	\N	\N	2026-12-06 14:14:08.547821+00
+5482	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22033	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-05	PA-ROL fűszeres tepertő	8	kg	2440.15	19521	0.27	5271	24792	\N	\N	2026-11-20 13:53:05.821518+00
 5524	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26103813	32	Italkereskedő-Ház ZRt. Miskolc	2026-11-06	+ DRS Hulladék gazdálkodási díj	6	PIECE	50	300	0	0	300	\N	\N	2026-11-20 13:53:05.821518+00
 5670	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0697/00032	1	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-11	KERACOLOR FUGÁZÓ 5KG, 38245090	2	PIECE	6899	0	0	0	0	\N	\N	2026-11-20 13:53:06.418776+00
 5672	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22470	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	Cimbalak király szalámi	0.59	kg	3721.153	2195	0.27	593	2788	\N	\N	2026-11-20 13:53:06.418776+00
@@ -6381,17 +6660,12 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5665	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400156/0668/00010	11	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-10	# BAUMIT FAL. HABARCS, 38245090	1	PIECE	3499	0	0	0	0	\N	\N	2026-11-20 13:53:06.418776+00
 5669	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375379	3	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-11-10	DV KOLBÁSZ	2.1	KILOGRAM	2755.91	5787.41	0.27	1562.6	7350.01	\N	\N	2026-11-20 13:53:06.418776+00
 5673	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22470	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	Kinga formázott pulyka sonka kb. 2000 gr.	4.55	kg	2345.075	10670	0.27	2881	13551	\N	\N	2026-11-20 13:53:06.418776+00
-5736	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/111211	3	Kevaimpex Zrt.	2026-11-18	Vegyes édes teasütemény 900g	3	PIECE	1539.370079	4618.11	0.27	1246.89	5865	\N	\N	2026-11-20 13:53:06.418776+00
 5618	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	20	Kevaimpex Zrt.	2026-11-09	Milka Caramel 100g	3	PIECE	381.889764	1145.67	0.27	309.33	1455	\N	\N	2026-11-20 13:53:06.418776+00
+5736	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/111211	3	Kevaimpex Zrt.	2026-11-18	Vegyes édes teasütemény 900g	3	PIECE	1539.370079	4618.11	0.27	1246.89	5865	\N	\N	2026-11-20 13:53:06.418776+00
 5740	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	4	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát finomliszt 1kg	10	darab	153.54	1535.4	0.27	414.56	1949.96	\N	\N	2026-11-20 13:53:06.418776+00
 5741	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	5	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát ételecet 20% 1l	4	darab	303.15	1212.6	0.27	327.4	1540	\N	\N	2026-11-20 13:53:06.418776+00
 5806	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	8	Hús Depó	2026-11-19	TOAST   SONKAS SZELET EGESZ MECOM	3.66	KILOGRAM	1359	4973.94	0.27	1342.96	6316.9	\N	\N	2026-11-20 13:53:06.418776+00
 5810	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	12	Hús Depó	2026-11-19	E2.LADA	2	PIECE	0.01	0.02	0.27	0.01	0.03	\N	\N	2026-11-20 13:53:06.418776+00
-19398	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	2	Kevaimpex Zrt.	2026-12-07	Coala papírzs.90-100db Tutti F	3	PIECE	180.307087	540.92	0.27	146.05	686.97	\N	\N	2026-12-07 16:44:38.481807+00
-19399	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	3	Kevaimpex Zrt.	2026-12-07	Erdélyi édes-vegy.teasüt.400gr	2	PIECE	904.716535	1809.43	0.27	488.55	2297.98	\N	\N	2026-12-07 16:44:38.481807+00
-19400	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	4	Kevaimpex Zrt.	2026-12-07	Erdélyi sós-vegy.teasüt. 400gr	3	PIECE	804.237288	2412.71	0.18	434.29	2847	\N	\N	2026-12-07 16:44:38.481807+00
-19401	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	5	Kevaimpex Zrt.	2026-12-07	Erdélyi süti csillag 400g	1	PIECE	904.716535	904.72	0.27	244.27	1148.99	\N	\N	2026-12-07 16:44:38.481807+00
-19402	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	6	Kevaimpex Zrt.	2026-12-07	Erdélyi süti zserbó-linz. 400g	2	PIECE	904.716535	1809.43	0.27	488.55	2297.98	\N	\N	2026-12-07 16:44:38.481807+00
 5593	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26004837	3	Fine Sweet Kft	2026-11-09	Nyirségi sós rúd 2kg	2	DB	5847.4576	11694.92	0.18	2105.08	13800	\N	\N	2026-11-20 13:53:06.418776+00
 5594	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26004837	4	Fine Sweet Kft	2026-11-09	Kazy 2kg Sós vegyes teasüti	1	DB	7372.8814	7372.88	0.18	1327.12	8700	\N	\N	2026-11-20 13:53:06.418776+00
 5595	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26004837	5	Fine Sweet Kft	2026-11-09	Nyírségi vegyes linzer 1000gr.	5	DB	2559.322	12796.61	0.18	2303.39	15100	\N	\N	2026-11-20 13:53:06.418776+00
@@ -6399,40 +6673,42 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5597	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26004837	7	Fine Sweet Kft	2026-11-09	Vinove VillBEAR autó illatosító	1	DB	984.252	984.25	0.27	265.75	1250	\N	\N	2026-11-20 13:53:06.418776+00
 5676	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22470	5	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	Kivizsír Házi Libazsír 250gr	4	db	461	1844	0.27	498	2342	\N	\N	2026-11-20 13:53:06.418776+00
 6581	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	18	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 14	8	darab	50	400	0	0	400	\N	\N	2026-11-21 13:17:02.585149+00
+5598	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26004837	8	Fine Sweet Kft	2026-11-09	VIP autó és lakás illatosító, parfüm illattal	1	DB	629.1339	629.13	0.27	169.87	799	\N	\N	2026-11-20 13:53:06.418776+00
 6582	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	19	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Coca cola pet széns.üdítő 1,75l DRS	16	darab	487.4	7798.4	0.27	2105.57	9903.97	\N	\N	2026-11-21 13:17:02.585149+00
 6583	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	20	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 14	16	darab	50	800	0	0	800	\N	\N	2026-11-21 13:17:02.585149+00
 6584	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	21	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Coca-cola creamy vanilla 1,75l DRS	16	darab	487.4	7798.4	0.27	2105.57	9903.97	\N	\N	2026-11-21 13:17:02.585149+00
-19403	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	7	Kevaimpex Zrt.	2026-12-07	Fekete áfonya ízű teas.dob.1Kg	2	PIECE	1967.716535	3935.43	0.27	1062.57	4998	\N	\N	2026-12-07 16:44:38.481807+00
-5598	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26004837	8	Fine Sweet Kft	2026-11-09	VIP autó és lakás illatosító, parfüm illattal	1	DB	629.1339	629.13	0.27	169.87	799	\N	\N	2026-11-20 13:53:06.418776+00
 5599	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	1	Kevaimpex Zrt.	2026-11-09	Detki házt. keksz 200g	3	PIECE	192.913386	578.74	0.27	156.26	735	\N	\N	2026-11-20 13:53:06.418776+00
 6585	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	22	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 14	16	darab	50	800	0	0	800	\N	\N	2026-11-21 13:17:02.585149+00
 6588	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	25	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Fanta alma-cseresznye 1,75l DRS	1	darab	487.4	487.4	0.27	131.6	619	\N	\N	2026-11-21 13:17:02.585149+00
 7371	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	18	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöske szirup vadmálna pet 1l DRS	6	darab	566.14	3396.84	0.27	917.15	4313.99	\N	\N	2026-11-22 13:08:05.946776+00
-19404	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	8	Kevaimpex Zrt.	2026-12-07	Gofri domino 100g	4	PIECE	219.491525	877.97	0.18	158.03	1036	\N	\N	2026-12-07 16:44:38.481807+00
-19405	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	9	Kevaimpex Zrt.	2026-12-07	Gofri friss tojásos 125g	4	PIECE	253.389831	1013.56	0.18	182.44	1196	\N	\N	2026-12-07 16:44:38.481807+00
-6586	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	23	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Kinley gyömbér rozma.pet sz.üd.1,5l DRS	8	darab	487.4	3899.2	0.27	1052.78	4951.98	\N	\N	2026-11-21 13:17:02.585149+00
-6587	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	24	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 14	8	darab	50	400	0	0	400	\N	\N	2026-11-21 13:17:02.585149+00
-7375	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	22	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Mokate inst.kávé 3in1 XXL 24x17g	6	darab	786.61	4719.66	0.27	1274.31	5993.97	\N	\N	2026-11-22 13:08:05.946776+00
-7376	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	23	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Meggle creme patisserie spray 248ml	24	darab	431.36	10352.64	0.18	1863.48	12216.12	\N	\N	2026-11-22 13:08:05.946776+00
-7377	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	24	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát ételecet 10% 1l	6	darab	243.31	1459.86	0.27	394.16	1854.02	\N	\N	2026-11-22 13:08:05.946776+00
+19398	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	2	Kevaimpex Zrt.	2026-12-07	Coala papírzs.90-100db Tutti F	3	PIECE	180.307087	540.92	0.27	146.05	686.97	\N	\N	2026-12-07 16:44:38.481807+00
+19399	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	3	Kevaimpex Zrt.	2026-12-07	Erdélyi édes-vegy.teasüt.400gr	2	PIECE	904.716535	1809.43	0.27	488.55	2297.98	\N	\N	2026-12-07 16:44:38.481807+00
+19400	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	4	Kevaimpex Zrt.	2026-12-07	Erdélyi sós-vegy.teasüt. 400gr	3	PIECE	804.237288	2412.71	0.18	434.29	2847	\N	\N	2026-12-07 16:44:38.481807+00
+19401	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	5	Kevaimpex Zrt.	2026-12-07	Erdélyi süti csillag 400g	1	PIECE	904.716535	904.72	0.27	244.27	1148.99	\N	\N	2026-12-07 16:44:38.481807+00
+19402	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	6	Kevaimpex Zrt.	2026-12-07	Erdélyi süti zserbó-linz. 400g	2	PIECE	904.716535	1809.43	0.27	488.55	2297.98	\N	\N	2026-12-07 16:44:38.481807+00
 19341	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917967	3	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Jövedéki adó	980	KWH	0.415	407	0.27	110	517	\N	\N	2026-12-07 16:44:38.481807+00
 19342	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917967	4	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Átviteli forgalmi díj "A1"	980	KWH	3.39	3322	0.27	897	4219	\N	\N	2026-12-07 16:44:38.481807+00
 19343	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917967	5	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Elosztói forgalmi díj "A1"	980	KWH	20.01	19610	0.27	5295	24905	\N	\N	2026-12-07 16:44:38.481807+00
 19344	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917967	6	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Elosztói alapdíj "A1"*	1	hó	120.5	121	0.27	33	154	\N	\N	2026-12-07 16:44:38.481807+00
 19345	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917967	7	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Kedvezményes árú villamosenergia-\\ellátás támogatása	980	KWH	0.08	78	0	0	78	\N	\N	2026-12-07 16:44:38.481807+00
-19346	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917967	8	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Kapcsolt termelésszerkezet átalakítás	980	KWH	1.45	1421	0	0	1421	\N	\N	2026-12-07 16:44:38.481807+00
+5683	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	2	ABAÚJTEJ Kft.	2026-11-13	Abaúj Dar.Füst. Gomolya sajt	0.24	KILOGRAM	2757.92	636	0.18	114	750	\N	\N	2026-11-20 13:53:06.418776+00
+5684	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	3	ABAÚJTEJ Kft.	2026-11-13	Abaúj Dar.Füst. Gomolya sajt	0.24	KILOGRAM	2757.92	636	0.18	114	750	\N	\N	2026-11-20 13:53:06.418776+00
+5685	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	4	ABAÚJTEJ Kft.	2026-11-13	Abaúj Dar.Füst. Gomolya sajt	0.23	KILOGRAM	2757.92	609	0.18	109	718	\N	\N	2026-11-20 13:53:06.418776+00
 5604	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	6	Kevaimpex Zrt.	2026-11-09	Dr.Gerard Juppi piskóta 205g	2	PIECE	538.144068	1076.29	0.18	193.73	1270.02	\N	\N	2026-11-20 13:53:06.418776+00
 5605	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	7	Kevaimpex Zrt.	2026-11-09	Erdélyi sajtos rúd 400g	2	PIECE	792.372881	1584.75	0.18	285.25	1870	\N	\N	2026-11-20 13:53:06.418776+00
 5606	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	8	Kevaimpex Zrt.	2026-11-09	Erdélyi süti kömény perec 400g	3	PIECE	804.237288	2412.71	0.18	434.29	2847	\N	\N	2026-11-20 13:53:06.418776+00
 5607	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	9	Kevaimpex Zrt.	2026-11-09	Erdélyi süti zserbó-linz. 400g	4	PIECE	904.716535	3618.87	0.27	977.09	4595.96	\N	\N	2026-11-20 13:53:06.418776+00
-5683	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	2	ABAÚJTEJ Kft.	2026-11-13	Abaúj Dar.Füst. Gomolya sajt	0.24	KILOGRAM	2757.92	636	0.18	114	750	\N	\N	2026-11-20 13:53:06.418776+00
-5684	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	3	ABAÚJTEJ Kft.	2026-11-13	Abaúj Dar.Füst. Gomolya sajt	0.24	KILOGRAM	2757.92	636	0.18	114	750	\N	\N	2026-11-20 13:53:06.418776+00
-5685	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	4	ABAÚJTEJ Kft.	2026-11-13	Abaúj Dar.Füst. Gomolya sajt	0.23	KILOGRAM	2757.92	609	0.18	109	718	\N	\N	2026-11-20 13:53:06.418776+00
 5686	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	5	ABAÚJTEJ Kft.	2026-11-13	Abaúj Tea vaj 10dkg	4	PIECE	245.79	944	0.18	170	1114	\N	\N	2026-11-20 13:53:06.418776+00
 5687	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	6	ABAÚJTEJ Kft.	2026-11-13	Abaúj Tejföl 20% 175gr	10	PIECE	196.46	1886	0.18	340	2226	\N	\N	2026-11-20 13:53:06.418776+00
 5688	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	7	ABAÚJTEJ Kft.	2026-11-13	Abaúj Kaukázusi kefír dob.450g ZS	5	PIECE	237.56	1140	0.18	205	1345	\N	\N	2026-11-20 13:53:06.418776+00
 5689	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	8	ABAÚJTEJ Kft.	2026-11-13	Abaúj ESL tej 2,8% 1/1	20	PIECE	276.22	5303	0.05	265	5568	\N	\N	2026-11-20 13:53:06.418776+00
 5690	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	1	Észak-Kelet N.S. Energy Kft.	2026-11-13	HELL2 250ml APPLE STR PROM'26 ""V"  HU CHP	24	db	157.48	3780	0.27	1021	4801	\N	\N	2026-11-20 13:53:06.418776+00
+6586	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	23	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Kinley gyömbér rozma.pet sz.üd.1,5l DRS	8	darab	487.4	3899.2	0.27	1052.78	4951.98	\N	\N	2026-11-21 13:17:02.585149+00
+19346	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917967	8	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Kapcsolt termelésszerkezet átalakítás	980	KWH	1.45	1421	0	0	1421	\N	\N	2026-12-07 16:44:38.481807+00
+6587	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	24	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 14	8	darab	50	400	0	0	400	\N	\N	2026-11-21 13:17:02.585149+00
+7375	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	22	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Mokate inst.kávé 3in1 XXL 24x17g	6	darab	786.61	4719.66	0.27	1274.31	5993.97	\N	\N	2026-11-22 13:08:05.946776+00
+7376	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	23	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Meggle creme patisserie spray 248ml	24	darab	431.36	10352.64	0.18	1863.48	12216.12	\N	\N	2026-11-22 13:08:05.946776+00
+7377	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	24	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát ételecet 10% 1l	6	darab	243.31	1459.86	0.27	394.16	1854.02	\N	\N	2026-11-22 13:08:05.946776+00
 5705	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	BIZX00316/2026	2	Kerekes Norbert	2026-11-13	F 8 toj. szabógallér	15	db	307.086614	4606.3	0.27	1243.7	5850	\N	\N	2026-11-20 13:53:06.418776+00
 5706	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	BIZX00316/2026	3	Kerekes Norbert	2026-11-13	GB 8 toj. zabkocka	5	db	307.086614	1535.43	0.27	414.57	1950	\N	\N	2026-11-20 13:53:06.418776+00
 5712	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227569	1	SZÉKELY ERZSÉBET	2026-11-11	kocsonya	50	PIECE	1000	50000	0	0	50000	\N	\N	2026-11-20 13:53:06.418776+00
@@ -6445,12 +6721,12 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 6591	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	28	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 13	8	darab	50	400	0	0	400	\N	\N	2026-11-21 13:17:02.585149+00
 7354	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöske szirup fekete ribizli pet 1l DRS	6	darab	566.14	3396.84	0.27	917.15	4313.99	\N	\N	2026-11-22 13:08:05.946776+00
 7355	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	2	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
-7356	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	3	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöskei szörp zero mangó-maracuja 50% 1l DRS	6	darab	440.16	2640.96	0.27	713.06	3354.02	\N	\N	2026-11-22 13:08:05.946776+00
-7357	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	4	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
-7361	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
 5666	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-433	1	J & E KFT.	2026-11-11	"A" minőségű étkezési tojás L méret	360	PIECE	61.9047619048	22285.71	0.05	1114.29	23400	\N	\N	2026-11-20 13:53:06.418776+00
 5667	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375379	1	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-11-10	DF KOLBÁSZ	2	KILOGRAM	2755.91	5511.82	0.27	1488.19	7000.01	\N	\N	2026-11-20 13:53:06.418776+00
 5668	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375379	2	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-11-10	DCS KOLBÁSZ	2	KILOGRAM	2755.91	5511.82	0.27	1488.19	7000.01	\N	\N	2026-11-20 13:53:06.418776+00
+7356	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	3	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöskei szörp zero mangó-maracuja 50% 1l DRS	6	darab	440.16	2640.96	0.27	713.06	3354.02	\N	\N	2026-11-22 13:08:05.946776+00
+7357	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	4	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
+7361	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
 5744	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Szatmár aranya almapapr.ecetes 350g	4	darab	515.75	2063	0.27	557.01	2620.01	\N	\N	2026-11-20 13:53:06.418776+00
 5745	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát vegyes csalamádé 680g/360g	8	darab	440.16	3521.28	0.27	950.75	4472.03	\N	\N	2026-11-20 13:53:06.418776+00
 5746	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	10	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	CBA Piros ketchup 500g	6	darab	400.79	2404.74	0.27	649.28	3054.02	\N	\N	2026-11-20 13:53:06.418776+00
@@ -6467,8 +6743,8 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5785	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	49	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Lucullus szódabikarbóna 40g	5	darab	51.97	259.85	0.27	70.16	330.01	\N	\N	2026-11-20 13:53:06.418776+00
 7403	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	50	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Milka oreo white 100g	5	darab	361.42	1807.1	0.27	487.92	2295.02	\N	\N	2026-11-22 13:08:05.946776+00
 7404	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	51	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Milka csok.sandwich oreo 92g	4	darab	361.42	1445.68	0.27	390.33	1836.01	\N	\N	2026-11-22 13:08:05.946776+00
-5135	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/109773	5	Kevaimpex Zrt.	2026-10-19	Dr.Oetker puding vanília 40g	5	PIECE	156.779661	783.9	0.18	141.1	925	\N	\N	2026-11-20 13:53:05.821518+00
 7405	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	52	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Milka csok.folyékony karamell 100g	4	darab	361.42	1445.68	0.27	390.33	1836.01	\N	\N	2026-11-22 13:08:05.946776+00
+5135	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/109773	5	Kevaimpex Zrt.	2026-10-19	Dr.Oetker puding vanília 40g	5	PIECE	156.779661	783.9	0.18	141.1	925	\N	\N	2026-11-20 13:53:05.821518+00
 7406	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	53	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Milka Happy cows 90g	4	darab	361.42	1445.68	0.27	390.33	1836.01	\N	\N	2026-11-22 13:08:05.946776+00
 7407	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	54	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Milka csok.toffee karamell 100g	4	darab	361.42	1445.68	0.27	390.33	1836.01	\N	\N	2026-11-22 13:08:05.946776+00
 7408	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	55	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Milka csok.oreo 100g	5	darab	361.42	1807.1	0.27	487.92	2295.02	\N	\N	2026-11-22 13:08:05.946776+00
@@ -6487,29 +6763,33 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 8189	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23298	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-23	Komissiózási díj (1000.-)	1	db	1000	1000	0.27	270	1270	\N	\N	2026-11-23 15:44:52.334209+00
 8190	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23298	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-23	Krasno Ősi cseh szalonna	5.25	kg	2652.114	13924	0.27	3759	17683	\N	\N	2026-11-23 15:44:52.334209+00
 8191	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23298	5	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-23	PA-ROL fűszeres tepertő	8	kg	2440.15	19521	0.27	5271	24792	\N	\N	2026-11-23 15:44:52.334209+00
-19406	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	10	Kevaimpex Zrt.	2026-12-07	Gofri kókuszos 175g	4	PIECE	334.754237	1339.02	0.18	241.02	1580.04	\N	\N	2026-12-07 16:44:38.481807+00
-19407	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	11	Kevaimpex Zrt.	2026-12-07	Körte ízű teasütemény dob.1Kg	2	PIECE	1967.716535	3935.43	0.27	1062.57	4998	\N	\N	2026-12-07 16:44:38.481807+00
 5837	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049303	2	Hús Depó	2026-11-20	HUS.LADA 40 L	0	PIECE	0.01	0	0.27	0	0	\N	\N	2026-11-20 13:53:06.418776+00
 6568	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	5	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Márka szőlő zéro 2l DRS	12	darab	271.65	3259.8	0.27	880.15	4139.95	\N	\N	2026-11-21 13:17:02.585149+00
 6589	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	26	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 14	1	darab	50	50	0	0	50	\N	\N	2026-11-21 13:17:02.585149+00
 6590	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	27	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Mountain Dew pet üdítő 2l DRS	8	darab	428.35	3426.8	0.27	925.24	4352.04	\N	\N	2026-11-21 13:17:02.585149+00
-19408	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	12	Kevaimpex Zrt.	2026-12-07	Málna ízű teasütemény dob.1Kg	2	PIECE	1888.976378	3777.95	0.27	1020.05	4798	\N	\N	2026-12-07 16:44:38.481807+00
-19409	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	13	Kevaimpex Zrt.	2026-12-07	Olaj spay 100ml       036958	1	PIECE	440.15748	440.16	0.27	118.84	559	\N	\N	2026-12-07 16:44:38.481807+00
-19410	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	14	Kevaimpex Zrt.	2026-12-07	Perfex wc papír 4tek.3rét.	6	PIECE	188.188976	1129.13	0.27	304.87	1434	\N	\N	2026-12-07 16:44:38.481807+00
-19411	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	15	Kevaimpex Zrt.	2026-12-07	Perfex WC papír.Deluxe 10/3rét	4	PIECE	865.346457	3461.39	0.27	934.57	4395.96	\N	\N	2026-12-07 16:44:38.481807+00
-20373	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	1	MVM Next Energiakereskedelmi Zrt.	2026-12-08	A1 árszabás kedvezményes	379	KWH	22.8	8641	0.27	2333	10974	\N	\N	2026-12-08 16:19:06.215617+00
-20375	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	3	MVM Next Energiakereskedelmi Zrt.	2026-12-08	Jövedéki adó	980	KWH	0.415	407	0.27	110	517	\N	\N	2026-12-08 16:19:06.215617+00
 7369	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	16	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöskei szörp zero bodzavirág 50% 1l DRS	6	darab	440.16	2640.96	0.27	713.06	3354.02	\N	\N	2026-11-22 13:08:05.946776+00
 7370	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	17	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
 8173	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7024096735	3	ÉRV. Zrt.	2026-11-23	Áthárított vízterhelési díj	0	CUBIC_METER	4.28	0	0.27	0	0	\N	\N	2026-11-23 15:44:52.334209+00
 9662	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	7	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna paprikás f.f.vf.	1.58	kilogramm	2125.2	3357.82	0.27	906.61	4264.43	\N	\N	2026-11-25 15:21:14.845896+00
 9663	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna paprikás f.f.vf.	1.82	kilogramm	2125.2	3867.86	0.27	1044.32	4912.19	\N	\N	2026-11-25 15:21:14.845896+00
+20375	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	3	MVM Next Energiakereskedelmi Zrt.	2026-12-08	Jövedéki adó	980	KWH	0.415	407	0.27	110	517	\N	\N	2026-12-08 16:19:06.215617+00
+19406	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	10	Kevaimpex Zrt.	2026-12-07	Gofri kókuszos 175g	4	PIECE	334.754237	1339.02	0.18	241.02	1580.04	\N	\N	2026-12-07 16:44:38.481807+00
+19407	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	11	Kevaimpex Zrt.	2026-12-07	Körte ízű teasütemény dob.1Kg	2	PIECE	1967.716535	3935.43	0.27	1062.57	4998	\N	\N	2026-12-07 16:44:38.481807+00
+19408	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	12	Kevaimpex Zrt.	2026-12-07	Málna ízű teasütemény dob.1Kg	2	PIECE	1888.976378	3777.95	0.27	1020.05	4798	\N	\N	2026-12-07 16:44:38.481807+00
+19409	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	13	Kevaimpex Zrt.	2026-12-07	Olaj spay 100ml       036958	1	PIECE	440.15748	440.16	0.27	118.84	559	\N	\N	2026-12-07 16:44:38.481807+00
+19410	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	14	Kevaimpex Zrt.	2026-12-07	Perfex wc papír 4tek.3rét.	6	PIECE	188.188976	1129.13	0.27	304.87	1434	\N	\N	2026-12-07 16:44:38.481807+00
+19411	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	15	Kevaimpex Zrt.	2026-12-07	Perfex WC papír.Deluxe 10/3rét	4	PIECE	865.346457	3461.39	0.27	934.57	4395.96	\N	\N	2026-12-07 16:44:38.481807+00
+20373	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	1	MVM Next Energiakereskedelmi Zrt.	2026-12-08	A1 árszabás kedvezményes	379	KWH	22.8	8641	0.27	2333	10974	\N	\N	2026-12-08 16:19:06.215617+00
+7358	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	5	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöske szirup narancs pet 1l DRS	6	darab	566.14	3396.84	0.27	917.15	4313.99	\N	\N	2026-11-22 13:08:05.946776+00
+7359	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	6	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
+7360	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	7	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöskei szörp zero szamóca 50% 1l DRS	6	darab	440.16	2640.96	0.27	713.06	3354.02	\N	\N	2026-11-22 13:08:05.946776+00
+9666	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	11	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kinga formázott pulyka szelet	2.292	kilogramm	2385.04	5466.51	0.27	1475.96	6942.47	\N	\N	2026-11-25 15:21:14.845896+00
 6592	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	1	KORCSMÁRSZKI GERGŐ	2026-11-21	Zsír 1kg	2	PIECE	787.4015748031	1574.8	0.27	425.2	2000	\N	\N	2026-11-21 13:17:03.204045+00
 6593	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	2	KORCSMÁRSZKI GERGŐ	2026-11-21	Füstölt szalonna	1.23	KILOGRAM	2125.1968503937	2613.99	0.27	705.78	3319.77	\N	\N	2026-11-21 13:17:03.204045+00
 6594	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	3	KORCSMÁRSZKI GERGŐ	2026-11-21	Göngyölt pörc	0.48	KILOGRAM	3936.2204724409	1889.39	0.27	510.13	2399.52	\N	\N	2026-11-21 13:17:03.204045+00
+9668	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	13	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kubu Play görögdinnye 0,4l DRS	12	darab	188.19	2258.28	0.27	609.74	2868.02	\N	\N	2026-11-25 15:21:14.845896+00
 19347	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	1	MVM Next Energiakereskedelmi Zrt.	2026-12-05	A1 árszabás kedvezményes	391	KWH	22.8	8915	0.27	2407	11322	\N	\N	2026-12-07 16:44:38.481807+00
 19348	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	2	MVM Next Energiakereskedelmi Zrt.	2026-12-05	A1 árszabás hirdetményi	589	KWH	30.2367	17809	0.27	4808	22617	\N	\N	2026-12-07 16:44:38.481807+00
-19349	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	3	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Jövedéki adó	980	KWH	0.415	407	0.27	110	517	\N	\N	2026-12-07 16:44:38.481807+00
 5127	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7023930400	2	ÉRV. Zrt.	2026-10-19	Ivóvíz szolgáltatás  alapdíj*  vagy átalánydíj	1	MONTH	910	910	0.27	246	1156	\N	\N	2026-11-20 13:53:05.821518+00
 5128	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7023930400	3	ÉRV. Zrt.	2026-10-19	95615 számú vízmérőn mért ivóvíz fogyasztással arányos díj	2	CUBIC_METER	623	1246	0.27	336	1582	\N	\N	2026-11-20 13:53:05.821518+00
 5129	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7023930400	4	ÉRV. Zrt.	2026-10-19	Elvezetett mennyiséggel arányos szennyvízdíj	2	CUBIC_METER	954	1908	0.27	515	2423	\N	\N	2026-11-20 13:53:05.821518+00
@@ -6518,13 +6798,13 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5132	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/109773	2	Kevaimpex Zrt.	2026-10-19	Croco krékerek 100g	10	PIECE	190.677966	1906.78	0.18	343.22	2250	\N	\N	2026-11-20 13:53:05.821518+00
 5133	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/109773	3	Kevaimpex Zrt.	2026-10-19	Dr.Oetk.tejsz.pud.por GM 2x40g	2	PIECE	216.101695	432.2	0.18	77.8	510	\N	\N	2026-11-20 13:53:05.821518+00
 5134	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/109773	4	Kevaimpex Zrt.	2026-10-19	Dr.Oetker csokipuding 2x44.5g	1	PIECE	233.050847	233.05	0.18	41.95	275	\N	\N	2026-11-20 13:53:05.821518+00
-7358	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	5	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöske szirup narancs pet 1l DRS	6	darab	566.14	3396.84	0.27	917.15	4313.99	\N	\N	2026-11-22 13:08:05.946776+00
-7359	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	6	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
-7360	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	7	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöskei szörp zero szamóca 50% 1l DRS	6	darab	440.16	2640.96	0.27	713.06	3354.02	\N	\N	2026-11-22 13:08:05.946776+00
-9666	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	11	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kinga formázott pulyka szelet	2.292	kilogramm	2385.04	5466.51	0.27	1475.96	6942.47	\N	\N	2026-11-25 15:21:14.845896+00
-9668	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	13	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kubu Play görögdinnye 0,4l DRS	12	darab	188.19	2258.28	0.27	609.74	2868.02	\N	\N	2026-11-25 15:21:14.845896+00
+19349	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	3	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Jövedéki adó	980	KWH	0.415	407	0.27	110	517	\N	\N	2026-12-07 16:44:38.481807+00
 19350	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	4	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Átviteli forgalmi díj "A1"	980	KWH	3.39	3322	0.27	897	4219	\N	\N	2026-12-07 16:44:38.481807+00
 19356	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504962/2026	2	ABAÚJTEJ Kft.	2026-12-07	Abaúj ESL tej 2,8% 1/1	20	PIECE	276.22	5248	0.05	262	5510	\N	\N	2026-12-07 16:44:38.481807+00
+6595	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	4	KORCSMÁRSZKI GERGŐ	2026-11-21	Ló kolbász	0.3	KILOGRAM	3936.2204724409	1180.87	0.27	318.83	1499.7	\N	\N	2026-11-21 13:17:03.204045+00
+6596	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	5	KORCSMÁRSZKI GERGŐ	2026-11-21	Szalámi	0.63	KILOGRAM	5511.0236220472	3471.94	0.27	937.43	4409.37	\N	\N	2026-11-21 13:17:03.204045+00
+6597	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	6	KORCSMÁRSZKI GERGŐ	2026-11-21	Füstölt tarja	2.2	KILOGRAM	2991.3385826772	6580.94	0.27	1776.86	8357.8	\N	\N	2026-11-21 13:17:03.204045+00
+6598	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	7	KORCSMÁRSZKI GERGŐ	2026-11-21	Füstölt bontott csülök	1.06	KILOGRAM	1771.6535433071	1877.95	0.27	507.05	2385	\N	\N	2026-11-21 13:17:03.204045+00
 5470	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046893	6	Hús Depó	2026-11-05	KIRALY SZALAMI TAURIS	0.7	KILOGRAM	3249	2274.3	0.27	614.06	2888.36	\N	\N	2026-11-20 13:53:05.821518+00
 5471	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046893	7	Hús Depó	2026-11-05	SAJTOS CSIRKE PARIZSI 2200g  MASTER GOOD	2.2	KILOGRAM	1879	4133.8	0.27	1116.13	5249.93	\N	\N	2026-11-20 13:53:05.821518+00
 5472	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046893	8	Hús Depó	2026-11-05	TURISTA  SERTES VCS.MECOM	2.08	KILOGRAM	2079	4324.32	0.27	1167.57	5491.89	\N	\N	2026-11-20 13:53:05.821518+00
@@ -6532,10 +6812,6 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5475	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046894	1	Hús Depó	2026-11-05	KINGA ROPPANOS VIRSLI NOVRO	1.68	KILOGRAM	1189	1997.52	0.27	539.33	2536.85	\N	\N	2026-11-20 13:53:05.821518+00
 5476	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046894	2	Hús Depó	2026-11-05	KINGA SZENDVICS SZELET 400g KINGA	1	PIECE	0.01	0.01	0.27	0	0.01	\N	\N	2026-11-20 13:53:05.821518+00
 5479	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046894	5	Hús Depó	2026-11-05	ZOLDSEGES   SZELET KINGA 2 Kg	2	KILOGRAM	1749	3498	0.27	944.46	4442.46	\N	\N	2026-11-20 13:53:05.821518+00
-6595	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	4	KORCSMÁRSZKI GERGŐ	2026-11-21	Ló kolbász	0.3	KILOGRAM	3936.2204724409	1180.87	0.27	318.83	1499.7	\N	\N	2026-11-21 13:17:03.204045+00
-6596	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	5	KORCSMÁRSZKI GERGŐ	2026-11-21	Szalámi	0.63	KILOGRAM	5511.0236220472	3471.94	0.27	937.43	4409.37	\N	\N	2026-11-21 13:17:03.204045+00
-6597	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	6	KORCSMÁRSZKI GERGŐ	2026-11-21	Füstölt tarja	2.2	KILOGRAM	2991.3385826772	6580.94	0.27	1776.86	8357.8	\N	\N	2026-11-21 13:17:03.204045+00
-6598	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	7	KORCSMÁRSZKI GERGŐ	2026-11-21	Füstölt bontott csülök	1.06	KILOGRAM	1771.6535433071	1877.95	0.27	507.05	2385	\N	\N	2026-11-21 13:17:03.204045+00
 5136	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/109773	6	Kevaimpex Zrt.	2026-10-19	Gusto Babfőzelék kolbássz.400g	4	PIECE	369.291339	1477.17	0.27	398.83	1876	\N	\N	2026-11-20 13:53:05.821518+00
 5137	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/109773	7	Kevaimpex Zrt.	2026-10-19	Gusto Mexikói chilis bab 400g	4	PIECE	444.88189	1779.53	0.27	480.47	2260	\N	\N	2026-11-20 13:53:05.821518+00
 5138	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/109773	8	Kevaimpex Zrt.	2026-10-19	Gusto Pacalpörkölt 400g	4	PIECE	507.866142	2031.46	0.27	548.5	2579.96	\N	\N	2026-11-20 13:53:05.821518+00
@@ -6625,28 +6901,18 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 9724	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	69	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Orbit drazsé sweetmint 10db	1	darab	177.95	177.95	0.27	48.05	226	\N	\N	2026-11-25 15:21:14.845896+00
 9725	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FO10065/2026	1	Parketta Technika Shop Kft.	2026-11-25	K469KO C,8mm Aqua 2,26/cs Atlantic	13.56	m2	3011.02	40829	0.27	11024	51853	\N	\N	2026-11-25 15:21:14.845896+00
 9726	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FO10065/2026	2	Parketta Technika Shop Kft.	2026-11-25	Szegélyléc SM61 18x58x2,75/szál	55	METER	707.88	38933	0.27	10512	49445	\N	\N	2026-11-25 15:21:14.845896+00
-5545	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-423	1	J & E KFT.	2026-11-07	"A" minőségű étkezési tojás L méret	360	PIECE	61.9047619048	22285.71	0.05	1114.29	23400	\N	\N	2026-11-20 13:53:05.821518+00
 9728	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FO10065/2026	4	Parketta Technika Shop Kft.	2026-11-25	Szeegélyléc ragasztó színtelen 520	3	PIECE	1810.24	5431	0.27	1466	6897	\N	\N	2026-11-25 15:21:14.845896+00
+5545	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-423	1	J & E KFT.	2026-11-07	"A" minőségű étkezési tojás L méret	360	PIECE	61.9047619048	22285.71	0.05	1114.29	23400	\N	\N	2026-11-20 13:53:05.821518+00
 5312	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S045349	4	Hús Depó	2026-10-27	CANADA TAURIS	1.54	KILOGRAM	2899	4464.46	0.27	1205.4	5669.86	\N	\N	2026-11-20 13:53:05.821518+00
 5550	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	5	ABAÚJTEJ Kft.	2026-11-09	Abaúj Kefír 175gr	8	PIECE	106.04	806	0.18	145	951	\N	\N	2026-11-20 13:53:05.821518+00
-5551	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	6	ABAÚJTEJ Kft.	2026-11-09	Abaúj TÚRÓ 450g fzs	1	PIECE	517.06	491	0.18	88	579	\N	\N	2026-11-20 13:53:05.821518+00
 12160	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	29	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Logisztikai díj	1	PIECE	1409.44	1409.44	0.27	380.55	1789.99	\N	\N	2026-11-28 13:58:03.662701+00
 12196	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	22	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-220	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
 12197	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	23	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	FLEXIBILIS CSŐ VÍZRE, 39173100	1	PIECE	1099	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12198	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0711/00001	1	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	-VISSZAVÁLTÁSI DÍJ, 22021000	1	PIECE	50	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12199	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0711/00001	2	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	*ABT SZERELŐRAGASZTÓ, 35061000	1	PIECE	2199	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-15634	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	10	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Privát tarkabab 400g	3	darab	271.65	814.95	0.27	220.04	1034.99	\N	\N	2026-12-03 04:41:39.740697+00
-12200	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0711/00001	3	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	-VISSZAVÁLTÁSI DÍJ, 22021000	-1	PIECE	50	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12201	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0711/00001	4	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	COCA-COLA ZERO 0,5L, 22021000	1	PIECE	579	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12202	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0711/00001	5	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	KÜLSŐ SAROK VIGO 60, 39269097	4	PIECE	969	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12203	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400155/0711/00001	6	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	COCA-COLA ZERO 0,5L, 2202100	-1	PIECE	579	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
 13924	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	4	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dobozos kakaó 450 ml	4	PIECE	188.24	715	0.18	129	844	\N	\N	2026-11-30 16:39:28.761476+00
-13927	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	7	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Nat. Gomolya sajt	0.3	KILOGRAM	2757.92	786	0.18	142	928	\N	\N	2026-11-30 16:39:28.761476+00
-13928	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	8	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Nat. Gomolya sajt	0.3	KILOGRAM	2757.92	786	0.18	142	928	\N	\N	2026-11-30 16:39:28.761476+00
-13929	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	9	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Nat. Gomolya sajt	0.36	KILOGRAM	2757.92	943	0.18	170	1113	\N	\N	2026-11-30 16:39:28.761476+00
-13930	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	10	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Nat. Gomolya sajt	0.31	KILOGRAM	2757.92	812	0.18	146	958	\N	\N	2026-11-30 16:39:28.761476+00
+15634	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	10	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Privát tarkabab 400g	3	darab	271.65	814.95	0.27	220.04	1034.99	\N	\N	2026-12-03 04:41:39.740697+00
 15635	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	11	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Dr.Gerard aloha teasüt.kókusz.160g	2	darab	329.92	659.84	0.27	178.16	838	\N	\N	2026-12-03 04:41:39.740697+00
 15657	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	33	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Coca cola cherry pet sz.üdítő 1,75l DRS	8	darab	500	4000	0.27	1080	5080	\N	\N	2026-12-03 04:41:39.740697+00
+5551	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	6	ABAÚJTEJ Kft.	2026-11-09	Abaúj TÚRÓ 450g fzs	1	PIECE	517.06	491	0.18	88	579	\N	\N	2026-11-20 13:53:05.821518+00
 19331	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917966	1	MVM Next Energiakereskedelmi Zrt.	2026-12-05	A1 árszabás kedvezményes	379	KWH	22.8	8641	0.27	2333	10974	\N	\N	2026-12-07 16:44:38.481807+00
 19338	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917966	8	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Kapcsolt termelésszerkezet átalakítás	980	KWH	1.45	1421	0	0	1421	\N	\N	2026-12-07 16:44:38.481807+00
 19339	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917967	1	MVM Next Energiakereskedelmi Zrt.	2026-12-05	A1 árszabás kedvezményes	391	KWH	22.8	8915	0.27	2407	11322	\N	\N	2026-12-07 16:44:38.481807+00
@@ -6714,30 +6980,30 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5366	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26102892	21	Italkereskedő-Ház ZRt. Miskolc	2026-10-27	Unicum 0,2 40% DRS	2	PIECE	1715.748	3431.5	0.27	926.5	4358	\N	\N	2026-11-20 13:53:05.821518+00
 5367	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26102892	22	Italkereskedő-Ház ZRt. Miskolc	2026-10-27	+ DRS Hulladék gazdálkodási díj	2	PIECE	50	100	0	0	100	\N	\N	2026-11-20 13:53:05.821518+00
 5368	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26102892	23	Italkereskedő-Ház ZRt. Miskolc	2026-10-27	Logisztikai díj	1	PIECE	1409.44	1409.44	0.27	380.55	1789.99	\N	\N	2026-11-20 13:53:05.821518+00
-15636	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	12	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Dr.Gerard perec keksz kakaós bev.165g	2	darab	392.91	785.82	0.27	212.17	997.99	\N	\N	2026-12-03 04:41:39.740697+00
-15646	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	22	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Győri Édes zabfalatok kókuszos 188g	2	darab	392.91	785.82	0.27	212.17	997.99	\N	\N	2026-12-03 04:41:39.740697+00
-15648	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	24	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Győri Édes zabfalatok csokis 215g	2	darab	408.66	817.32	0.27	220.68	1038	\N	\N	2026-12-03 04:41:39.740697+00
-15649	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	25	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Dr.Gerard rolls kókuszos ostyarúd 112g	2	darab	329.92	659.84	0.27	178.16	838	\N	\N	2026-12-03 04:41:39.740697+00
+16591	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	1	KORCSMÁRSZKI GERGŐ	2026-12-03	Márka üditő 1,5	17	PIECE	354.3307086614	6023.62	0.27	1626.38	7650	\N	\N	2026-12-04 05:47:23.64859+00
+16592	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	2	KORCSMÁRSZKI GERGŐ	2026-12-03	Mizse ásványvíz 1,5	6	PIECE	137.7952755906	826.77	0.27	223.23	1050	\N	\N	2026-12-04 05:47:23.64859+00
+16593	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	3	KORCSMÁRSZKI GERGŐ	2026-12-03	Fanta 1,75	8	PIECE	629.9212598425	5039.37	0.27	1360.63	6400	\N	\N	2026-12-04 05:47:23.64859+00
+16594	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	4	KORCSMÁRSZKI GERGŐ	2026-12-03	Drs díj	31	PIECE	50	1550	0	0	1550	\N	\N	2026-12-04 05:47:23.64859+00
 5569	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	7	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Vellinger erdélyi szalonna paprikás f.f.vf.	2.26	kilogramm	2125.2	4802.95	0.27	1296.8	6099.75	\N	\N	2026-11-20 13:53:05.821518+00
 5570	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Privát erdélyi szalonna paprikás f.f.vf.	2.22	kilogramm	2046.46	4543.14	0.27	1226.65	5769.79	\N	\N	2026-11-20 13:53:05.821518+00
 5571	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Vellinger erdélyi szalonna f.f.vf.	3.165	kilogramm	2125.2	6726.26	0.27	1816.09	8542.35	\N	\N	2026-11-20 13:53:05.821518+00
 5572	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	10	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Baron nagylyukú tömbsajt cca.2,2kg	3.518	kilogramm	2312.71	8136.11	0.18	1464.5	9600.61	\N	\N	2026-11-20 13:53:05.821518+00
-16591	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	1	KORCSMÁRSZKI GERGŐ	2026-12-03	Márka üditő 1,5	17	PIECE	354.3307086614	6023.62	0.27	1626.38	7650	\N	\N	2026-12-04 05:47:23.64859+00
 12178	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	4	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	*DÍSZLÉC A40 2M/DB, 39259080	3	PIECE	429	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
 12179	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	5	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-220	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
 12180	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	6	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	MESTER AKRIL TÖMÍTŐ, 32149000	1	PIECE	999	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
+15636	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	12	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Dr.Gerard perec keksz kakaós bev.165g	2	darab	392.91	785.82	0.27	212.17	997.99	\N	\N	2026-12-03 04:41:39.740697+00
+15646	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	22	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Győri Édes zabfalatok kókuszos 188g	2	darab	392.91	785.82	0.27	212.17	997.99	\N	\N	2026-12-03 04:41:39.740697+00
+15648	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	24	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Győri Édes zabfalatok csokis 215g	2	darab	408.66	817.32	0.27	220.68	1038	\N	\N	2026-12-03 04:41:39.740697+00
+15649	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	25	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Dr.Gerard rolls kókuszos ostyarúd 112g	2	darab	329.92	659.84	0.27	178.16	838	\N	\N	2026-12-03 04:41:39.740697+00
 12181	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	7	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	FLEXIBILIS CSAPBEKÖT, 39173100	2	PIECE	1499	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-16592	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	2	KORCSMÁRSZKI GERGŐ	2026-12-03	Mizse ásványvíz 1,5	6	PIECE	137.7952755906	826.77	0.27	223.23	1050	\N	\N	2026-12-04 05:47:23.64859+00
-16593	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	3	KORCSMÁRSZKI GERGŐ	2026-12-03	Fanta 1,75	8	PIECE	629.9212598425	5039.37	0.27	1360.63	6400	\N	\N	2026-12-04 05:47:23.64859+00
-16594	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	4	KORCSMÁRSZKI GERGŐ	2026-12-03	Drs díj	31	PIECE	50	1550	0	0	1550	\N	\N	2026-12-04 05:47:23.64859+00
 16595	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	5	KORCSMÁRSZKI GERGŐ	2026-12-03	Tej 1,5%	1	PIECE	314.9606299213	314.96	0.27	85.04	400	\N	\N	2026-12-04 05:47:23.64859+00
 15681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S051082	8	Hús Depó	2026-12-03	RAKOMANYKEZELESI DIJ	1	PIECE	315	315	0.27	85.05	400.05	\N	\N	2026-12-03 04:41:39.740697+00
-16568	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24137	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	Komissiózási díj (1000.-)	1	db	1000	1000	0.27	270	1270	\N	\N	2026-12-04 05:47:23.362764+00
-16569	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24137	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	PA-ROL sertészsír 1 kg poharas	110	kg	600	66000	0.27	17820	83820	\N	\N	2026-12-04 05:47:23.362764+00
 5651	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22166	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-09	Krasno Ősi cseh szalonna	6.13	kg	2652.114	16257	0.27	4390	20647	\N	\N	2026-11-20 13:53:06.418776+00
 5435	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	E-LA-2026-13	23	Lamos Andrea, 06724193	2026-11-03	Kistermelői gyömbéres narancsos sütőtökszörp 500 ml	2	PIECE	1181	2362	0.27	638	0	\N	\N	2026-11-20 13:53:05.821518+00
 5652	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22166	5	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-09	PA-ROL fűszeres tepertő	8	kg	2440.15	19521	0.27	5271	24792	\N	\N	2026-11-20 13:53:06.418776+00
 5653	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22166	6	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-09	Komissiózási díj (1000.-)	1	db	1000	1000	0.27	270	1270	\N	\N	2026-11-20 13:53:06.418776+00
+16568	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24137	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	Komissiózási díj (1000.-)	1	db	1000	1000	0.27	270	1270	\N	\N	2026-12-04 05:47:23.362764+00
+16569	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24137	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	PA-ROL sertészsír 1 kg poharas	110	kg	600	66000	0.27	17820	83820	\N	\N	2026-12-04 05:47:23.362764+00
 16570	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24146	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	PA-ROL fokhagymás tepertő	2	kg	2440.15	4880	0.27	1318	6198	\N	\N	2026-12-04 05:47:23.362764+00
 17489	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02555	1	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-05	Fehér kenyér 0,50 kg szeletelt csomagolt	16	db	335	5360	0.18	965	6325	\N	\N	2026-12-05 14:04:15.509397+00
 17490	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02555	2	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-05	Fehér kenyér 1 kg szeletelt csomagolt	8	db	590	4720	0.18	850	5570	\N	\N	2026-12-05 14:04:15.509397+00
@@ -6746,14 +7012,14 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 17493	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02555	5	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-05	Rétes, meggyes csom. 100 g	3	db	340	1020	0.18	184	1204	\N	\N	2026-12-05 14:04:15.509397+00
 17494	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02555	6	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-05	Rétes, túrós csom. 100 g	13	db	340	4420	0.18	796	5216	\N	\N	2026-12-05 14:04:15.509397+00
 5436	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	E-LA-2026-13	24	Lamos Andrea, 06724193	2026-11-03	Kistermelői zsályás körteszörp 500 ml	2	PIECE	1181	2362	0.27	638	0	\N	\N	2026-11-20 13:53:05.821518+00
+5477	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046894	3	Hús Depó	2026-11-05	CSIRKEMELL  CSEMEGE KINGA  2 kg	2	KILOGRAM	2399	4798	0.27	1295.46	6093.46	\N	\N	2026-11-20 13:53:05.821518+00
+5478	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046894	4	Hús Depó	2026-11-05	FORMAZOTT  PULYKA SZELET	2.24	KILOGRAM	2299	5149.76	0.27	1390.44	6540.2	\N	\N	2026-11-20 13:53:05.821518+00
 5693	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	4	Észak-Kelet N.S. Energy Kft.	2026-11-13	HELL2 250ml PINK SPARKLER "V"  HU CHP	24	db	157.48	3780	0.27	1021	4801	\N	\N	2026-11-20 13:53:06.418776+00
 5694	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	5	Észak-Kelet N.S. Energy Kft.	2026-11-13	HELL2 250ml ZERO "V"  HU CHP	24	db	157.48	3780	0.27	1021	4801	\N	\N	2026-11-20 13:53:06.418776+00
 5695	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	6	Észak-Kelet N.S. Energy Kft.	2026-11-13	HELL2 250ml ZERO BERRY "V"  HU CHP	24	db	157.48	3780	0.27	1021	4801	\N	\N	2026-11-20 13:53:06.418776+00
 5697	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	8	Észak-Kelet N.S. Energy Kft.	2026-11-13	SWISS 750ml COLLAGEN ZERO "V"  HU CHP	18	db	174.8	3146	0.27	849	3995	\N	\N	2026-11-20 13:53:06.418776+00
 13938	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	18	ABAÚJTEJ Kft.	2026-11-30	Milli Jegeskávé 0% 300 ml	1	PIECE	369	351	0.18	63	414	\N	\N	2026-11-30 16:39:28.761476+00
 13939	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	19	ABAÚJTEJ Kft.	2026-11-30	Milli Jegeskávé 0% 300 ml	1	PIECE	369	351	0.18	63	414	\N	\N	2026-11-30 16:39:28.761476+00
-5477	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046894	3	Hús Depó	2026-11-05	CSIRKEMELL  CSEMEGE KINGA  2 kg	2	KILOGRAM	2399	4798	0.27	1295.46	6093.46	\N	\N	2026-11-20 13:53:05.821518+00
-5478	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046894	4	Hús Depó	2026-11-05	FORMAZOTT  PULYKA SZELET	2.24	KILOGRAM	2299	5149.76	0.27	1390.44	6540.2	\N	\N	2026-11-20 13:53:05.821518+00
 19332	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917966	2	MVM Next Energiakereskedelmi Zrt.	2026-12-05	A1 árszabás hirdetményi	601	KWH	30.2367	18172	0.27	4906	23078	\N	\N	2026-12-07 16:44:38.481807+00
 19333	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917966	3	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Jövedéki adó	980	KWH	0.415	407	0.27	110	517	\N	\N	2026-12-07 16:44:38.481807+00
 19334	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917966	4	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Átviteli forgalmi díj "A1"	980	KWH	3.39	3322	0.27	897	4219	\N	\N	2026-12-07 16:44:38.481807+00
@@ -6762,12 +7028,12 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 19337	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917966	7	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Kedvezményes árú villamosenergia-\\ellátás támogatása	980	KWH	0.08	78	0	0	78	\N	\N	2026-12-07 16:44:38.481807+00
 19383	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	12	Fine Sweet Kft	2026-12-07	Horváth 350gr Vegyes csemege	3	DB	974.5763	2923.73	0.18	526.27	3450	\N	\N	2026-12-07 16:44:38.481807+00
 19384	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	13	Fine Sweet Kft	2026-12-07	Horváth 350gr Eszterházi csemege	3	DB	974.5763	2923.73	0.18	526.27	3450	\N	\N	2026-12-07 16:44:38.481807+00
-5515	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26103813	23	Italkereskedő-Ház ZRt. Miskolc	2026-11-06	Naturaqua Csendes 0,5l DRS 1/24	24	PIECE	114.1732	2740.16	0.27	739.84	3480	\N	\N	2026-11-20 13:53:05.821518+00
-5516	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26103813	24	Italkereskedő-Ház ZRt. Miskolc	2026-11-06	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-11-20 13:53:05.821518+00
-5517	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26103813	25	Italkereskedő-Ház ZRt. Miskolc	2026-11-06	Naturaqua Dús 0,5L DRS 1/12	12	PIECE	114.1732	1370.08	0.27	369.92	1740	\N	\N	2026-11-20 13:53:05.821518+00
 5757	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	21	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Vellinger erdélyi szalonna paprikás f.f.vf.	2.26	kilogramm	2125.2	4802.95	0.27	1296.8	6099.75	\N	\N	2026-11-20 13:53:06.418776+00
 5758	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	22	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát babkonzerv chilis 400g/240g	8	darab	248.03	1984.24	0.27	535.74	2519.98	\N	\N	2026-11-20 13:53:06.418776+00
 15629	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	5	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Privát finomliszt 1kg	10	darab	153.54	1535.4	0.27	414.56	1949.96	\N	\N	2026-12-03 04:41:39.740697+00
+5515	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26103813	23	Italkereskedő-Ház ZRt. Miskolc	2026-11-06	Naturaqua Csendes 0,5l DRS 1/24	24	PIECE	114.1732	2740.16	0.27	739.84	3480	\N	\N	2026-11-20 13:53:05.821518+00
+5516	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26103813	24	Italkereskedő-Ház ZRt. Miskolc	2026-11-06	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-11-20 13:53:05.821518+00
+5517	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26103813	25	Italkereskedő-Ház ZRt. Miskolc	2026-11-06	Naturaqua Dús 0,5L DRS 1/12	12	PIECE	114.1732	1370.08	0.27	369.92	1740	\N	\N	2026-11-20 13:53:05.821518+00
 15630	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	6	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Koronás kristálycukor 1kg	10	darab	274.8	2748	0.27	741.96	3489.96	\N	\N	2026-12-03 04:41:39.740697+00
 15631	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	7	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Privát csemegeuborka 3-6cm 680g/350g	8	darab	629.13	5033.04	0.27	1358.92	6391.96	\N	\N	2026-12-03 04:41:39.740697+00
 19361	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504962/2026	7	ABAÚJTEJ Kft.	2026-12-07	Abaúj Túró 1/4 fzs	2	PIECE	361.7	687	0.18	124	811	\N	\N	2026-12-07 16:44:38.481807+00
@@ -6805,41 +7071,41 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 26081	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	15	ABAÚJTEJ Kft.	2026-12-14	Milli Jegeskávéital palackos 300ml  (12db)	1	PIECE	372	353	0.18	64	417	\N	\N	2026-12-14 22:02:23.256924+00
 26082	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	16	ABAÚJTEJ Kft.	2026-12-14	Milli Jegeskávéital palackos 300ml  (12db)	1	PIECE	372	353	0.18	64	417	\N	\N	2026-12-14 22:02:23.256924+00
 26083	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	17	ABAÚJTEJ Kft.	2026-12-14	Hajdúsági vajkrém magyaros 200g  ( 12 db )	1	PIECE	463	440	0.18	79	519	\N	\N	2026-12-14 22:02:23.256924+00
-23208	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	14	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
 5707	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	BIZX00316/2026	4	Kerekes Norbert	2026-11-13	C 8 toj.szélesmetélt	20	db	307.086614	6141.73	0.27	1658.27	7800	\N	\N	2026-11-20 13:53:06.418776+00
 5708	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	BIZX00316/2026	5	Kerekes Norbert	2026-11-13	A 8 toj. sodrott csiga	15	db	322.834645	4842.52	0.27	1307.48	6150	\N	\N	2026-11-20 13:53:06.418776+00
 5709	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	BIZX00316/2026	6	Kerekes Norbert	2026-11-13	B 8 toj.lakodalmas csiga	20	db	322.834645	6456.69	0.27	1743.31	8200	\N	\N	2026-11-20 13:53:06.418776+00
 5710	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	BIZX00316/2026	7	Kerekes Norbert	2026-11-13	I 8 toj. tarhonya	15	db	307.086614	4606.3	0.27	1243.7	5850	\N	\N	2026-11-20 13:53:06.418776+00
 9659	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	4	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna f.f.vf.	1.83	kilogramm	2125.2	3889.12	0.27	1050.06	4939.18	\N	\N	2026-11-25 15:21:14.845896+00
-15637	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	13	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Hegyaljai ropi sós 40g	12	darab	151.69	1820.28	0.18	327.65	2147.93	\N	\N	2026-12-03 04:41:39.740697+00
-15638	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	14	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Benei nápolyi citrom 200g	3	darab	507.87	1523.61	0.27	411.37	1934.98	\N	\N	2026-12-03 04:41:39.740697+00
-15639	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	15	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Benei nápolyi kakaós 200g	3	darab	507.87	1523.61	0.27	411.37	1934.98	\N	\N	2026-12-03 04:41:39.740697+00
+23208	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	14	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
 23209	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	15	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Naturaqua Csendes 1,5l DRS	12	PIECE	119.685	1436.22	0.27	387.78	1824	\N	\N	2026-12-11 21:45:27.031284+00
 23210	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	16	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
 23211	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	17	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	SK 1,5l Pet Szentkirályi mentes DRS 1/6	12	PIECE	131.4961	1577.95	0.27	426.05	2004	\N	\N	2026-12-11 21:45:27.031284+00
 23212	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	18	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
+15637	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	13	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Hegyaljai ropi sós 40g	12	darab	151.69	1820.28	0.18	327.65	2147.93	\N	\N	2026-12-03 04:41:39.740697+00
+15638	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	14	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Benei nápolyi citrom 200g	3	darab	507.87	1523.61	0.27	411.37	1934.98	\N	\N	2026-12-03 04:41:39.740697+00
+15639	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	15	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Benei nápolyi kakaós 200g	3	darab	507.87	1523.61	0.27	411.37	1934.98	\N	\N	2026-12-03 04:41:39.740697+00
 15640	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	16	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Tuc mini snack sós 100g	4	darab	304.24	1216.96	0.18	219.05	1436.01	\N	\N	2026-12-03 04:41:39.740697+00
 15641	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	17	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Tuc mini snack hagymás-tejfölös 100g	2	darab	304.24	608.48	0.18	109.53	718.01	\N	\N	2026-12-03 04:41:39.740697+00
 15642	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	18	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Tuc snack sajtos 100g	2	darab	304.24	608.48	0.18	109.53	718.01	\N	\N	2026-12-03 04:41:39.740697+00
 15643	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	19	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Tuc snack hagymás-tejfölös 100g	2	darab	304.24	608.48	0.18	109.53	718.01	\N	\N	2026-12-03 04:41:39.740697+00
 15644	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	20	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Tuc snack sós 100g	2	darab	304.24	608.48	0.18	109.53	718.01	\N	\N	2026-12-03 04:41:39.740697+00
 15645	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	21	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	Kinder tejszelet family-pack T10 10x28g	1	darab	1253.39	1253.39	0.18	225.61	1479	\N	\N	2026-12-03 04:41:39.740697+00
-23213	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	19	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	1,5l Pet Szentkirályi Dús DRS 1/6	12	PIECE	117.3228	1407.87	0.27	380.13	1788	\N	\N	2026-12-11 21:45:27.031284+00
-23214	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	20	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+  DRS díj PEPSI	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
-23215	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	21	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Coca 1,75l Pet DRS 1/8	16	PIECE	484.252	7748.03	0.27	2091.97	9840	\N	\N	2026-12-11 21:45:27.031284+00
-23216	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	22	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	16	PIECE	50	800	0	0	800	\N	\N	2026-12-11 21:45:27.031284+00
-23217	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	23	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Fanta Apple Cherry 1,75 DRS 1/8	8	PIECE	484.252	3874.02	0.27	1045.98	4920	\N	\N	2026-12-11 21:45:27.031284+00
-23218	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	24	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	8	PIECE	50	400	0	0	400	\N	\N	2026-12-11 21:45:27.031284+00
-23219	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	25	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Coca Zero 1,75l Pet DRS	8	PIECE	484.252	3874.02	0.27	1045.98	4920	\N	\N	2026-12-11 21:45:27.031284+00
-23220	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	26	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	8	PIECE	50	400	0	0	400	\N	\N	2026-12-11 21:45:27.031284+00
 5723	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400154/0703/00039	1	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-15	MUNKAKESZTYŰ 10" NYL, 61161020	1	PIECE	2199	0	0	0	0	\N	\N	2026-11-20 13:53:06.418776+00
 5724	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400154/0703/00039	2	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-15	MUNKAVÉD.CIPŐ 44, 64041990	1	PIECE	15990	0	0	0	0	\N	\N	2026-11-20 13:53:06.418776+00
 9683	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	28	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kinga formázott pulyka szelet	2.28	kilogramm	2385.04	5437.89	0.27	1468.23	6906.12	\N	\N	2026-11-25 15:21:14.845896+00
 9684	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	29	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Tauris canada vg.cca.1kg	1.51	kilogramm	2833.86	4279.13	0.27	1155.36	5434.49	\N	\N	2026-11-25 15:21:14.845896+00
 9685	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	30	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Mecom sertés vándor turista cca.1kg	1.046	kilogramm	2125.2	2222.96	0.27	600.2	2823.16	\N	\N	2026-11-25 15:21:14.845896+00
 9686	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	31	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Pilóta vanílás karika ét 150g	3	darab	471.65	1414.95	0.27	382.04	1796.99	\N	\N	2026-11-25 15:21:14.845896+00
-26107	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	21	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Vellinger erdélyi szalonna f.f.vf.	2.12	kilogramm	2125.2	4505.42	0.27	1216.46	5721.89	\N	\N	2026-12-14 22:02:23.256924+00
+23213	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	19	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	1,5l Pet Szentkirályi Dús DRS 1/6	12	PIECE	117.3228	1407.87	0.27	380.13	1788	\N	\N	2026-12-11 21:45:27.031284+00
+23214	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	20	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+  DRS díj PEPSI	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
+23215	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	21	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Coca 1,75l Pet DRS 1/8	16	PIECE	484.252	7748.03	0.27	2091.97	9840	\N	\N	2026-12-11 21:45:27.031284+00
+23216	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	22	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	16	PIECE	50	800	0	0	800	\N	\N	2026-12-11 21:45:27.031284+00
 26109	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	1	Kevaimpex Zrt.	2026-12-14	Domestos 750ml	1	PIECE	484.251969	484.25	0.27	130.75	615	\N	\N	2026-12-14 22:02:23.256924+00
+23217	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	23	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Fanta Apple Cherry 1,75 DRS 1/8	8	PIECE	484.252	3874.02	0.27	1045.98	4920	\N	\N	2026-12-11 21:45:27.031284+00
+23218	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	24	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	8	PIECE	50	400	0	0	400	\N	\N	2026-12-11 21:45:27.031284+00
+23219	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	25	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Coca Zero 1,75l Pet DRS	8	PIECE	484.252	3874.02	0.27	1045.98	4920	\N	\N	2026-12-11 21:45:27.031284+00
+23220	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	26	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	8	PIECE	50	400	0	0	400	\N	\N	2026-12-11 21:45:27.031284+00
+26107	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	21	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Vellinger erdélyi szalonna f.f.vf.	2.12	kilogramm	2125.2	4505.42	0.27	1216.46	5721.89	\N	\N	2026-12-14 22:02:23.256924+00
 5765	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	29	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tarkabab 400g	7	darab	306.3	2144.1	0.27	578.91	2723.01	\N	\N	2026-11-20 13:53:06.418776+00
 5766	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	30	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát fűszerpaprika édes I.o.40g	7	darab	129.92	909.44	0.27	245.55	1154.99	\N	\N	2026-11-20 13:53:06.418776+00
 5767	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	31	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát fűszer feketebors őrölt 20g	5	darab	114.17	570.85	0.27	154.13	724.98	\N	\N	2026-11-20 13:53:06.418776+00
@@ -6854,13 +7120,6 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 15679	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S051082	6	Hús Depó	2026-12-03	SAJTOS CSIRKE PARIZSI 2200g  MASTER GOOD	2.2	KILOGRAM	1879	4133.8	0.27	1116.13	5249.93	\N	\N	2026-12-03 04:41:39.740697+00
 15680	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S051082	7	Hús Depó	2026-12-03	E2.LADA	2	PIECE	0.01	0.02	0.27	0.01	0.03	\N	\N	2026-12-03 04:41:39.740697+00
 23231	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	37	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Borsodi Friss Citrom 0,0% 0,5l dob. DRS	24	PIECE	224.4094	5385.83	0.27	1454.17	6840	\N	\N	2026-12-11 21:45:27.031284+00
-23247	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	53	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Logisztikai díj	1	PIECE	1409.44	1409.44	0.27	380.55	1789.99	\N	\N	2026-12-11 21:45:27.031284+00
-23248	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	54	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Engedmény Borsodi (12)	1	PIECE	-340	-340	0.27	-91.8	-431.8	\N	\N	2026-12-11 21:45:27.031284+00
-26136	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	11	Hangony Hús Kft.	2026-12-14	Füstölt hátsó Csülök	5.2	kg	1338.5827	6960.6	0.27	1879.4	8840	\N	\N	2026-12-14 22:02:23.256924+00
-26137	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	12	Hangony Hús Kft.	2026-12-14	Hangonyi Csemege kolbász	10.3	kg	2125.98	21897.6	0.27	5912.4	27810	\N	\N	2026-12-14 22:02:23.256924+00
-26138	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	13	Hangony Hús Kft.	2026-12-14	Hangonyi Csípős Kolbász	6.1	kg	2125.98	12968.5	0.27	3501.5	16470	\N	\N	2026-12-14 22:02:23.256924+00
-26158	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-89	1	KORCSMÁRSZKI GERGŐ	2026-12-14	Hurka	3.17	KILOGRAM	1495.2755905512	4740.02	0.27	1279.81	6019.83	\N	\N	2026-12-14 22:02:23.512978+00
-26159	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-89	2	KORCSMÁRSZKI GERGŐ	2026-12-14	Sütnivaló kolbász	3.51	KILOGRAM	2361.4173228346	8288.57	0.27	2237.92	10526.49	\N	\N	2026-12-14 22:02:23.512978+00
 5782	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	46	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Univer majonéz 405g	4	darab	755.12	3020.48	0.27	815.53	3836.01	\N	\N	2026-11-20 13:53:06.418776+00
 5791	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	55	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.hosszúmetélt 500g	3	darab	306.3	918.9	0.27	248.1	1167	\N	\N	2026-11-20 13:53:06.418776+00
 5792	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	56	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Globetti sűr.paradicsom 140g	4	darab	148.82	595.28	0.27	160.73	756.01	\N	\N	2026-11-20 13:53:06.418776+00
@@ -6873,224 +7132,114 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 19380	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	9	Fine Sweet Kft	2026-12-07	Horváth 350gr Piskóta tekercs	4	DB	974.5763	3898.31	0.18	701.69	4600	\N	\N	2026-12-07 16:44:38.481807+00
 19382	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	11	Fine Sweet Kft	2026-12-07	Horváth 350gr Puncs desszert	4	DB	974.5763	3898.31	0.18	701.69	4600	\N	\N	2026-12-07 16:44:38.481807+00
 19385	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	14	Fine Sweet Kft	2026-12-07	Thai Chef Csirke ízű instant tészta 60gr /10/	10	DB	116.5354	1165.35	0.27	314.65	1480	\N	\N	2026-12-07 16:44:38.481807+00
+23247	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	53	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Logisztikai díj	1	PIECE	1409.44	1409.44	0.27	380.55	1789.99	\N	\N	2026-12-11 21:45:27.031284+00
+23248	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	54	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Engedmény Borsodi (12)	1	PIECE	-340	-340	0.27	-91.8	-431.8	\N	\N	2026-12-11 21:45:27.031284+00
+26136	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	11	Hangony Hús Kft.	2026-12-14	Füstölt hátsó Csülök	5.2	kg	1338.5827	6960.6	0.27	1879.4	8840	\N	\N	2026-12-14 22:02:23.256924+00
+26137	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	12	Hangony Hús Kft.	2026-12-14	Hangonyi Csemege kolbász	10.3	kg	2125.98	21897.6	0.27	5912.4	27810	\N	\N	2026-12-14 22:02:23.256924+00
+26138	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	13	Hangony Hús Kft.	2026-12-14	Hangonyi Csípős Kolbász	6.1	kg	2125.98	12968.5	0.27	3501.5	16470	\N	\N	2026-12-14 22:02:23.256924+00
 19386	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	15	Fine Sweet Kft	2026-12-07	Thai Chef Marha ízű instant tészta 60gr /10/	10	DB	116.5354	1165.35	0.27	314.65	1480	\N	\N	2026-12-07 16:44:38.481807+00
 19387	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	16	Fine Sweet Kft	2026-12-07	Thai Chef Kacsa ízű instant tészta 60gr /10/	10	DB	116.5354	1165.35	0.27	314.65	1480	\N	\N	2026-12-07 16:44:38.481807+00
-19351	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	5	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Elosztói forgalmi díj "A1"	980	KWH	20.01	19610	0.27	5295	24905	\N	\N	2026-12-07 16:44:38.481807+00
-19352	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	6	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Elosztói alapdíj "A1"*	1	hó	120.5	121	0.27	33	154	\N	\N	2026-12-07 16:44:38.481807+00
-19353	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	7	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Kedvezményes árú villamosenergia-\\ellátás támogatása	980	KWH	0.08	78	0	0	78	\N	\N	2026-12-07 16:44:38.481807+00
-19354	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	8	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Kapcsolt termelésszerkezet átalakítás	980	KWH	1.45	1421	0	0	1421	\N	\N	2026-12-07 16:44:38.481807+00
-19355	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504962/2026	1	ABAÚJTEJ Kft.	2026-12-07	Abaúj Dobozos kakaó 450 ml	10	PIECE	188.24	1788	0.18	322	2110	\N	\N	2026-12-07 16:44:38.481807+00
+26158	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-89	1	KORCSMÁRSZKI GERGŐ	2026-12-14	Hurka	3.17	KILOGRAM	1495.2755905512	4740.02	0.27	1279.81	6019.83	\N	\N	2026-12-14 22:02:23.512978+00
+26159	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-89	2	KORCSMÁRSZKI GERGŐ	2026-12-14	Sütnivaló kolbász	3.51	KILOGRAM	2361.4173228346	8288.57	0.27	2237.92	10526.49	\N	\N	2026-12-14 22:02:23.512978+00
 5552	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	7	ABAÚJTEJ Kft.	2026-11-09	Abaúj TÚRÓ 450g fzs	1	PIECE	517.06	491	0.18	88	579	\N	\N	2026-11-20 13:53:05.821518+00
 5553	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	8	ABAÚJTEJ Kft.	2026-11-09	Abaúj Túró 1/4  tasakos	2	PIECE	345.25	656	0.18	118	774	\N	\N	2026-11-20 13:53:05.821518+00
 5554	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	9	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Zöldf.Gomolya sajt	0.28	KILOGRAM	2757.92	733	0.18	132	865	\N	\N	2026-11-20 13:53:05.821518+00
 5555	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	10	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Zöldf.Gomolya sajt	0.24	KILOGRAM	2757.92	629	0.18	113	742	\N	\N	2026-11-20 13:53:05.821518+00
 5556	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	11	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Zöldf.Gomolya sajt	0.28	KILOGRAM	2757.92	733	0.18	132	865	\N	\N	2026-11-20 13:53:05.821518+00
-5557	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	12	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Zöldf.Gomolya sajt	0.23	KILOGRAM	2757.92	602	0.18	108	710	\N	\N	2026-11-20 13:53:05.821518+00
-5558	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	13	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Nat. Gomolya sajt	0.22	KILOGRAM	2757.92	577	0.18	104	681	\N	\N	2026-11-20 13:53:05.821518+00
 5674	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22470	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	PA-ROL fűszeres tepertő	12	kg	2440.15	29282	0.27	7906	37188	\N	\N	2026-11-20 13:53:06.418776+00
 5675	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22470	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	Tauris Gyarmati pokol csípős kb.500gr.	1.14	kg	2804.404	3197	0.27	863	4060	\N	\N	2026-11-20 13:53:06.418776+00
 5677	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22470	6	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	Cimbalak király szalámi	0.57	kg	3721.158	2121	0.27	573	2694	\N	\N	2026-11-20 13:53:06.418776+00
+5557	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	12	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Zöldf.Gomolya sajt	0.23	KILOGRAM	2757.92	602	0.18	108	710	\N	\N	2026-11-20 13:53:05.821518+00
+5558	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	13	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Nat. Gomolya sajt	0.22	KILOGRAM	2757.92	577	0.18	104	681	\N	\N	2026-11-20 13:53:05.821518+00
 5678	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22470	7	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	PA-ROL fokhagymás tepertő	2	kg	2440.15	4880	0.27	1318	6198	\N	\N	2026-11-20 13:53:06.418776+00
 5679	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22470	8	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	PA-ROL tepertő	8	kg	2361.41	18891	0.27	5101	23992	\N	\N	2026-11-20 13:53:06.418776+00
-5559	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	14	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Nat. Gomolya sajt	0.21	KILOGRAM	2757.92	550	0.18	99	649	\N	\N	2026-11-20 13:53:05.821518+00
 5680	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22470	9	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	Kinga csirkemell csemege 2000 gr.	2	kg	2340.8	4682	0.27	1264	5946	\N	\N	2026-11-20 13:53:06.418776+00
 5681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22470	10	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	Komissiózási díj (1.-)	1	db	0.79	1	0.27	0	1	\N	\N	2026-11-20 13:53:06.418776+00
 5682	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	1	ABAÚJTEJ Kft.	2026-11-13	Abaúj Dar.Füst. Gomolya sajt	0.28	KILOGRAM	2757.92	741	0.18	133	874	\N	\N	2026-11-20 13:53:06.418776+00
 5691	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	2	Észak-Kelet N.S. Energy Kft.	2026-11-13	HELL2 250ml CLASSIC PROM'26 "V"  HU CHP	24	db	157.48	3780	0.27	1021	4801	\N	\N	2026-11-20 13:53:06.418776+00
+5559	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	14	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Nat. Gomolya sajt	0.21	KILOGRAM	2757.92	550	0.18	99	649	\N	\N	2026-11-20 13:53:05.821518+00
 5692	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	3	Észak-Kelet N.S. Energy Kft.	2026-11-13	HELL2 250ml GÖRÖGDINNYE STR "V"  HU CHP	24	db	157.48	3780	0.27	1021	4801	\N	\N	2026-11-20 13:53:06.418776+00
-5698	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	9	Észak-Kelet N.S. Energy Kft.	2026-11-13	SWISS 750ml ISOTONIC "V"  HU CHP	18	db	174.8	3146	0.27	849	3995	\N	\N	2026-11-20 13:53:06.418776+00
-5699	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	10	Észak-Kelet N.S. Energy Kft.	2026-11-13	SWISS 750ml RELAX ZERO "V" HU CHP	18	db	174.8	3146	0.27	849	3995	\N	\N	2026-11-20 13:53:06.418776+00
-5700	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	11	Észak-Kelet N.S. Energy Kft.	2026-11-13	SWISS 750ml VITAMINS ZERO "V" HU CHP	18	db	174.8	3146	0.27	849	3995	\N	\N	2026-11-20 13:53:06.418776+00
-5701	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	12	Észak-Kelet N.S. Energy Kft.	2026-11-13	XIXO 250ml SD COLA ZERO "V"  HU CHP	24	db	109.45	2627	0.27	708	3335	\N	\N	2026-11-20 13:53:06.418776+00
 5727	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005978	2	Hangony Hús Kft.	2026-11-16	Sütnivaló kolbász	10	kg	1574.8	15748	0.27	4252	20000	\N	\N	2026-11-20 13:53:06.418776+00
-5728	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005978	3	Hangony Hús Kft.	2026-11-16	Hangonyi Csemege kolbász	6.7	kg	2125.98	14244.1	0.27	3845.9	18090	\N	\N	2026-11-20 13:53:06.418776+00
+19351	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	5	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Elosztói forgalmi díj "A1"	980	KWH	20.01	19610	0.27	5295	24905	\N	\N	2026-12-07 16:44:38.481807+00
+19352	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	6	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Elosztói alapdíj "A1"*	1	hó	120.5	121	0.27	33	154	\N	\N	2026-12-07 16:44:38.481807+00
+19353	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	7	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Kedvezményes árú villamosenergia-\\ellátás támogatása	980	KWH	0.08	78	0	0	78	\N	\N	2026-12-07 16:44:38.481807+00
+19354	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917965	8	MVM Next Energiakereskedelmi Zrt.	2026-12-05	Kapcsolt termelésszerkezet átalakítás	980	KWH	1.45	1421	0	0	1421	\N	\N	2026-12-07 16:44:38.481807+00
+19355	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504962/2026	1	ABAÚJTEJ Kft.	2026-12-07	Abaúj Dobozos kakaó 450 ml	10	PIECE	188.24	1788	0.18	322	2110	\N	\N	2026-12-07 16:44:38.481807+00
 5729	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005978	4	Hangony Hús Kft.	2026-11-16	Hangonyi Csípős Kolbász	4.1	kg	2125.98	8716.5	0.27	2353.5	11070	\N	\N	2026-11-20 13:53:06.418776+00
 5730	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005978	5	Hangony Hús Kft.	2026-11-16	Csemege Szalonna	10.7	kg	1283.46	13733	0.27	3707.9	17440.9	\N	\N	2026-11-20 13:53:06.418776+00
 5731	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005978	6	Hangony Hús Kft.	2026-11-16	Csécsi Szalonna	2.5	kg	1417.3228	3543.3	0.27	956.7	4500	\N	\N	2026-11-20 13:53:06.418776+00
 5734	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/111211	1	Kevaimpex Zrt.	2026-11-18	Horváth süti 350-450-500g	18	PIECE	791.338583	14244.09	0.27	3845.91	18090	\N	\N	2026-11-20 13:53:06.418776+00
 5742	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	6	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Szatmári cseresznyepaprika csípős 720ml/350g	4	darab	665.35	2661.4	0.27	718.58	3379.98	\N	\N	2026-11-20 13:53:06.418776+00
-5560	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	15	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Nat. Gomolya sajt	0.2	KILOGRAM	2757.92	524	0.18	94	618	\N	\N	2026-11-20 13:53:05.821518+00
-5561	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	16	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Nat. Gomolya sajt	0.23	KILOGRAM	2757.92	602	0.18	108	710	\N	\N	2026-11-20 13:53:05.821518+00
-5562	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	17	ABAÚJTEJ Kft.	2026-11-09	Abaúj Tejföl 20% 315g	24	PIECE	319.77	7290	0.18	1312	8602	\N	\N	2026-11-20 13:53:05.821518+00
-5563	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Topjoy gyüm.ital pr.paradics.100% 1l	4	darab	361.42	1445.68	0.27	390.33	1836.01	\N	\N	2026-11-20 13:53:05.821518+00
 5743	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	7	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Szatmári káp.t.almapaprika 720ml/350g	4	darab	885.83	3543.32	0.27	956.7	4500.02	\N	\N	2026-11-20 13:53:06.418776+00
 5748	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	12	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát majonéz flakonos 480g	6	darab	518.9	3113.4	0.27	840.62	3954.02	\N	\N	2026-11-20 13:53:06.418776+00
 5749	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	13	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát csemegekuk.szup.édes 340g/285g	6	darab	240.16	1440.96	0.27	389.06	1830.02	\N	\N	2026-11-20 13:53:06.418776+00
 5750	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	14	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Delma tégelyes vajízű 450g	2	darab	385.04	770.08	0.27	207.92	978	\N	\N	2026-11-20 13:53:06.418776+00
 5753	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	17	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Delma tégelyes multivitamin 450g	2	darab	385.04	770.08	0.27	207.92	978	\N	\N	2026-11-20 13:53:06.418776+00
 5754	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	18	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Vellinger erdélyi szalonna f.f.vf.	2.275	kilogramm	2125.2	4834.83	0.27	1305.4	6140.23	\N	\N	2026-11-20 13:53:06.418776+00
+5560	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	15	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Nat. Gomolya sajt	0.2	KILOGRAM	2757.92	524	0.18	94	618	\N	\N	2026-11-20 13:53:05.821518+00
+5561	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	16	ABAÚJTEJ Kft.	2026-11-09	Abaúj Dar.Nat. Gomolya sajt	0.23	KILOGRAM	2757.92	602	0.18	108	710	\N	\N	2026-11-20 13:53:05.821518+00
+5562	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	17	ABAÚJTEJ Kft.	2026-11-09	Abaúj Tejföl 20% 315g	24	PIECE	319.77	7290	0.18	1312	8602	\N	\N	2026-11-20 13:53:05.821518+00
+5563	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Topjoy gyüm.ital pr.paradics.100% 1l	4	darab	361.42	1445.68	0.27	390.33	1836.01	\N	\N	2026-11-20 13:53:05.821518+00
 5755	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	19	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Vellinger erdélyi szalonna f.f.vf.	2.58	kilogramm	2125.2	5483.02	0.27	1480.41	6963.43	\N	\N	2026-11-20 13:53:06.418776+00
 5756	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	20	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Vellinger erdélyi szalonna paprikás f.f.vf.	2.085	kilogramm	2125.2	4431.04	0.27	1196.38	5627.42	\N	\N	2026-11-20 13:53:06.418776+00
 5759	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	23	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát babkonerv vörös kidney 400g/240g	12	darab	311.02	3732.24	0.27	1007.7	4739.94	\N	\N	2026-11-20 13:53:06.418776+00
-5760	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	24	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Delma tégelyes szendvics 450g	2	darab	274.8	549.6	0.27	148.39	697.99	\N	\N	2026-11-20 13:53:06.418776+00
-5761	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	25	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Delma tégelyes sós 450g	2	darab	385.04	770.08	0.27	207.92	978	\N	\N	2026-11-20 13:53:06.418776+00
-5774	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	38	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.fodros nagykocka 500g	6	darab	306.3	1837.8	0.27	496.21	2334.01	\N	\N	2026-11-20 13:53:06.418776+00
-5775	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	39	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.orsó 500g	6	darab	306.3	1837.8	0.27	496.21	2334.01	\N	\N	2026-11-20 13:53:06.418776+00
-5776	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	40	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Baron nagylyukú tömbsajt cca.2,2kg	3.194	kilogramm	2312.71	7386.8	0.18	1329.62	8716.42	\N	\N	2026-11-20 13:53:06.418776+00
-5783	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	47	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát fűszer babérlevél egész 5g	4	darab	85.83	343.32	0.27	92.7	436.02	\N	\N	2026-11-20 13:53:06.418776+00
-5784	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	48	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát fahéj őrölt 20g	3	darab	85.83	257.49	0.27	69.52	327.01	\N	\N	2026-11-20 13:53:06.418776+00
-5787	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	51	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Lucullus kaporlevél szárított 5g	3	darab	98.43	295.29	0.27	79.73	375.02	\N	\N	2026-11-20 13:53:06.418776+00
-5788	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	52	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.szélesmetélt 200g	4	darab	207.874	831.5	0.27	224.5	1056	\N	\N	2026-11-20 13:53:06.418776+00
-5789	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	53	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 8t.gépi csiga 200g	4	darab	287.4	1149.6	0.27	310.39	1459.99	\N	\N	2026-11-20 13:53:06.418776+00
-5790	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	54	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.cérnamet.200g	4	darab	207.874	831.5	0.27	224.5	1056	\N	\N	2026-11-20 13:53:06.418776+00
-5795	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	59	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.szarvacska 500g	5	darab	306.3	1531.5	0.27	413.51	1945.01	\N	\N	2026-11-20 13:53:06.418776+00
-5797	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	61	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.olaszcsavart 500g	5	darab	306.3	1531.5	0.27	413.51	1945.01	\N	\N	2026-11-20 13:53:06.418776+00
-5798	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	62	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	Privát tészta 4t.penne 500g	5	darab	306.3	1531.5	0.27	413.51	1945.01	\N	\N	2026-11-20 13:53:06.418776+00
-5801	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	3	Hús Depó	2026-11-19	CSIRKE PARIZSI FUST.IZU 2200g MASTER GOOD	2.2	KILOGRAM	1639	3605.8	0.27	973.57	4579.37	\N	\N	2026-11-20 13:53:06.418776+00
-5805	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	7	Hús Depó	2026-11-19	EXTRA SONKA 5.4kg-os PAPAI HUS	5.4	KILOGRAM	2999	16194.6	0.27	4372.54	20567.14	\N	\N	2026-11-20 13:53:06.418776+00
-5812	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A06600366/5214/00022	1	OBI HUNGARY RETAIL KFT.	2026-11-18	LAM.POS.SZWR 72H	18	PIECE	13775	0	0	0	0	\N	\N	2026-11-20 13:53:06.418776+00
-5813	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A06600366/5214/00022	2	OBI HUNGARY RETAIL KFT.	2026-11-18	Alátétf.Isofoam	1	PIECE	26450	0	0	0	0	\N	\N	2026-11-20 13:53:06.418776+00
-5814	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-445	1	J & E KFT.	2026-11-19	"A" minőségű étkezési tojás L méret	720	PIECE	61.9047619048	44571.43	0.05	2228.57	46800	\N	\N	2026-11-20 13:53:06.418776+00
-5818	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	Komissiózási díj (1.-)	1	db	0.79	1	0.27	0	1	\N	\N	2026-11-20 13:53:06.418776+00
-5819	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	5	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	Krasno Ősi cseh szalonna	6.14	kg	2652.116	16284	0.27	4397	20681	\N	\N	2026-11-20 13:53:06.418776+00
-5820	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	6	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	PA-ROL fűszeres tepertő	8	kg	2440.15	19521	0.27	5271	24792	\N	\N	2026-11-20 13:53:06.418776+00
-5821	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	7	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	Duda löncshús kb. 1400 gr.	2.7	kg	1570.444	4240	0.27	1145	5385	\N	\N	2026-11-20 13:53:06.418776+00
-5822	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	8	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	PA-ROL göngyölt sült hasaszalonna	3.15	kg	2755	8678	0.27	2343	11021	\N	\N	2026-11-20 13:53:06.418776+00
-5823	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	1	ABAÚJTEJ Kft.	2026-11-20	Abaúj ESL tej 2,8% 1/1	20	PIECE	276.22	5248	0.05	262	5510	\N	\N	2026-11-20 13:53:06.418776+00
-5824	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	2	ABAÚJTEJ Kft.	2026-11-20	Abaúj ESL tej 1,5% 1/1	10	PIECE	276.22	2624	0.05	131	2755	\N	\N	2026-11-20 13:53:06.418776+00
-5825	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	3	ABAÚJTEJ Kft.	2026-11-20	Abaúj Kaukázusi kefír dob.450g ZS	10	PIECE	237.56	2257	0.18	407	2664	\N	\N	2026-11-20 13:53:06.418776+00
-5826	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	4	ABAÚJTEJ Kft.	2026-11-20	Abaúj TÚRÓ 450g fzs	2	PIECE	517.06	982	0.18	177	1159	\N	\N	2026-11-20 13:53:06.418776+00
-5827	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	5	ABAÚJTEJ Kft.	2026-11-20	Abaúj Túró 1/4  tasakos	2	PIECE	345.25	656	0.18	118	774	\N	\N	2026-11-20 13:53:06.418776+00
-5828	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	6	ABAÚJTEJ Kft.	2026-11-20	Abaúj Dar.Füst. Gomolya sajt	0.21	KILOGRAM	2757.92	550	0.18	99	649	\N	\N	2026-11-20 13:53:06.418776+00
-5829	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	7	ABAÚJTEJ Kft.	2026-11-20	Abaúj Dar.Füst. Gomolya sajt	0.27	KILOGRAM	2757.92	708	0.18	127	835	\N	\N	2026-11-20 13:53:06.418776+00
-5831	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	9	ABAÚJTEJ Kft.	2026-11-20	Abaúj Dar.Zöldf.Gomolya sajt	0.33	KILOGRAM	2757.92	864	0.18	156	1020	\N	\N	2026-11-20 13:53:06.418776+00
-5833	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	11	ABAÚJTEJ Kft.	2026-11-20	Abaúj Dar.Nat. Gomolya sajt	0.22	KILOGRAM	2757.92	577	0.18	104	681	\N	\N	2026-11-20 13:53:06.418776+00
-5834	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	12	ABAÚJTEJ Kft.	2026-11-20	Abaúj Tejföl 20% 315g	12	PIECE	319.77	3645	0.18	656	4301	\N	\N	2026-11-20 13:53:06.418776+00
-5836	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049303	1	Hús Depó	2026-11-20	IZES MAJAS 200g KAISER	-10	PIECE	235	-2350	0.27	-634.5	-2984.5	\N	\N	2026-11-20 13:53:06.418776+00
-6553	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227570	1	SZÉKELY ERZSÉBET	2026-11-18	Kocsonya	50	PIECE	1000	50000	0	0	50000	\N	\N	2026-11-21 13:17:02.585149+00
-13959	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006018	6	Hangony Hús Kft.	2026-11-30	Hangonyi Csípős Kolbász	4.1	kg	2125.98	8716.5	0.27	2353.5	11070	\N	\N	2026-11-30 16:39:28.761476+00
 5564	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	2	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Sió Natura ananász 100% 1l	4	darab	964.57	3858.28	0.27	1041.74	4900.02	\N	\N	2026-11-20 13:53:05.821518+00
 5565	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	3	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Sió Natura almalé 100% 1l	4	darab	578.74	2314.96	0.27	625.04	2940	\N	\N	2026-11-20 13:53:05.821518+00
+13959	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006018	6	Hangony Hús Kft.	2026-11-30	Hangonyi Csípős Kolbász	4.1	kg	2125.98	8716.5	0.27	2353.5	11070	\N	\N	2026-11-30 16:39:28.761476+00
+14786	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A/A30500213/1129/00010	1	OMV HUNGÁRIA ÁSVÁNYOLAJ KFT	2026-11-30	*6 OMV Super 95 #NB#	34.94	PIECE	573	0	0	0	0	\N	\N	2026-12-01 23:33:14.461968+00
+6554	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227570	2	SZÉKELY ERZSÉBET	2026-11-18	Burgonya saláta	5	PIECE	1200	6000	0	0	6000	\N	\N	2026-11-21 13:17:02.585149+00
+6558	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	3	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Rétes almás csom. 100 g	6	db	340	2040	0.18	367	2407	\N	\N	2026-11-21 13:17:02.585149+00
+6559	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	4	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Rétes, mákos csom. 100 g	6	db	340	2040	0.18	367	2407	\N	\N	2026-11-21 13:17:02.585149+00
+6560	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	5	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Rétes, meggyes csom. 100 g	6	db	340	2040	0.18	367	2407	\N	\N	2026-11-21 13:17:02.585149+00
+6561	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	6	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Rétes, túrós csom. 100 g	16	db	340	5440	0.18	979	6419	\N	\N	2026-11-21 13:17:02.585149+00
+6562	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	7	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Tejes kifli 5 db/ csomag	20	cs	245	4900	0.18	882	5782	\N	\N	2026-11-21 13:17:02.585149+00
 8923	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	2	Hangony Hús Kft.	2026-11-23	Sütnivaló kolbász	18	kg	1574.8	28346.4	0.27	7653.5	35999.9	\N	\N	2026-11-24 15:36:25.266604+00
 8925	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	4	Hangony Hús Kft.	2026-11-23	Hangonyi Csípős Kolbász	6.4	kg	2125.98	13606.3	0.27	3673.7	17280	\N	\N	2026-11-24 15:36:25.266604+00
 8926	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	5	Hangony Hús Kft.	2026-11-23	Csemege Szalonna	10	kg	1299.2126	12992.1	0.27	3507.9	16500	\N	\N	2026-11-24 15:36:25.266604+00
 8927	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	6	Hangony Hús Kft.	2026-11-23	Csécsi Szalonna	4.5	kg	1417.3228	6378	0.27	1722.1	8100.1	\N	\N	2026-11-24 15:36:25.266604+00
 8928	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	7	Hangony Hús Kft.	2026-11-23	Parasztmájas	1.3	kg	1574.8	2047.2	0.27	552.7	2599.9	\N	\N	2026-11-24 15:36:25.266604+00
-8929	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	8	Hangony Hús Kft.	2026-11-23	Füstölt Tarja	1.6	kg	2204.7244	3527.6	0.27	952.5	4480.1	\N	\N	2026-11-24 15:36:25.266604+00
-14786	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A/A30500213/1129/00010	1	OMV HUNGÁRIA ÁSVÁNYOLAJ KFT	2026-11-30	*6 OMV Super 95 #NB#	34.94	PIECE	573	0	0	0	0	\N	\N	2026-12-01 23:33:14.461968+00
 5566	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	4	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Koronás kristálycukor 1kg	10	darab	265.35	2653.5	0.27	716.45	3369.95	\N	\N	2026-11-20 13:53:05.821518+00
-6554	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227570	2	SZÉKELY ERZSÉBET	2026-11-18	Burgonya saláta	5	PIECE	1200	6000	0	0	6000	\N	\N	2026-11-21 13:17:02.585149+00
-6558	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	3	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Rétes almás csom. 100 g	6	db	340	2040	0.18	367	2407	\N	\N	2026-11-21 13:17:02.585149+00
-6559	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	4	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Rétes, mákos csom. 100 g	6	db	340	2040	0.18	367	2407	\N	\N	2026-11-21 13:17:02.585149+00
-6560	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	5	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Rétes, meggyes csom. 100 g	6	db	340	2040	0.18	367	2407	\N	\N	2026-11-21 13:17:02.585149+00
+8929	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	8	Hangony Hús Kft.	2026-11-23	Füstölt Tarja	1.6	kg	2204.7244	3527.6	0.27	952.5	4480.1	\N	\N	2026-11-24 15:36:25.266604+00
 8930	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	9	Hangony Hús Kft.	2026-11-23	Füstölt Karaj	0.8	kg	2519.6929	2015.8	0.27	544.3	2560.1	\N	\N	2026-11-24 15:36:25.266604+00
 9727	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FO10065/2026	3	Parketta Technika Shop Kft.	2026-11-25	Arbiton Sprintus 3 mm 6,44 m	1	PIECE	3544.1	3544	0.27	957	4501	\N	\N	2026-11-25 15:21:14.845896+00
 13932	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	12	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Nat. Gomolya sajt	0.28	KILOGRAM	2757.92	733	0.18	132	865	\N	\N	2026-11-30 16:39:28.761476+00
 13933	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	13	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Füst. Gomolya sajt	0.22	KILOGRAM	2757.92	577	0.18	104	681	\N	\N	2026-11-30 16:39:28.761476+00
-6561	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	6	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Rétes, túrós csom. 100 g	16	db	340	5440	0.18	979	6419	\N	\N	2026-11-21 13:17:02.585149+00
-6562	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	7	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Tejes kifli 5 db/ csomag	20	cs	245	4900	0.18	882	5782	\N	\N	2026-11-21 13:17:02.585149+00
 13934	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	14	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Zöldf.Gomolya sajt	0.3	KILOGRAM	2757.92	786	0.18	142	928	\N	\N	2026-11-30 16:39:28.761476+00
-9667	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	12	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kinga csirkemell csemege 2kg	2	kilogramm	2172.44	4344.88	0.27	1173.12	5518	\N	\N	2026-11-25 15:21:14.845896+00
-9669	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	14	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Visszaváltási díj DRS 12	12	darab	50	600	0	0	600	\N	\N	2026-11-25 15:21:14.845896+00
-12156	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	25	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	St. Hubertus 0,2 33% DRS	5	PIECE	1243.3071	6216.54	0.27	1678.46	7895	\N	\N	2026-11-28 13:58:03.662701+00
+11341	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	4	KORCSMÁRSZKI GERGŐ	2026-11-26	Lefolyó tisztitó	20	PIECE	1968.5039370079	39370.08	0.27	10629.92	50000	\N	\N	2026-11-27 14:46:37.676312+00
+11342	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	5	KORCSMÁRSZKI GERGŐ	2026-11-26	Jar mosogatószer	20	PIECE	1968.5039370079	39370.08	0.27	10629.92	50000	\N	\N	2026-11-27 14:46:37.676312+00
+11343	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	6	KORCSMÁRSZKI GERGŐ	2026-11-26	Clin ablaktisztitó	20	PIECE	1181.1023622047	23622.05	0.27	6377.95	30000	\N	\N	2026-11-27 14:46:37.676312+00
 5578	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	16	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Roberto kenyér durumlisztből szel.400g	2	darab	507.6271	1015.25	0.18	182.75	1198	\N	\N	2026-11-20 13:53:05.821518+00
 5579	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	17	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Jager sajt hasáb cca.2,5kg	2.41	kilogramm	1651.69	3980.57	0.18	716.5	4697.08	\N	\N	2026-11-20 13:53:05.821518+00
 5580	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	18	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Camping sajt lapka cheddar 100g	3	darab	236.44	709.32	0.18	127.68	837	\N	\N	2026-11-20 13:53:05.821518+00
-12191	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	17	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	MESTER ÉPÍT.RAGSZTÓ, 35061000	2	PIECE	2599	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-11341	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	4	KORCSMÁRSZKI GERGŐ	2026-11-26	Lefolyó tisztitó	20	PIECE	1968.5039370079	39370.08	0.27	10629.92	50000	\N	\N	2026-11-27 14:46:37.676312+00
 5581	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	19	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Camping sajt lapka natúr 100g	3	darab	236.44	709.32	0.18	127.68	837	\N	\N	2026-11-20 13:53:05.821518+00
 5582	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	20	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Medve kördobozos sajt natúr 140g	5	darab	456.78	2283.9	0.18	411.1	2695	\N	\N	2026-11-20 13:53:05.821518+00
 5583	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	21	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Medve kördobozos sajt csípőspapr.140g	3	darab	456.78	1370.34	0.18	246.66	1617	\N	\N	2026-11-20 13:53:05.821518+00
-11342	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	5	KORCSMÁRSZKI GERGŐ	2026-11-26	Jar mosogatószer	20	PIECE	1968.5039370079	39370.08	0.27	10629.92	50000	\N	\N	2026-11-27 14:46:37.676312+00
-11343	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	6	KORCSMÁRSZKI GERGŐ	2026-11-26	Clin ablaktisztitó	20	PIECE	1181.1023622047	23622.05	0.27	6377.95	30000	\N	\N	2026-11-27 14:46:37.676312+00
+6563	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	8	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Vizes zsemle 260 g 5 db	20	cs	245	4900	0.18	882	5782	\N	\N	2026-11-21 13:17:02.585149+00
+6564	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Coca cola cherry pet sz.üdítő 1,75l DRS	8	darab	487.4	3899.2	0.27	1052.78	4951.98	\N	\N	2026-11-21 13:17:02.585149+00
 5584	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	22	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Camping sajt lapka ementáli 100g	2	darab	236.44	472.88	0.18	85.12	558	\N	\N	2026-11-20 13:53:05.821518+00
 5585	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	23	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Hajdú juhtúró tömlős 100g	5	darab	278.81	1394.05	0.18	250.93	1644.98	\N	\N	2026-11-20 13:53:05.821518+00
 5586	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	24	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Talléros tömlős sajt sonkás 100g	3	darab	151.69	455.07	0.18	81.91	536.98	\N	\N	2026-11-20 13:53:05.821518+00
 5588	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	26	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Privát ételecet 10% 1l	4	darab	243.31	973.24	0.27	262.77	1236.01	\N	\N	2026-11-20 13:53:06.418776+00
-6563	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	8	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	Vizes zsemle 260 g 5 db	20	cs	245	4900	0.18	882	5782	\N	\N	2026-11-21 13:17:02.585149+00
-6564	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Coca cola cherry pet sz.üdítő 1,75l DRS	8	darab	487.4	3899.2	0.27	1052.78	4951.98	\N	\N	2026-11-21 13:17:02.585149+00
 6565	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	2	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 14	8	darab	50	400	0	0	400	\N	\N	2026-11-21 13:17:02.585149+00
 6566	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	3	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pepsi Cola 2l Pet DRS	16	darab	428.35	6853.6	0.27	1850.47	8704.07	\N	\N	2026-11-21 13:17:02.585149+00
-6567	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	4	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 13	16	darab	50	800	0	0	800	\N	\N	2026-11-21 13:17:02.585149+00
-6569	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	6	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 13	12	darab	50	600	0	0	600	\N	\N	2026-11-21 13:17:02.585149+00
-6570	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	7	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Fanta narancs pet sz.üdítő 1,75l DRS	16	darab	487.4	7798.4	0.27	2105.57	9903.97	\N	\N	2026-11-21 13:17:02.585149+00
-6571	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 14	16	darab	50	800	0	0	800	\N	\N	2026-11-21 13:17:02.585149+00
-6572	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Márka kaktusz limonádé pet 2l DRS	12	darab	271.65	3259.8	0.27	880.15	4139.95	\N	\N	2026-11-21 13:17:02.585149+00
-6573	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	10	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 13	12	darab	50	600	0	0	600	\N	\N	2026-11-21 13:17:02.585149+00
-6577	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	14	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 13	12	darab	50	600	0	0	600	\N	\N	2026-11-21 13:17:02.585149+00
-6578	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	15	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Márka cola 2l pet DRS	12	darab	271.65	3259.8	0.27	880.15	4139.95	\N	\N	2026-11-21 13:17:02.585149+00
-6579	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	16	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 13	12	darab	50	600	0	0	600	\N	\N	2026-11-21 13:17:02.585149+00
-6580	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	17	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Kinley tonic zero pet.sz.üdítő 1,5l DRS	8	darab	487.4	3899.2	0.27	1052.78	4951.98	\N	\N	2026-11-21 13:17:02.585149+00
-7362	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Eduscho FAMILY 250g	12	darab	959.84	11518.08	0.27	3109.88	14627.96	\N	\N	2026-11-22 13:08:05.946776+00
-7363	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	10	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöske szirup szamócapet 1l DRS	6	darab	566.14	3396.84	0.27	917.15	4313.99	\N	\N	2026-11-22 13:08:05.946776+00
-7364	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	11	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
-7372	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	19	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
-7373	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	20	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Pölöske szirup cseresznye pet 1l DRS	6	darab	566.14	3396.84	0.27	917.15	4313.99	\N	\N	2026-11-22 13:08:05.946776+00
-7374	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	21	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 17	6	darab	50	300	0	0	300	\N	\N	2026-11-22 13:08:05.946776+00
-7378	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	25	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát ételecet 20% 1l	6	darab	303.15	1818.9	0.27	491.1	2310	\N	\N	2026-11-22 13:08:05.946776+00
-7379	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	26	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Olympos Citromlé 40% 1l DRS	12	darab	263.78	3165.36	0.27	854.65	4020.01	\N	\N	2026-11-22 13:08:05.946776+00
-7380	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	27	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Visszaváltási díj DRS 06	12	darab	50	600	0	0	600	\N	\N	2026-11-22 13:08:05.946776+00
-7381	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	28	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Sunny étolaj napraforgó 1l	20	darab	594.49	11889.8	0.27	3210.25	15100.05	\N	\N	2026-11-22 13:08:05.946776+00
-7384	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	31	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Laskodi tészta nagykocka 4t.250g	10	darab	329.92	3299.2	0.27	890.78	4189.98	\N	\N	2026-11-22 13:08:05.946776+00
-7385	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	32	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Laskodi tészta cérnametélt 4t.250g	5	darab	306.3	1531.5	0.27	413.51	1945.01	\N	\N	2026-11-22 13:08:05.946776+00
-7388	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	35	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Laskodi 4tojásos rövidcsö 400g	5	darab	392.91	1964.55	0.27	530.43	2494.98	\N	\N	2026-11-22 13:08:05.946776+00
-7389	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	36	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Laskodi kiskocka 8tojásos 200g	5	darab	298.43	1492.15	0.27	402.88	1895.03	\N	\N	2026-11-22 13:08:05.946776+00
-7390	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	37	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Kometa sertésvirsli műbeles vg.	2.106	kilogramm	1463.78	3082.72	0.27	832.33	3915.06	\N	\N	2026-11-22 13:08:05.946776+00
-7391	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	38	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát tészta 4t.szarvacska 500g	4	darab	306.2992	1225.2	0.27	330.8	1556	\N	\N	2026-11-22 13:08:05.946776+00
-7392	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	39	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát tészta 4t.kagyló 500g	4	darab	306.2992	1225.2	0.27	330.8	1556	\N	\N	2026-11-22 13:08:05.946776+00
-7393	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	40	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát tészta 4t.orsó 500g	4	darab	306.2992	1225.2	0.27	330.8	1556	\N	\N	2026-11-22 13:08:05.946776+00
-7394	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	41	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Coffeeta classic kávéfehérítő ut.200g	3	darab	303.15	909.45	0.27	245.55	1155	\N	\N	2026-11-22 13:08:05.946776+00
-7400	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	47	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát tészta 4t.penne 500g	4	darab	306.2992	1225.2	0.27	330.8	1556	\N	\N	2026-11-22 13:08:05.946776+00
+9667	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	12	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kinga csirkemell csemege 2kg	2	kilogramm	2172.44	4344.88	0.27	1173.12	5518	\N	\N	2026-11-25 15:21:14.845896+00
+9669	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	14	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Visszaváltási díj DRS 12	12	darab	50	600	0	0	600	\N	\N	2026-11-25 15:21:14.845896+00
+12156	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	25	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	St. Hubertus 0,2 33% DRS	5	PIECE	1243.3071	6216.54	0.27	1678.46	7895	\N	\N	2026-11-28 13:58:03.662701+00
+12191	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	17	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	MESTER ÉPÍT.RAGSZTÓ, 35061000	2	PIECE	2599	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
 19388	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	17	Fine Sweet Kft	2026-12-07	Kazy 2kg Sós vegyes teasüti	3	DB	7194.9153	21584.75	0.18	3885.25	25470	\N	\N	2026-12-07 16:44:38.481807+00
-16571	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24146	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	PA-ROL tepertő	2	kg	2361.41	4723	0.27	1275	5998	\N	\N	2026-12-04 05:47:23.362764+00
 5830	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504691/2026	8	ABAÚJTEJ Kft.	2026-11-20	Abaúj Dar.Zöldf.Gomolya sajt	0.35	KILOGRAM	2757.92	917	0.18	165	1082	\N	\N	2026-11-20 13:53:06.418776+00
 7402	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	49	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Privát tészta 4t.spagetti 500g	5	darab	306.2992	1531.5	0.27	413.5	1945	\N	\N	2026-11-22 13:08:05.946776+00
 7411	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	58	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Milka tejcs.bubbly kókusz 97g	3	darab	408.66	1225.98	0.27	331.01	1556.99	\N	\N	2026-11-22 13:08:05.946776+00
+16571	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24146	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	PA-ROL tepertő	2	kg	2361.41	4723	0.27	1275	5998	\N	\N	2026-12-04 05:47:23.362764+00
 7412	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	59	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Milka Alpesi tej 90g	7	darab	361.42	2529.94	0.27	683.08	3213.02	\N	\N	2026-11-22 13:08:05.946776+00
-7413	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	60	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Milka csok.bubbly 90g	3	darab	361.42	1084.26	0.27	292.75	1377.01	\N	\N	2026-11-22 13:08:05.946776+00
-7414	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	61	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Milka csok.bubbly white 95g	3	darab	361.42	1084.26	0.27	292.75	1377.01	\N	\N	2026-11-22 13:08:05.946776+00
-7415	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	62	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	Kinder Meglepetés 20g	47	darab	298.43	14026.21	0.27	3787.08	17813.29	\N	\N	2026-11-22 13:08:05.946776+00
-8174	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7024096735	4	ÉRV. Zrt.	2026-11-23	Vízmérőn mért ivóvíz fogyasztással arányos díj	0	CUBIC_METER	623	0	0.27	0	0	\N	\N	2026-11-23 15:44:52.334209+00
-8176	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7024096735	6	ÉRV. Zrt.	2026-11-23	Áthárított vízterhelési díj	0	CUBIC_METER	4.28	0	0.27	0	0	\N	\N	2026-11-23 15:44:52.334209+00
-8177	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7024096736	1	ÉRV. Zrt.	2026-11-23	Ivóvíz szolgáltatás  alapdíj*  vagy átalánydíj	2	MONTH	910	1820	0.27	491	2311	\N	\N	2026-11-23 15:44:52.334209+00
-8186	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7024096736	10	ÉRV. Zrt.	2026-11-23	Áthárított vízterhelési díj	-2	CUBIC_METER	4.28	-9	0.27	-2	-11	\N	\N	2026-11-23 15:44:52.334209+00
-8187	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23298	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-23	PA-ROL fokhagymás tepertő	2	kg	2440.15	4880	0.27	1318	6198	\N	\N	2026-11-23 15:44:52.334209+00
-8188	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23298	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-23	PA-ROL tepertő	8	kg	2361.41	18891	0.27	5101	23992	\N	\N	2026-11-23 15:44:52.334209+00
-8192	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23298	6	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-23	Kométa Téli szalámi kis rúd "A" 400gr. egaliz.	4	db	1574.4	6298	0.27	1700	7998	\N	\N	2026-11-23 15:44:52.334209+00
-8193	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23298	7	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-23	Kp. kerekítés 5- Ft-ra	1	db	2.25	2	0	0	2	\N	\N	2026-11-23 15:44:52.334209+00
-8922	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005998	1	Hangony Hús Kft.	2026-11-23	Májas Hurka	22	kg	1102.36	24251.9	0.27	6548	30799.9	\N	\N	2026-11-24 15:36:25.266604+00
-9657	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	2	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna f.f.vf.	2.12	kilogramm	2125.2	4505.42	0.27	1216.46	5721.89	\N	\N	2026-11-25 15:21:14.845896+00
-9658	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	3	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna paprikás f.f.vf.	1.31	kilogramm	2125.2	2784.01	0.27	751.68	3535.7	\N	\N	2026-11-25 15:21:14.845896+00
-9660	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	5	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna f.f.vf.	1.64	kilogramm	2125.2	3485.33	0.27	941.04	4426.37	\N	\N	2026-11-25 15:21:14.845896+00
-9661	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	6	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Vellinger erdélyi szalonna paprikás f.f.vf.	2.33	kilogramm	2125.2	4951.72	0.27	1336.96	6288.68	\N	\N	2026-11-25 15:21:14.845896+00
-9664	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Duda löncshús	1.339	kilogramm	1652.76	2213.05	0.27	597.52	2810.57	\N	\N	2026-11-25 15:21:14.845896+00
-9670	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	15	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kubu Play s.répa-málna-lime 0,4l DRS	12	darab	188.19	2258.28	0.27	609.74	2868.02	\N	\N	2026-11-25 15:21:14.845896+00
-9671	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	16	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Visszaváltási díj DRS 12	12	darab	50	600	0	0	600	\N	\N	2026-11-25 15:21:14.845896+00
-9672	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	17	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Benei nápolyi vaníliás ldg 4kg	4	kilogramm	2361.42	9445.68	0.27	2550.33	11996.01	\N	\N	2026-11-25 15:21:14.845896+00
-9673	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	18	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	7Days croissant midi sárgabarack 60g	20	darab	160.17	3203.4	0.18	576.61	3780.01	\N	\N	2026-11-25 15:21:14.845896+00
-9674	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	19	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	7Days midi croissant pezsgőkrémes 60g	20	darab	160.17	3203.4	0.18	576.61	3780.01	\N	\N	2026-11-25 15:21:14.845896+00
-9675	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	20	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	7Days croissant oreo 60g	20	darab	160.17	3203.4	0.18	576.61	3780.01	\N	\N	2026-11-25 15:21:14.845896+00
-9676	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	21	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	7Days croissant kakaós 60g	30	darab	160.17	4805.1	0.18	864.92	5670.02	\N	\N	2026-11-25 15:21:14.845896+00
-9679	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	24	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Zott protein drink pisztácia 250ml	1	darab	300	300	0.18	54	354	\N	\N	2026-11-25 15:21:14.845896+00
-9680	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	25	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Privát babkonerv vörös kidney 400g/240g	12	darab	311.02	3732.24	0.27	1007.7	4739.94	\N	\N	2026-11-25 15:21:14.845896+00
-9681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	26	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Tauris király szalámi vg.cca.0,6kg	0.654	kilogramm	3227.56	2110.82	0.27	569.92	2680.75	\N	\N	2026-11-25 15:21:14.845896+00
-9682	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	27	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Tauris canada vg.cca.1kg	1.488	kilogramm	2833.86	4216.78	0.27	1138.53	5355.32	\N	\N	2026-11-25 15:21:14.845896+00
-9693	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	38	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Chimax édes-csipős chili szósz 250ml	2	darab	574.02	1148.04	0.27	309.97	1458.01	\N	\N	2026-11-25 15:21:14.845896+00
-9694	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	39	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Chimax csípős chili szósz fokh.250ml	2	darab	731.5	1463	0.27	395.01	1858.01	\N	\N	2026-11-25 15:21:14.845896+00
-9695	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	40	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kaiser májas pizzás 120g	2	darab	185.83	371.66	0.27	100.35	472.01	\N	\N	2026-11-25 15:21:14.845896+00
-9696	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	41	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kaiser májas 120g	3	darab	185.83	557.49	0.27	150.52	708.01	\N	\N	2026-11-25 15:21:14.845896+00
-9698	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	43	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kaiser májas csabai kolbászos 120g	3	darab	156.69	470.07	0.27	126.92	596.99	\N	\N	2026-11-25 15:21:14.845896+00
-9699	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	44	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Kaiser májas majorannás 120g	4	darab	185.83	743.32	0.27	200.7	944.02	\N	\N	2026-11-25 15:21:14.845896+00
-9705	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	50	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Orbit drazsé peppermint bottle 64g	1	darab	736.22	736.22	0.27	198.78	935	\N	\N	2026-11-25 15:21:14.845896+00
-9706	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	51	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Delma tégelyes joghurt ízű 450g	2	darab	385.04	770.08	0.27	207.92	978	\N	\N	2026-11-25 15:21:14.845896+00
-9707	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	52	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Delma tégelyes multivitamin 450g	2	darab	385.04	770.08	0.27	207.92	978	\N	\N	2026-11-25 15:21:14.845896+00
-9708	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	53	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Delma tégelyes szendvics 450g	2	darab	274.8	549.6	0.27	148.39	697.99	\N	\N	2026-11-25 15:21:14.845896+00
-9709	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	54	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Delma tégelyes vajízű 450g	2	darab	385.04	770.08	0.27	207.92	978	\N	\N	2026-11-25 15:21:14.845896+00
-9710	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	55	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Rama sütőmargarin 250g	3	darab	298.43	895.29	0.27	241.73	1137.02	\N	\N	2026-11-25 15:21:14.845896+00
-9711	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	56	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Royal Hollandia gouda sajt cca.3kg	3.218	kilogramm	1948.31	6269.66	0.18	1128.54	7398.2	\N	\N	2026-11-25 15:21:14.845896+00
-9712	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	57	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Jager sajt hasáb cca.2,5kg	2.484	kilogramm	1686.44	4189.12	0.18	754.04	4943.16	\N	\N	2026-11-25 15:21:14.845896+00
-9713	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	58	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Mecom toast sonkás szelet cca.3,6kg	3.586	kilogramm	1707.87	6124.42	0.27	1653.59	7778.02	\N	\N	2026-11-25 15:21:14.845896+00
-9714	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	59	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Chimax Marha erős chili szósz 0,5l	6	darab	1038.58	6231.48	0.27	1682.5	7913.98	\N	\N	2026-11-25 15:21:14.845896+00
-9715	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	60	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Jager sajt hasáb cca.2,5kg	2.3	kilogramm	1686.44	3878.81	0.18	698.19	4577	\N	\N	2026-11-25 15:21:14.845896+00
-9716	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	61	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Chili marha extr.fokhagymás szósz 500ml	6	darab	1243.31	7459.86	0.27	2014.16	9474.02	\N	\N	2026-11-25 15:21:14.845896+00
-9717	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	62	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	Gala Édes csípős chili szósz 655g	4	darab	833.86	3335.44	0.27	900.57	4236.01	\N	\N	2026-11-25 15:21:14.845896+00
-9729	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375388	1	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-11-24	DF KOLBÁSZ	2.1	KILOGRAM	2755.91	5787.41	0.27	1562.6	7350.01	\N	\N	2026-11-25 15:21:14.845896+00
-9730	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375388	2	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-11-24	DV KOLBÁSZ	4.1	KILOGRAM	2755.91	11299.23	0.27	3050.79	14350.02	\N	\N	2026-11-25 15:21:14.845896+00
-10516	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KS-726016S-2026/1015	1	MÁLYI KÖZSÉG ÖNKORMÁNYZATA	2026-11-26	piac helypénz	4	alkalom	2362.204724	9449	0.27	2551	12000	\N	\N	2026-11-26 14:48:08.39464+00
-10517	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Milka csok.bubbly white 95g	30	darab	361.42	10842.6	0.27	2927.5	13770.1	\N	\N	2026-11-26 14:48:08.39464+00
-10520	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	4	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Snickers szelet 50g	100	darab	214.17	21417	0.27	5782.59	27199.59	\N	\N	2026-11-26 14:48:08.39464+00
-10521	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	5	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Sport szelet white 31g	91	darab	121.26	11034.66	0.27	2979.36	14014.02	\N	\N	2026-11-26 14:48:08.39464+00
-10522	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	6	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Bounty szelet tejcsok.57g	102	darab	214.17	21845.34	0.27	5898.24	27743.58	\N	\N	2026-11-26 14:48:08.39464+00
+10523	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	7	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Sport szelet 31g	9	darab	121.26	1091.34	0.27	294.66	1386	\N	\N	2026-11-26 14:48:08.39464+00
+10524	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	BALATON Ét 27g	96	darab	94.41	9063.36	0.27	2447.11	11510.47	\N	\N	2026-11-26 14:48:08.39464+00
+10525	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Mikulás tasak 1oldalt 15x25cm	100	darab	11.02	1102	0.27	297.54	1399.54	\N	\N	2026-11-26 14:48:08.39464+00
+11321	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	PA-ROL sertészsír 1 kg poharas	22	kg	786.6	17305	0.27	4672	21977	\N	\N	2026-11-27 14:46:37.292269+00
+11322	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	Komissiózási díj (1.-)	1	db	0.79	1	0.27	0	1	\N	\N	2026-11-27 14:46:37.292269+00
+11323	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	PA-ROL fűszeres tepertő	8	kg	2440.15	19522	0.27	5271	24793	\N	\N	2026-11-27 14:46:37.292269+00
+11324	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	PA-ROL tepertő	6	kg	2361.41	14168	0.27	3825	17993	\N	\N	2026-11-27 14:46:37.292269+00
+11325	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	5	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	Kp. kerekítés 5- Ft-ra	1	db	0.54	1	0	0	1	\N	\N	2026-11-27 14:46:37.292269+00
 5589	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	27	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Talléros tömlős zöldfűszeres sajt 100g	2	darab	151.69	303.38	0.18	54.61	357.99	\N	\N	2026-11-20 13:53:06.418776+00
 5590	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	28	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	Konyha só finom 1kg	4	darab	224.41	897.64	0.27	242.36	1140	\N	\N	2026-11-20 13:53:06.418776+00
 5591	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26004837	1	Fine Sweet Kft	2026-11-09	Kézműves Tallér Köményes 2kg	1	DB	6567.7966	6567.8	0.18	1182.2	7750	\N	\N	2026-11-20 13:53:06.418776+00
@@ -7100,29 +7249,19 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5602	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	4	Kevaimpex Zrt.	2026-11-09	Dr.Gerard creamy fingers 170g	2	PIECE	439.830508	879.66	0.18	158.34	1038	\N	\N	2026-11-20 13:53:06.418776+00
 5603	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	5	Kevaimpex Zrt.	2026-11-09	Dr.Gerard csokis perec    165g	2	PIECE	377.173228	754.35	0.27	203.67	958.02	\N	\N	2026-11-20 13:53:06.418776+00
 5608	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	10	Kevaimpex Zrt.	2026-11-09	GI Tonhal EXOTIC 185g	3	PIECE	471.653543	1414.96	0.27	382.04	1797	\N	\N	2026-11-20 13:53:06.418776+00
-10523	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	7	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Sport szelet 31g	9	darab	121.26	1091.34	0.27	294.66	1386	\N	\N	2026-11-26 14:48:08.39464+00
-10524	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	BALATON Ét 27g	96	darab	94.41	9063.36	0.27	2447.11	11510.47	\N	\N	2026-11-26 14:48:08.39464+00
-10525	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	Mikulás tasak 1oldalt 15x25cm	100	darab	11.02	1102	0.27	297.54	1399.54	\N	\N	2026-11-26 14:48:08.39464+00
-11321	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	PA-ROL sertészsír 1 kg poharas	22	kg	786.6	17305	0.27	4672	21977	\N	\N	2026-11-27 14:46:37.292269+00
-11322	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	Komissiózási díj (1.-)	1	db	0.79	1	0.27	0	1	\N	\N	2026-11-27 14:46:37.292269+00
-11323	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	PA-ROL fűszeres tepertő	8	kg	2440.15	19522	0.27	5271	24793	\N	\N	2026-11-27 14:46:37.292269+00
-11324	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	PA-ROL tepertő	6	kg	2361.41	14168	0.27	3825	17993	\N	\N	2026-11-27 14:46:37.292269+00
-11325	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	5	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	Kp. kerekítés 5- Ft-ra	1	db	0.54	1	0	0	1	\N	\N	2026-11-27 14:46:37.292269+00
-12138	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	7	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Unicum 0,5 40% DRS	4	PIECE	3936.2205	15744.88	0.27	4251.12	19996	\N	\N	2026-11-28 13:58:03.662701+00
-12139	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	8	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	4	PIECE	50	200	0	0	200	\N	\N	2026-11-28 13:58:03.662701+00
-12140	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	9	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Jim Beam 0,5 40% DRS Bourbon.W.	1	PIECE	4837.7953	4837.8	0.27	1306.2	6144	\N	\N	2026-11-28 13:58:03.662701+00
-12141	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	10	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	1	PIECE	50	50	0	0	50	\N	\N	2026-11-28 13:58:03.662701+00
-12142	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	11	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Jack Daniel&apos;s 0,5l 40% DRS	1	PIECE	5255.1181	5255.12	0.27	1418.88	6674	\N	\N	2026-11-28 13:58:03.662701+00
-12145	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	14	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	1	PIECE	50	50	0	0	50	\N	\N	2026-11-28 13:58:03.662701+00
-12146	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	15	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Zubrowka Biala 0,2l 37,5% DRS 24/#	10	PIECE	952.7559	9527.56	0.27	2572.44	12100	\N	\N	2026-11-28 13:58:03.662701+00
-12147	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	16	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	10	PIECE	50	500	0	0	500	\N	\N	2026-11-28 13:58:03.662701+00
-12148	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	17	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Royal Vodka 0,2L 37,5% 24/#	10	PIECE	952.7559	9527.56	0.27	2572.44	12100	\N	\N	2026-11-28 13:58:03.662701+00
-12149	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	18	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Royal Meggy 0,2l 26% 24/#	5	PIECE	952.7559	4763.78	0.27	1286.22	6050	\N	\N	2026-11-28 13:58:03.662701+00
-12150	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	19	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Royal Sárgabarack 0,2l 26% 24/#	5	PIECE	952.7559	4763.78	0.27	1286.22	6050	\N	\N	2026-11-28 13:58:03.662701+00
-12151	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	20	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Kunság szilva ízű szi. 0,2 33%	5	PIECE	711.0236	3555.12	0.27	959.88	4515	\N	\N	2026-11-28 13:58:03.662701+00
+12152	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	21	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+0,2-es Szeszes üveg	5	PIECE	74.8031	374.02	0.27	100.98	475	\N	\N	2026-11-28 13:58:03.662701+00
+12153	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	22	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+36 fh kunságszesz rekesz	1	PIECE	1574.8031	1574.8	0.27	425.2	2000	\N	\N	2026-11-28 13:58:03.662701+00
+12154	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	23	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Kun Mátyás keserű 30% 0,5	2	PIECE	2044.0945	4088.19	0.27	1103.81	5192	\N	\N	2026-11-28 13:58:03.662701+00
+12155	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	24	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+0,5-ös Szeszes üveg	2	PIECE	110.2362	220.47	0.27	59.53	280	\N	\N	2026-11-28 13:58:03.662701+00
+12157	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	26	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	5	PIECE	50	250	0	0	250	\N	\N	2026-11-28 13:58:03.662701+00
+12158	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	27	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	St. Hubertus 0,5 33% DRS	1	PIECE	2833.8583	2833.86	0.27	765.14	3599	\N	\N	2026-11-28 13:58:03.662701+00
+12159	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	28	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	1	PIECE	50	50	0	0	50	\N	\N	2026-11-28 13:58:03.662701+00
+12161	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	30	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+0,5-ös Szeszes üveg	2	PIECE	-110.236	-220.47	0.27	-59.53	-280	\N	\N	2026-11-28 13:58:03.662701+00
+12162	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	31	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+0,2-es Szeszes üveg	21	PIECE	-74.8031	-1570.87	0.27	-424.13	-1995	\N	\N	2026-11-28 13:58:03.662701+00
+12163	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	32	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+36 fh kunságszesz rekesz	1	PIECE	-1574.8	-1574.8	0.27	-425.2	-2000	\N	\N	2026-11-28 13:58:03.662701+00
+12164	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23703	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-27	PA-ROL sertészsír 1 kg poharas	-22	kg	786.6	-17306	0.27	-4672	-21978	\N	\N	2026-11-28 13:58:03.662701+00
 13949	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23767	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-30	PA-ROL tepertő	8	kg	2361.41	18891	0.27	5101	23992	\N	\N	2026-11-30 16:39:28.761476+00
 13950	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23767	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-30	Kp. kerekítés 5- Ft-ra	1	db	-1.17	-1	0	0	-1	\N	\N	2026-11-30 16:39:28.761476+00
-12152	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	21	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+0,2-es Szeszes üveg	5	PIECE	74.8031	374.02	0.27	100.98	475	\N	\N	2026-11-28 13:58:03.662701+00
 5629	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	31	Kevaimpex Zrt.	2026-11-09	Univ.Piros Arany csemege   70g	2	PIECE	274.80315	549.61	0.27	148.39	698	\N	\N	2026-11-20 13:53:06.418776+00
 5630	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	32	Kevaimpex Zrt.	2026-11-09	Univ.Piros Arany csípős    70g	2	PIECE	274.80315	549.61	0.27	148.39	698	\N	\N	2026-11-20 13:53:06.418776+00
 5631	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	33	Kevaimpex Zrt.	2026-11-09	Univer majonéz 70g	2	PIECE	263.779528	527.56	0.27	142.44	670	\N	\N	2026-11-20 13:53:06.418776+00
@@ -7136,39 +7275,7 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5639	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005962	4	Hangony Hús Kft.	2026-11-09	Hangonyi Csípős Kolbász	6.2	kg	2125.98	13181.1	0.27	3558.9	16740	\N	\N	2026-11-20 13:53:06.418776+00
 5640	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005962	5	Hangony Hús Kft.	2026-11-09	Csemege Szalonna	10.3	kg	1283.46	13219.6	0.27	3569.3	16788.9	\N	\N	2026-11-20 13:53:06.418776+00
 5641	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005962	6	Hangony Hús Kft.	2026-11-09	Csécsi Szalonna	2.5	kg	1417.3228	3543.3	0.27	956.7	4500	\N	\N	2026-11-20 13:53:06.418776+00
-12153	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	22	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+36 fh kunságszesz rekesz	1	PIECE	1574.8031	1574.8	0.27	425.2	2000	\N	\N	2026-11-28 13:58:03.662701+00
-12154	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	23	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	Kun Mátyás keserű 30% 0,5	2	PIECE	2044.0945	4088.19	0.27	1103.81	5192	\N	\N	2026-11-28 13:58:03.662701+00
-12155	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	24	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+0,5-ös Szeszes üveg	2	PIECE	110.2362	220.47	0.27	59.53	280	\N	\N	2026-11-28 13:58:03.662701+00
-12157	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	26	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	5	PIECE	50	250	0	0	250	\N	\N	2026-11-28 13:58:03.662701+00
-12158	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	27	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	St. Hubertus 0,5 33% DRS	1	PIECE	2833.8583	2833.86	0.27	765.14	3599	\N	\N	2026-11-28 13:58:03.662701+00
-12159	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	28	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+ DRS Hulladék gazdálkodási díj	1	PIECE	50	50	0	0	50	\N	\N	2026-11-28 13:58:03.662701+00
-12161	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	30	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+0,5-ös Szeszes üveg	2	PIECE	-110.236	-220.47	0.27	-59.53	-280	\N	\N	2026-11-28 13:58:03.662701+00
-12162	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	31	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+0,2-es Szeszes üveg	21	PIECE	-74.8031	-1570.87	0.27	-424.13	-1995	\N	\N	2026-11-28 13:58:03.662701+00
-12163	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	32	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	+36 fh kunságszesz rekesz	1	PIECE	-1574.8	-1574.8	0.27	-425.2	-2000	\N	\N	2026-11-28 13:58:03.662701+00
-12164	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23703	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-27	PA-ROL sertészsír 1 kg poharas	-22	kg	786.6	-17306	0.27	-4672	-21978	\N	\N	2026-11-28 13:58:03.662701+00
-12165	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23703	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-27	Kp. kerekítés 5- Ft-ra	1	db	-2.4	-2	0	0	-2	\N	\N	2026-11-28 13:58:03.662701+00
-12166	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227571	1	SZÉKELY ERZSÉBET	2026-11-26	kocsnya	40	PIECE	1000	40000	0	0	40000	\N	\N	2026-11-28 13:58:03.662701+00
-12168	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227571	3	SZÉKELY ERZSÉBET	2026-11-26	franciasaláta	5	PIECE	1200	6000	0	0	6000	\N	\N	2026-11-28 13:58:03.662701+00
-13947	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02509	8	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-30	Vizes zsemle 260 g 5 db	24	cs	245	5880	0.18	1058	6938	\N	\N	2026-11-30 16:39:28.761476+00
-5725	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MG-2026-449	1	MEGA Gumiszerviz Kft.	2026-11-16	gumiabroncs 205/50R17	4	db	13779.52756	55118.11	0.27	0	0	\N	\N	2026-11-20 13:53:06.418776+00
-12169	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400152/0910/00009	1	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-460	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12170	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400152/0910/00009	2	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-460	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12171	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400152/0910/00009	3	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	KÜLSŐSAROKL355, L201, 39269097	5	PIECE	2299	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12172	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400152/0910/00009	4	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-2299	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12173	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400152/0910/00009	5	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	KÜLSŐSAROKL355, L201, 39269097	1	PIECE	2299	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12174	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400152/0910/00009	6	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	KÜLSŐSAROKL355, L201, 39269097	1	PIECE	2299	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12175	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	1	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	ALUPEX KULCSOS CSATL, 74122000	1	PIECE	999	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12176	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	2	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	MESTER AKRIL TÖMÍTŐ, 32149000	1	PIECE	1299	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12177	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	3	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-5598	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12184	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	10	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	SAROKSZELEP 1/2-1/2", 84818081	1	PIECE	2599	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12190	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	16	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-520	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12192	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	18	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-520	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12193	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	19	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-200	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-12194	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	20	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	CYBERDAYS	1	PIECE	-200	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
 17495	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02555	7	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-05	Tejes kifli 5 db/ csomag	16	cs	245	3920	0.18	706	4626	\N	\N	2026-12-05 14:04:15.509397+00
-17496	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02555	8	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-05	Vizes zsemle 260 g 5 db	16	cs	245	3920	0.18	706	4626	\N	\N	2026-12-05 14:04:15.509397+00
-19376	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	5	Fine Sweet Kft	2026-12-07	Horváth 350gr Somlói csemege	4	DB	974.5763	3898.31	0.18	701.69	4600	\N	\N	2026-12-07 16:44:38.481807+00
-19377	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	6	Fine Sweet Kft	2026-12-07	Horváth 350gr Konyakmeggyes Stefánia csemege	4	DB	974.5763	3898.31	0.18	701.69	4600	\N	\N	2026-12-07 16:44:38.481807+00
 5702	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	13	Észak-Kelet N.S. Energy Kft.	2026-11-13	DRS betétdíj	264	db	50	13200	0	0	13200	\N	\N	2026-11-20 13:53:06.418776+00
 5703	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	14	Észak-Kelet N.S. Energy Kft.	2026-11-13	Logisztikai díj	1	db	787.5	788	0.27	213	1001	\N	\N	2026-11-20 13:53:06.418776+00
 5704	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	BIZX00316/2026	1	Kerekes Norbert	2026-11-13	G 8 toj. kiskocka	5	db	307.086614	1535.43	0.27	414.57	1950	\N	\N	2026-11-20 13:53:06.418776+00
@@ -7177,6 +7284,10 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 5719	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02400	5	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-14	Rétes, meggyes csom. 100 g	9	db	340	3060	0.18	551	3611	\N	\N	2026-11-20 13:53:06.418776+00
 5720	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02400	6	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-14	Rétes, túrós csom. 100 g	19	db	340	6460	0.18	1163	7623	\N	\N	2026-11-20 13:53:06.418776+00
 5721	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02400	7	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-14	Tejes kifli 5 db/ csomag	20	cs	245	4900	0.18	882	5782	\N	\N	2026-11-20 13:53:06.418776+00
+5725	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MG-2026-449	1	MEGA Gumiszerviz Kft.	2026-11-16	gumiabroncs 205/50R17	4	db	13779.52756	55118.11	0.27	0	0	\N	\N	2026-11-20 13:53:06.418776+00
+17496	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02555	8	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-05	Vizes zsemle 260 g 5 db	16	cs	245	3920	0.18	706	4626	\N	\N	2026-12-05 14:04:15.509397+00
+19376	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	5	Fine Sweet Kft	2026-12-07	Horváth 350gr Somlói csemege	4	DB	974.5763	3898.31	0.18	701.69	4600	\N	\N	2026-12-07 16:44:38.481807+00
+19377	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	6	Fine Sweet Kft	2026-12-07	Horváth 350gr Konyakmeggyes Stefánia csemege	4	DB	974.5763	3898.31	0.18	701.69	4600	\N	\N	2026-12-07 16:44:38.481807+00
 13931	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	11	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Füst. Gomolya sajt	0.25	KILOGRAM	2757.92	655	0.18	118	773	\N	\N	2026-11-30 16:39:28.761476+00
 13944	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02509	5	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-30	Rétes, meggyes csom. 100 g	11	db	340	3740	0.18	673	4413	\N	\N	2026-11-30 16:39:28.761476+00
 12185	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	11	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	ALUPEX KULCSOS CSATL, 74122000	1	PIECE	999	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
@@ -7184,18 +7295,6 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 12187	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	13	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	SODROTTFÜLES PAPÍRTÁ, 48194000	1	PIECE	99	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
 12188	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	14	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	MESTER AKRIL TÖMÍTŐ, 32149000	1	PIECE	1299	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
 12189	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	15	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	SAROKSZELEP 1/2-1/2", 84818081	1	PIECE	2599	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
-23232	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	38	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-12-11 21:45:27.031284+00
-23233	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	39	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Heineken 0,5l dob. DRS	24	PIECE	329.9213	7918.11	0.27	2137.89	10056	\N	\N	2026-12-11 21:45:27.031284+00
-23234	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	40	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-12-11 21:45:27.031284+00
-23235	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	41	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Márka 2,0l Cola DRS	12	PIECE	265.3543	3089.81	0.27	834.25	3924.06	\N	\N	2026-12-11 21:45:27.031284+00
-23236	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	42	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
-23237	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	43	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Márka 2,0l Narancs DRS	12	PIECE	265.3543	3089.81	0.27	834.25	3924.06	\N	\N	2026-12-11 21:45:27.031284+00
-23238	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	44	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
-23239	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	45	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Márka 2,0L Meggy DRS	12	PIECE	265.3543	3089.81	0.27	834.25	3924.06	\N	\N	2026-12-11 21:45:27.031284+00
-23240	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	46	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
-23241	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	47	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Márka 2,0l Szőlő DRS	12	PIECE	265.3543	3089.81	0.27	834.25	3924.06	\N	\N	2026-12-11 21:45:27.031284+00
-23242	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	48	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
-6599	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	8	KORCSMÁRSZKI GERGŐ	2026-11-21	Fűszeres tepertő	1	KILOGRAM	3148.8188976378	3148.82	0.27	850.18	3999	\N	\N	2026-11-21 13:17:03.204045+00
 12195	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	A27400016/1545/00011	21	PRAKTIKER Építési - és Barkácspiacok Magyarország Zártkörűen Működő Részvénytársaság	2026-11-27	MESTER ÉPÍT.RAGSZTÓ, 35061000	1	PIECE	2599	0	0	0	0	\N	\N	2026-11-28 13:58:03.662701+00
 13935	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	15	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Zöldf.Gomolya sajt	0.35	KILOGRAM	2757.92	917	0.18	165	1082	\N	\N	2026-11-30 16:39:28.761476+00
 13936	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504851/2026	16	ABAÚJTEJ Kft.	2026-11-30	Abaúj Dar.Zöldf.Gomolya sajt	0.31	KILOGRAM	2757.92	812	0.18	146	958	\N	\N	2026-11-30 16:39:28.761476+00
@@ -7210,115 +7309,16 @@ COPY public.invoice_line_items (id, company_id, direction, invoice_number, line_
 13953	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23767	6	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-30	Komissiózási díj (1000.-)	1	db	1000	1000	0.27	270	1270	\N	\N	2026-11-30 16:39:28.761476+00
 13954	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006018	1	Hangony Hús Kft.	2026-11-30	Májas Hurka	22	kg	1102.36	24251.9	0.27	6548	30799.9	\N	\N	2026-11-30 16:39:28.761476+00
 13955	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006018	2	Hangony Hús Kft.	2026-11-30	Sütnivaló kolbász	18	kg	1574.8	28346.4	0.27	7653.5	35999.9	\N	\N	2026-11-30 16:39:28.761476+00
-23199	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	5	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Royal Vodka 0,5l DRS 37,5% 15/#	4	PIECE	2389.7638	9272.3	0.27	2503.52	11775.81	\N	\N	2026-12-11 21:45:27.031284+00
-23200	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	6	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	4	PIECE	50	200	0	0	200	\N	\N	2026-12-11 21:45:27.031284+00
-23201	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	7	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Unicum 0,5 40% DRS	2	PIECE	3936.2205	7872.44	0.27	2125.56	9998	\N	\N	2026-12-11 21:45:27.031284+00
-23202	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	8	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	2	PIECE	50	100	0	0	100	\N	\N	2026-12-11 21:45:27.031284+00
-23203	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	9	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Mizse Mentes 1,5l DRS	60	PIECE	98.4252	5905.51	0.27	1594.49	7500	\N	\N	2026-12-11 21:45:27.031284+00
-23204	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	10	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	60	PIECE	50	3000	0	0	3000	\N	\N	2026-12-11 21:45:27.031284+00
-23205	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	11	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Mizse Dús 1,5L DRS	36	PIECE	98.4252	3543.31	0.27	956.69	4500	\N	\N	2026-12-11 21:45:27.031284+00
-23206	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	12	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	36	PIECE	50	1800	0	0	1800	\N	\N	2026-12-11 21:45:27.031284+00
-23207	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	13	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Naturaqua dús 1,5l DRS	12	PIECE	119.685	1436.22	0.27	387.78	1824	\N	\N	2026-12-11 21:45:27.031284+00
-23221	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	27	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Kőbányai 2l Pet DRS	6	PIECE	678.7402	4072.44	0.27	1099.56	5172	\N	\N	2026-12-11 21:45:27.031284+00
-23222	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	28	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	6	PIECE	50	300	0	0	300	\N	\N	2026-12-11 21:45:27.031284+00
-23223	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	29	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Borsodi Sör 0,5l dob. DRS	24	PIECE	274.0157	6576.38	0.27	1775.62	8352	\N	\N	2026-12-11 21:45:27.031284+00
-23224	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	30	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-12-11 21:45:27.031284+00
-23225	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	31	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Kőbányai 0,5 dob DRS	24	PIECE	248.8189	5971.65	0.27	1612.35	7584	\N	\N	2026-12-11 21:45:27.031284+00
-23226	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	32	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-12-11 21:45:27.031284+00
-23227	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	33	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Löwenbrau 0,5l dob. DRS	24	PIECE	257.4803	6179.53	0.27	1668.47	7848	\N	\N	2026-12-11 21:45:27.031284+00
-23228	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	34	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-12-11 21:45:27.031284+00
-23229	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	35	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Rocky Cellar 0,5 dob.DRS	24	PIECE	185.0394	4440.95	0.27	1199.06	5640	\N	\N	2026-12-11 21:45:27.031284+00
-23230	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	36	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-12-11 21:45:27.031284+00
-23243	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	49	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Coca Creamy Vanilla 1,75 pet DRS 1/8	16	PIECE	484.252	7748.03	0.27	2091.97	9840	\N	\N	2026-12-11 21:45:27.031284+00
-23244	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	50	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	16	PIECE	50	800	0	0	800	\N	\N	2026-12-11 21:45:27.031284+00
-23245	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	51	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Burn 0,25l Can DRS	12	PIECE	214.1732	2192.08	0.27	591.86	2783.94	\N	\N	2026-12-11 21:45:27.031284+00
-23246	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	52	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
-24208	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	1	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Fehér kenyér 0,50 kg szeletelt csomagolt	20	db	335	6700	0.18	1206	7906	\N	\N	2026-12-12 20:29:02.693325+00
-24209	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	2	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Fehér kenyér 1 kg szeletelt csomagolt	10	db	590	5900	0.18	1062	6962	\N	\N	2026-12-12 20:29:02.693325+00
-24210	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	3	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Rétes almás csom. 100 g	5	db	340	1700	0.18	306	2006	\N	\N	2026-12-12 20:29:02.693325+00
-24211	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	4	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Rétes, mákos csom. 100 g	5	db	340	1700	0.18	306	2006	\N	\N	2026-12-12 20:29:02.693325+00
-24212	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	5	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Rétes, meggyes csom. 100 g	5	db	340	1700	0.18	306	2006	\N	\N	2026-12-12 20:29:02.693325+00
-24213	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	6	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Rétes, túrós csom. 100 g	15	db	340	5100	0.18	918	6018	\N	\N	2026-12-12 20:29:02.693325+00
-24214	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	7	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Tejes kifli 5 db/ csomag	20	cs	245	4900	0.18	882	5782	\N	\N	2026-12-12 20:29:02.693325+00
-24215	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	8	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	Vizes zsemle 260 g 5 db	20	cs	245	4900	0.18	882	5782	\N	\N	2026-12-12 20:29:02.693325+00
-24216	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375399	1	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-12-08	DF KOLBÁSZ	4	KILOGRAM	2755.91	11023.64	0.27	2976.38	14000.02	\N	\N	2026-12-12 20:29:02.693325+00
-24217	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375399	2	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-12-08	DCS KOLBÁSZ	4.1	KILOGRAM	2755.91	11299.23	0.27	3050.79	14350.02	\N	\N	2026-12-12 20:29:02.693325+00
-24218	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375399	3	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-12-08	DV KOLBÁSZ	4.2	KILOGRAM	2755.91	11574.82	0.27	3125.2	14700.02	\N	\N	2026-12-12 20:29:02.693325+00
-26050	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052569	1	Hús Depó	2026-12-14	EXTRA KOMETA SONKA 2,7kg KOMETA	-5.05	KILOGRAM	2469	-12468.45	0.27	-3366.48	-15834.93	\N	\N	2026-12-14 22:02:23.256924+00
+23232	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	38	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-12-11 21:45:27.031284+00
+6599	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	8	KORCSMÁRSZKI GERGŐ	2026-11-21	Fűszeres tepertő	1	KILOGRAM	3148.8188976378	3148.82	0.27	850.18	3999	\N	\N	2026-11-21 13:17:03.204045+00
+23233	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	39	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Heineken 0,5l dob. DRS	24	PIECE	329.9213	7918.11	0.27	2137.89	10056	\N	\N	2026-12-11 21:45:27.031284+00
+23234	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	40	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	24	PIECE	50	1200	0	0	1200	\N	\N	2026-12-11 21:45:27.031284+00
+23235	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	41	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Márka 2,0l Cola DRS	12	PIECE	265.3543	3089.81	0.27	834.25	3924.06	\N	\N	2026-12-11 21:45:27.031284+00
+23236	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	42	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
+23237	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	43	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Márka 2,0l Narancs DRS	12	PIECE	265.3543	3089.81	0.27	834.25	3924.06	\N	\N	2026-12-11 21:45:27.031284+00
+23238	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	44	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	+ DRS Hulladék gazdálkodási díj	12	PIECE	50	600	0	0	600	\N	\N	2026-12-11 21:45:27.031284+00
+23239	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26106316	45	Italkereskedő-Ház ZRt. Miskolc	2026-12-11	Márka 2,0L Meggy DRS	12	PIECE	265.3543	3089.81	0.27	834.25	3924.06	\N	\N	2026-12-11 21:45:27.031284+00
 26051	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052569	2	Hús Depó	2026-12-14	HUS.LADA 40 L	0	PIECE	0.01	0	0.27	0	0	\N	\N	2026-12-14 22:02:23.256924+00
-26052	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-481	1	J & E KFT.	2026-12-14	"A" minőségű étkezési tojás L méret	360	PIECE	61.9047619048	22285.71	0.05	1114.29	23400	\N	\N	2026-12-14 22:02:23.256924+00
-26053	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	1	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Csalamádé 870 ml	30	PIECE	866.14	25984	0.27	7016	0	\N	\N	2026-12-14 22:02:23.256924+00
-26054	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	2	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Ecetes ropogós karfiol 870 ml	30	PIECE	944.88	28346	0.27	7653	0	\N	\N	2026-12-14 22:02:23.256924+00
-26055	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	3	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Ecetes almapaprika 870 ml	20	PIECE	944.88	18898	0.27	5102	0	\N	\N	2026-12-14 22:02:23.256924+00
-26056	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	4	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Töltött almapaprika 870 ml	20	PIECE	1102.36	22047	0.27	5953	0	\N	\N	2026-12-14 22:02:23.256924+00
-26057	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	5	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Vegyes savanyúság 870 ml	25	PIECE	866.14	21654	0.27	5847	0	\N	\N	2026-12-14 22:02:23.256924+00
-26058	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	6	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Csemege uborka 720 ml	10	PIECE	944.88	9449	0.27	2551	0	\N	\N	2026-12-14 22:02:23.256924+00
-26059	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	7	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Sárgabaracklekvár 370 ml	8	PIECE	1181.1	9449	0.27	2551	0	\N	\N	2026-12-14 22:02:23.256924+00
-26060	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	8	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Sárgabaracklekvár 720 ml	3	PIECE	2362.2	7087	0.27	1913	0	\N	\N	2026-12-14 22:02:23.256924+00
-26061	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	9	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Szilvalekvár 370 ml	8	PIECE	1181.1	9449	0.27	2551	0	\N	\N	2026-12-14 22:02:23.256924+00
-26062	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	10	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Szilvalekvár 720 ml	3	PIECE	2362.2	7087	0.27	1913	0	\N	\N	2026-12-14 22:02:23.256924+00
-26063	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	11	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Savanyúkáposzta apró	30	KILOGRAM	708.66	21260	0.27	5740	0	\N	\N	2026-12-14 22:02:23.256924+00
-26064	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	12	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Savanyú Fejeskáposzta	45	KILOGRAM	787.4	35433	0.27	9567	0	\N	\N	2026-12-14 22:02:23.256924+00
-26065	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	13	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	Zöldparadicsom 720 ml	10	PIECE	708.66	7087	0.27	1913	0	\N	\N	2026-12-14 22:02:23.256924+00
-26066	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	14	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	10 % kedvezmény	1	PIECE	-22322	-22322	0.27	-6027	0	\N	\N	2026-12-14 22:02:23.256924+00
-26067	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	1	ABAÚJTEJ Kft.	2026-12-14	Abaúj Tejföl 20% 315g	22	PIECE	319.77	6683	0.18	1203	7886	\N	\N	2026-12-14 22:02:23.256924+00
-26068	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	2	ABAÚJTEJ Kft.	2026-12-14	Abaúj Kefír 175gr	6	PIECE	106.04	604	0.18	108	712	\N	\N	2026-12-14 22:02:23.256924+00
-26069	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	3	ABAÚJTEJ Kft.	2026-12-14	Abaúj Natúr joghurt 150g	6	PIECE	81.37	464	0.18	84	548	\N	\N	2026-12-14 22:02:23.256924+00
-26070	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	4	ABAÚJTEJ Kft.	2026-12-14	Abaúj ESL tej 2,8% 1/1	20	PIECE	276.22	5248	0.05	262	5510	\N	\N	2026-12-14 22:02:23.256924+00
-26071	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	5	ABAÚJTEJ Kft.	2026-12-14	Abaúj Túró 1/4 fzs	3	PIECE	361.7	1031	0.18	185	1216	\N	\N	2026-12-14 22:02:23.256924+00
-26072	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	6	ABAÚJTEJ Kft.	2026-12-14	Abaúj TÚRÓ 450g fzs	3	PIECE	517.06	1473	0.18	265	1738	\N	\N	2026-12-14 22:02:23.256924+00
-26073	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	7	ABAÚJTEJ Kft.	2026-12-14	Abaúj Dar.Füst. Gomolya sajt	0.3	KILOGRAM	2757.92	786	0.18	142	928	\N	\N	2026-12-14 22:02:23.256924+00
-26074	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	8	ABAÚJTEJ Kft.	2026-12-14	Abaúj Dar.Nat. Gomolya sajt	0.27	KILOGRAM	2757.92	708	0.18	127	835	\N	\N	2026-12-14 22:02:23.256924+00
-26075	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	9	ABAÚJTEJ Kft.	2026-12-14	Abaúj Dar.Füst. Gomolya sajt	0.21	KILOGRAM	2757.92	550	0.18	99	649	\N	\N	2026-12-14 22:02:23.256924+00
-26076	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	10	ABAÚJTEJ Kft.	2026-12-14	Abaúj Dar.Zöldf.Gomolya sajt	0.23	KILOGRAM	2757.92	602	0.18	108	710	\N	\N	2026-12-14 22:02:23.256924+00
-26077	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	11	ABAÚJTEJ Kft.	2026-12-14	Abaúj Dar.Zöldf.Gomolya sajt	0.3	KILOGRAM	2757.92	786	0.18	142	928	\N	\N	2026-12-14 22:02:23.256924+00
-26078	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	12	ABAÚJTEJ Kft.	2026-12-14	Abaúj Dar.Nat. Gomolya sajt	0.3	KILOGRAM	2757.92	786	0.18	142	928	\N	\N	2026-12-14 22:02:23.256924+00
-26079	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	13	ABAÚJTEJ Kft.	2026-12-14	Élesztő Budafoki 50g  (50 db)	5	PIECE	99	470	0.27	127	597	\N	\N	2026-12-14 22:02:23.256924+00
-26080	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	14	ABAÚJTEJ Kft.	2026-12-14	Abaúj Tea vaj 10dkg	6	PIECE	245.79	1401	0.18	253	1654	\N	\N	2026-12-14 22:02:23.256924+00
-26084	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	18	ABAÚJTEJ Kft.	2026-12-14	Hajdúsági vajkrém magyaros 200g  ( 12 db )	1	PIECE	463	440	0.18	79	519	\N	\N	2026-12-14 22:02:23.256924+00
-26085	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	19	ABAÚJTEJ Kft.	2026-12-14	Hajdúsági vajkrém natúr 200g  ( 12 db )	1	PIECE	463	440	0.18	79	519	\N	\N	2026-12-14 22:02:23.256924+00
-26086	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	20	ABAÚJTEJ Kft.	2026-12-14	Hajdúsági vajkrém natúr 200g  ( 12 db )	1	PIECE	463	440	0.18	79	519	\N	\N	2026-12-14 22:02:23.256924+00
-26087	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	1	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Koronás kristálycukor 1kg	10	darab	274.8	2748	0.27	741.96	3489.96	\N	\N	2026-12-14 22:02:23.256924+00
-26088	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	2	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Tena napraforgó étolaj 100% 1l	10	darab	594.49	5944.9	0.27	1605.12	7550.02	\N	\N	2026-12-14 22:02:23.256924+00
-26089	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	3	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Parmen chilipaprika csípős 720ml/340g	4	darab	507.87	2031.48	0.27	548.5	2579.98	\N	\N	2026-12-14 22:02:23.256924+00
-26090	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	4	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Szatmár aranya vitaminsaláta 380g	6	darab	463.78	2782.68	0.27	751.32	3534	\N	\N	2026-12-14 22:02:23.256924+00
-26091	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	5	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Szatmári cseresznyepaprika csípős 720ml/350g	4	darab	665.35	2661.4	0.27	718.58	3379.98	\N	\N	2026-12-14 22:02:23.256924+00
-26092	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	6	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Meggle creme patisserie spray 248ml	8	darab	431.36	3450.88	0.18	621.16	4072.04	\N	\N	2026-12-14 22:02:23.256924+00
-26093	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	7	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Olympos Citromlé 50% 1l DRS	6	darab	366.14	2196.84	0.27	593.15	2789.99	\N	\N	2026-12-14 22:02:23.256924+00
-26094	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	8	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Visszaváltási díj DRS 06	6	darab	50	300	0	0	300	\N	\N	2026-12-14 22:02:23.256924+00
-26095	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	9	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Privát csemegekuk.szup.édes 340g/285g	9	darab	240.16	2161.44	0.27	583.59	2745.03	\N	\N	2026-12-14 22:02:23.256924+00
-26096	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	10	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Privát Max újrah.ingvállas táska 60x60cm	1	darab	103.94	103.94	0.27	28.06	132	\N	\N	2026-12-14 22:02:23.256924+00
-26097	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	11	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Camping sajt lapka natúr 100g	4	darab	236.44	945.76	0.18	170.24	1116	\N	\N	2026-12-14 22:02:23.256924+00
-26098	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	12	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Camping sajt lapka füstölt 100g	4	darab	236.44	945.76	0.18	170.24	1116	\N	\N	2026-12-14 22:02:23.256924+00
-26099	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	13	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Talléros tömlős sajt natúr 100g	7	darab	151.69	1061.83	0.18	191.13	1252.96	\N	\N	2026-12-14 22:02:23.256924+00
-26100	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	14	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Talléros tömlős sajt sonkás 100g	4	darab	151.69	606.76	0.18	109.22	715.98	\N	\N	2026-12-14 22:02:23.256924+00
-26101	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	15	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Talléros tömlős sajt füstölt 100g	3	darab	151.69	455.07	0.18	81.91	536.98	\N	\N	2026-12-14 22:02:23.256924+00
-26102	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	16	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Privát prémium hántolt árpa 500g	9	darab	224.41	2019.69	0.27	545.32	2565.01	\N	\N	2026-12-14 22:02:23.256924+00
-26103	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	17	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Meggle UHT főzőtejszín 10% 200ml	2	darab	211.02	422.04	0.18	75.97	498.01	\N	\N	2026-12-14 22:02:23.256924+00
-26104	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	18	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Meggle UHT főzőtejszín 10% 500ml	2	darab	465.25	930.5	0.18	167.49	1097.99	\N	\N	2026-12-14 22:02:23.256924+00
-26105	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	19	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Vellinger erdélyi szalonna paprikás f.f.vf.	1.915	kilogramm	2125.2	4069.76	0.27	1098.83	5168.59	\N	\N	2026-12-14 22:02:23.256924+00
-26106	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	20	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Vellinger erdélyi szalonna f.f.vf.	1.63	kilogramm	2125.2	3464.08	0.27	935.3	4399.38	\N	\N	2026-12-14 22:02:23.256924+00
-26108	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	22	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	Vellinger erdélyi szalonna paprikás f.f.vf.	2.06	kilogramm	2125.2	4377.91	0.27	1182.04	5559.95	\N	\N	2026-12-14 22:02:23.256924+00
-26110	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	2	Kevaimpex Zrt.	2026-12-14	Horváth süti 350-450-500g	7	PIECE	791.338583	5539.37	0.27	1495.63	7035	\N	\N	2026-12-14 22:02:23.256924+00
-26111	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	3	Kevaimpex Zrt.	2026-12-14	Horváth süti 350-450g	52	PIECE	851.686441	44287.69	0.18	7971.79	52259.48	\N	\N	2026-12-14 22:02:23.256924+00
-26112	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	4	Kevaimpex Zrt.	2026-12-14	Irma fésü                 /50/	1	PIECE	251.181102	251.18	0.27	67.82	319	\N	\N	2026-12-14 22:02:23.256924+00
-26113	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	5	Kevaimpex Zrt.	2026-12-14	Kefe nagy sasson	1	PIECE	392.913386	392.91	0.27	106.09	499	\N	\N	2026-12-14 22:02:23.256924+00
-26114	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	6	Kevaimpex Zrt.	2026-12-14	Melegszendvicskr. Mexicói 290g	6	PIECE	471.653543	2829.92	0.27	764.08	3594	\N	\N	2026-12-14 22:02:23.256924+00
-26115	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	7	Kevaimpex Zrt.	2026-12-14	Melegszendvicskr. Pizzás 290g	6	PIECE	471.653543	2829.92	0.27	764.08	3594	\N	\N	2026-12-14 22:02:23.256924+00
-26116	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	8	Kevaimpex Zrt.	2026-12-14	Melegszendvicskr. Provan.290g	6	PIECE	479.527559	2877.17	0.27	776.83	3654	\N	\N	2026-12-14 22:02:23.256924+00
-26117	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	9	Kevaimpex Zrt.	2026-12-14	Nagy bontó fésü	1	PIECE	259.062992	259.06	0.27	69.95	329.01	\N	\N	2026-12-14 22:02:23.256924+00
-26118	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	10	Kevaimpex Zrt.	2026-12-14	Tis mosogató 1L	1	PIECE	361.417323	361.42	0.27	97.58	459	\N	\N	2026-12-14 22:02:23.256924+00
-26119	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	11	Kevaimpex Zrt.	2026-12-14	Ultra Sol fert.lemoso 500ml	2	PIECE	566.141732	1132.28	0.27	305.72	1438	\N	\N	2026-12-14 22:02:23.256924+00
-26120	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	12	Kevaimpex Zrt.	2026-12-14	Well D.hideg zsírold.hab.750ml	1	PIECE	862.19685	862.2	0.27	232.79	1094.99	\N	\N	2026-12-14 22:02:23.256924+00
-26121	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	1	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	PA-ROL tepertő	8	kg	2361.41	18892	0.27	5101	23993	\N	\N	2026-12-14 22:02:23.256924+00
-26122	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	2	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	Komissiózási díj (1000.-)	1	db	1000	1000	0.27	270	1270	\N	\N	2026-12-14 22:02:23.256924+00
-26123	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	3	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	PA-ROL fűszeres tepertő	6	kg	2440.15	14641	0.27	3953	18594	\N	\N	2026-12-14 22:02:23.256924+00
-26124	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	4	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	PA-ROL Füstölt sertés bordaporc kb. 800 gr.	5.31	kg	1399.5	7431	0.27	2006	9437	\N	\N	2026-12-14 22:02:23.256924+00
-26125	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	5	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	Kp. kerekítés 5- Ft-ra	1	db	1.33	1	0	0	1	\N	\N	2026-12-14 22:02:23.256924+00
-26126	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	1	Hangony Hús Kft.	2026-12-14	Májas Hurka	28	kg	1102.36	30866.1	0.27	8333.8	39199.9	\N	\N	2026-12-14 22:02:23.256924+00
-26127	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	2	Hangony Hús Kft.	2026-12-14	Sütnivaló kolbász	20	kg	1574.8	31496	0.27	8503.9	39999.9	\N	\N	2026-12-14 22:02:23.256924+00
-26128	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	3	Hangony Hús Kft.	2026-12-14	Hangonyi Főtt Füstölt Császárszalonna	5.5	kg	1968.5039	10826.8	0.27	2923.2	13750	\N	\N	2026-12-14 22:02:23.256924+00
-26129	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	4	Hangony Hús Kft.	2026-12-14	Főtt Fűszeres Fej	2.4	kg	708.66	1700.8	0.27	459.2	2160	\N	\N	2026-12-14 22:02:23.256924+00
 \.
 
 
@@ -7476,6 +7476,7 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 7523	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-20694	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-10-19	0.2700	62841.00	16969.00	79810.00	2026-10-20 09:51:12.11016+00
 9602	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/110703	Kevaimpex Zrt.	2026-11-09	0.2700	49114.48	13260.88	0.00	2026-11-09 13:40:49.627802+00
 9707	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005962	Hangony Hús Kft.	2026-11-09	0.2700	171345.40	46263.20	217608.60	2026-11-11 12:30:12.314751+00
+13025	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24354	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-07	0.2700	39412.00	10642.00	50054.00	2026-12-07 16:44:35.518449+00
 5948	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26004236	Fine Sweet Kft	2026-10-05	0.2700	629.92	170.08	800.00	2026-10-05 12:06:33.058397+00
 6353	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-108	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-10-09	0.2700	104031.00	28084.00	132115.00	2026-10-09 11:42:57.665191+00
 2894	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KS-726016S-2026/348	MÁLYI KÖZSÉG ÖNKORMÁNYZATA	2026-04-27	0.2700	4724.00	1276.00	6000.00	2026-09-04 14:21:46.64749+00
@@ -7487,7 +7488,6 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 2900	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2700168/2026	ABAÚJTEJ Kft.	2026-04-29	0.0500	7872.00	393.00	8265.00	2026-09-04 14:21:46.64749+00
 2666	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2500306/2026	ABAÚJTEJ Kft.	2026-01-26	0.0500	7872.00	393.00	8265.00	2026-09-04 14:20:22.069428+00
 7953	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02240	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-10-24	0.1800	35900.00	6464.00	42364.00	2026-10-24 09:20:47.337324+00
-13025	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24354	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-07	0.2700	39412.00	10642.00	50054.00	2026-12-07 16:44:35.518449+00
 13019	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	Fine Sweet Kft	2026-12-07	0.1800	117855.93	21214.07	139070.00	2026-12-07 16:44:35.518449+00
 2667	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2500306/2026	ABAÚJTEJ Kft.	2026-01-26	0.1800	15154.00	2725.00	17879.00	2026-09-04 14:20:22.069428+00
 2668	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/98561	Kevaimpex Zrt.	2026-01-26	0.1800	26701.67	4806.32	0.00	2026-09-04 14:20:22.069428+00
@@ -7720,29 +7720,23 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 7204	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504151/2026	ABAÚJTEJ Kft.	2026-10-17	0.1800	21463.00	3862.00	25325.00	2026-10-17 09:04:17.63961+00
 7205	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504151/2026	ABAÚJTEJ Kft.	2026-10-17	0.2700	1096.00	296.00	1392.00	2026-10-17 09:04:17.63961+00
 7314	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02191	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-10-17	0.1800	40760.00	7336.00	48096.00	2026-10-18 09:22:43.909147+00
-11535	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	0.0000	3600.00	0.00	3600.00	2026-11-22 13:08:03.996537+00
-11536	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	0.1800	25259.45	4546.70	29806.00	2026-11-22 13:08:03.996537+00
-11537	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	0.2700	125178.37	33798.16	158977.00	2026-11-22 13:08:03.996537+00
 12676	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24146	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	0.0000	-2.00	0.00	-2.00	2026-12-04 05:47:21.250773+00
 12677	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24146	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	0.2700	35048.00	9464.00	44512.00	2026-12-04 05:47:21.250773+00
 3011	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005593	Hangony Hús Kft.	2026-06-11	0.2700	134736.80	36378.90	171115.70	2026-09-04 14:22:35.831184+00
+11535	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	0.0000	3600.00	0.00	3600.00	2026-11-22 13:08:03.996537+00
+11536	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	0.1800	25259.45	4546.70	29806.00	2026-11-22 13:08:03.996537+00
+11537	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054508	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	0.2700	125178.37	33798.16	158977.00	2026-11-22 13:08:03.996537+00
 8981	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-21606	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-02	0.0000	-2.00	0.00	-2.00	2026-11-03 12:40:08.291923+00
 9291	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22033	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-05	0.2700	72589.00	19600.00	92189.00	2026-11-06 12:46:38.846251+00
 9392	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02356	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-07	0.1800	34120.00	6142.00	40262.00	2026-11-07 11:34:11.945325+00
 9393	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-423	J & E KFT.	2026-11-07	0.0500	22285.71	1114.29	23400.00	2026-11-07 11:34:11.945325+00
+9595	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	ABAÚJTEJ Kft.	2026-11-09	0.0500	5248.00	262.00	5510.00	2026-11-09 13:40:49.627802+00
 12786	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	Észak-Kelet N.S. Energy Kft.	2026-12-04	0.2700	36846.00	9948.00	0.00	2026-12-05 14:04:13.99327+00
 12787	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261350283	Észak-Kelet N.S. Energy Kft.	2026-12-04	0.0000	10200.00	0.00	0.00	2026-12-05 14:04:13.99327+00
-12788	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-466	J & E KFT.	2026-12-04	0.0500	22285.71	1114.29	23400.00	2026-12-05 14:04:13.99327+00
-12789	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02555	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-05	0.1800	25400.00	4575.00	29975.00	2026-12-05 14:04:13.99327+00
 13017	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504962/2026	ABAÚJTEJ Kft.	2026-12-07	0.0500	6822.00	341.00	7163.00	2026-12-07 16:44:35.518449+00
 13018	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504962/2026	ABAÚJTEJ Kft.	2026-12-07	0.1800	21148.00	3806.00	24954.00	2026-12-07 16:44:35.518449+00
 13026	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006036	Hangony Hús Kft.	2026-12-07	0.2700	79858.20	21561.60	101419.80	2026-12-07 16:44:35.518449+00
 13379	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24637	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-10	0.0000	2.00	0.00	2.00	2026-12-10 20:38:59.513295+00
-13380	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24637	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-10	0.2700	72032.00	19451.00	91483.00	2026-12-10 20:38:59.513295+00
-13609	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	0.1800	32600.00	5868.00	38468.00	2026-12-12 20:29:00.510534+00
-9595	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	ABAÚJTEJ Kft.	2026-11-09	0.0500	5248.00	262.00	5510.00	2026-11-09 13:40:49.627802+00
-13830	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052569	Hús Depó	2026-12-14	0.2700	-12469.00	-3366.00	-15835.00	2026-12-14 22:02:21.207828+00
-13831	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-481	J & E KFT.	2026-12-14	0.0500	22285.71	1114.29	23400.00	2026-12-14 22:02:21.207828+00
 9388	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053205	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-06	0.2700	17476.12	4718.55	22195.00	2026-11-07 11:34:11.945325+00
 2912	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/00882	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-04-30	0.1800	25400.00	4572.00	29972.00	2026-09-04 14:22:12.173885+00
 2913	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/102635	Kevaimpex Zrt.	2026-05-04	0.1800	31681.92	5702.75	0.00	2026-09-04 14:22:12.173885+00
@@ -7758,22 +7752,17 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 8578	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-412	J & E KFT.	2026-10-30	0.0500	22285.71	1114.29	23400.00	2026-10-30 11:13:40.184309+00
 9390	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26103813	Italkereskedő-Ház ZRt. Miskolc	2026-11-06	0.2700	77207.81	20846.00	98053.81	2026-11-07 11:34:11.945325+00
 9391	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227568	SZÉKELY ERZSÉBET	2026-11-04	0.0000	74000.00	0.00	74000.00	2026-11-07 11:34:11.945325+00
+12788	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-466	J & E KFT.	2026-12-04	0.0500	22285.71	1114.29	23400.00	2026-12-05 14:04:13.99327+00
+12789	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02555	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-05	0.1800	25400.00	4575.00	29975.00	2026-12-05 14:04:13.99327+00
 8984	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-117	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-11-03	0.2700	72992.00	19706.00	92698.00	2026-11-03 12:40:08.291923+00
 8986	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	RKZPL-2026-916	Erkazo-Plusz Kft	2026-11-03	0.2700	78750.00	21263.00	100013.00	2026-11-03 12:40:08.291923+00
 8988	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504428/2026	ABAÚJTEJ Kft.	2026-11-03	0.0500	5248.00	262.00	5510.00	2026-11-03 12:40:08.291923+00
-13832	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	0.2700	200908.00	54243.00	255151.00	2026-12-14 22:02:21.207828+00
-13833	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	ABAÚJTEJ Kft.	2026-12-14	0.0500	5248.00	262.00	5510.00	2026-12-14 22:02:21.207828+00
-13834	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	ABAÚJTEJ Kft.	2026-12-14	0.1800	18340.00	3302.00	21642.00	2026-12-14 22:02:21.207828+00
-13835	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	ABAÚJTEJ Kft.	2026-12-14	0.2700	470.00	127.00	597.00	2026-12-14 22:02:21.207828+00
-13836	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	0.0000	300.00	0.00	300.00	2026-12-14 22:02:21.207828+00
-13837	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	0.1800	8818.60	1587.35	10406.00	2026-12-14 22:02:21.207828+00
-13838	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	0.2700	39067.54	10548.24	49616.00	2026-12-14 22:02:21.207828+00
-13839	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	Kevaimpex Zrt.	2026-12-14	0.1800	44287.69	7971.79	0.00	2026-12-14 22:02:21.207828+00
-13840	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	Kevaimpex Zrt.	2026-12-14	0.2700	17819.68	4811.32	0.00	2026-12-14 22:02:21.207828+00
-13841	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	0.0000	1.00	0.00	1.00	2026-12-14 22:02:21.207828+00
-13842	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	0.2700	41964.00	11330.00	53294.00	2026-12-14 22:02:21.207828+00
-13843	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	Hangony Hús Kft.	2026-12-14	0.2700	177421.20	47903.70	225324.90	2026-12-14 22:02:21.207828+00
+13380	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24637	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-10	0.2700	72032.00	19451.00	91483.00	2026-12-10 20:38:59.513295+00
+13609	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02606	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-12-12	0.1800	32600.00	5868.00	38468.00	2026-12-12 20:29:00.510534+00
+13830	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S052569	Hús Depó	2026-12-14	0.2700	-12469.00	-3366.00	-15835.00	2026-12-14 22:02:21.207828+00
+13831	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-481	J & E KFT.	2026-12-14	0.0500	22285.71	1114.29	23400.00	2026-12-14 22:02:21.207828+00
 13848	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-89	KORCSMÁRSZKI GERGŐ	2026-12-14	0.2700	13028.60	3517.72	16546.32	2026-12-14 22:02:21.763618+00
+13832	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	GELEJ-2026-143	Gelej 2015. Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	2026-12-14	0.2700	200908.00	54243.00	255151.00	2026-12-14 22:02:21.207828+00
 2983	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	s2026/000926	Bukó László	2026-06-01	0.2700	17295.00	4669.00	21964.00	2026-09-04 14:22:35.831184+00
 2984	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	s2026/000926	Bukó László	2026-06-01	0.0000	150.00	0.00	150.00	2026-09-04 14:22:35.831184+00
 2985	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-10767	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-06-01	0.2700	15326.00	4138.00	19464.00	2026-09-04 14:22:35.831184+00
@@ -7801,25 +7790,26 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 3007	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375302	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-06-09	0.2700	16811.05	4538.98	21350.03	2026-09-04 14:22:35.831184+00
 3008	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26002589	Fine Sweet Kft	2026-06-11	0.1800	48177.97	8672.03	56850.00	2026-09-04 14:22:35.831184+00
 3009	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/104416	Kevaimpex Zrt.	2026-06-11	0.1800	32321.88	5817.95	0.00	2026-09-04 14:22:35.831184+00
-9910	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	ABAÚJTEJ Kft.	2026-11-13	0.1800	6592.00	1185.00	7777.00	2026-11-14 11:58:25.845644+00
+13833	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	ABAÚJTEJ Kft.	2026-12-14	0.0500	5248.00	262.00	5510.00	2026-12-14 22:02:21.207828+00
+13834	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	ABAÚJTEJ Kft.	2026-12-14	0.1800	18340.00	3302.00	21642.00	2026-12-14 22:02:21.207828+00
+13835	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2505054/2026	ABAÚJTEJ Kft.	2026-12-14	0.2700	470.00	127.00	597.00	2026-12-14 22:02:21.207828+00
+13836	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	0.0000	300.00	0.00	300.00	2026-12-14 22:02:21.207828+00
+13837	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	0.1800	8818.60	1587.35	10406.00	2026-12-14 22:02:21.207828+00
+13838	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00056433	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-14	0.2700	39067.54	10548.24	49616.00	2026-12-14 22:02:21.207828+00
+13839	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	Kevaimpex Zrt.	2026-12-14	0.1800	44287.69	7971.79	0.00	2026-12-14 22:02:21.207828+00
+13840	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112579	Kevaimpex Zrt.	2026-12-14	0.2700	17819.68	4811.32	0.00	2026-12-14 22:02:21.207828+00
+13841	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	0.0000	1.00	0.00	1.00	2026-12-14 22:02:21.207828+00
+13842	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24863	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-14	0.2700	41964.00	11330.00	53294.00	2026-12-14 22:02:21.207828+00
+13843	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006060	Hangony Hús Kft.	2026-12-14	0.2700	177421.20	47903.70	225324.90	2026-12-14 22:02:21.207828+00
+11437	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	KORCSMÁRSZKI GERGŐ	2026-11-21	0.2700	22338.71	6031.45	28370.16	2026-11-21 13:17:01.193597+00
 9596	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504520/2026	ABAÚJTEJ Kft.	2026-11-09	0.1800	20057.00	3609.00	23666.00	2026-11-09 13:40:49.627802+00
 9597	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00053390	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-09	0.1800	35322.66	6358.08	41681.00	2026-11-09 13:40:49.627802+00
 9708	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22166	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-09	0.0000	1.00	0.00	1.00	2026-11-11 12:30:12.314751+00
 9709	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22166	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-09	0.2700	60549.00	16350.00	76899.00	2026-11-11 12:30:12.314751+00
-9911	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	Észak-Kelet N.S. Energy Kft.	2026-11-13	0.2700	42629.00	11510.00	0.00	2026-11-14 11:58:25.845644+00
-9912	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	Észak-Kelet N.S. Energy Kft.	2026-11-13	0.0000	13200.00	0.00	0.00	2026-11-14 11:58:25.845644+00
-9913	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	BIZX00316/2026	Kerekes Norbert	2026-11-13	0.2700	32795.28	8854.72	41650.00	2026-11-14 11:58:25.845644+00
-9914	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227569	SZÉKELY ERZSÉBET	2026-11-11	0.0000	74000.00	0.00	74000.00	2026-11-14 11:58:25.845644+00
-9915	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02400	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-14	0.1800	38040.00	6848.00	44888.00	2026-11-14 11:58:25.845644+00
-10112	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MG-2026-449	MEGA Gumiszerviz Kft.	2026-11-16	0.2700	55118.11	14881.89	0.00	2026-11-16 13:25:19.357516+00
-10208	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005978	Hangony Hús Kft.	2026-11-16	0.2700	78622.70	21228.30	99851.00	2026-11-17 14:10:41.389783+00
-11433	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227570	SZÉKELY ERZSÉBET	2026-11-18	0.0000	62000.00	0.00	62000.00	2026-11-21 13:17:00.887897+00
-13961	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1566	COMPKERNET KFT.	2026-12-15	0.1800	52203.39	9396.61	61600.00	2026-12-16 00:57:54.794768+00
-13962	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1567	COMPKERNET KFT.	2026-12-15	0.1800	-52203.39	-9396.61	-61600.00	2026-12-16 00:57:54.794768+00
-13963	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1568	COMPKERNET KFT.	2026-12-15	0.1800	48305.08	8694.92	57000.00	2026-12-16 00:57:54.794768+00
-13964	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227572	SZÉKELY ERZSÉBET	2026-12-15	0.0000	80700.00	0.00	80700.00	2026-12-16 00:57:54.794768+00
 9710	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-433	J & E KFT.	2026-11-11	0.0500	22285.71	1114.29	23400.00	2026-11-11 12:30:12.314751+00
 9813	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375379	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-11-10	0.2700	16811.05	4538.98	21350.03	2026-11-12 13:34:49.882649+00
+9907	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22469	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	0.2700	3004.00	811.00	3815.00	2026-11-14 11:58:25.845644+00
+9908	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22470	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	0.2700	77763.00	20997.00	98760.00	2026-11-14 11:58:25.845644+00
 3051	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-83	KORCSMÁRSZKI GERGŐ	2026-06-05	0.2700	23384.25	6313.75	29698.00	2026-09-04 14:22:38.219784+00
 3052	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-84	KORCSMÁRSZKI GERGŐ	2026-06-20	0.2700	15124.43	4083.59	19208.02	2026-09-04 14:22:38.219784+00
 3053	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-85	KORCSMÁRSZKI GERGŐ	2026-06-22	0.2700	0.00	0.00	0.00	2026-09-04 14:22:38.219784+00
@@ -7838,9 +7828,19 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 3066	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-12996	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-07-02	0.2700	37621.00	10157.00	47778.00	2026-09-04 14:23:01.35377+00
 1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S027886	Hús Depó	2026-07-03	0.2700	49243.00	13296.00	62539.00	2026-08-06 13:02:20.541146+00
 2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/01316	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-06-30	0.1800	42920.00	7725.00	50645.00	2026-08-06 13:02:20.541146+00
-9907	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22469	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	0.2700	3004.00	811.00	3815.00	2026-11-14 11:58:25.845644+00
-11437	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-86	KORCSMÁRSZKI GERGŐ	2026-11-21	0.2700	22338.71	6031.45	28370.16	2026-11-21 13:17:01.193597+00
-9908	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22470	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-12	0.2700	77763.00	20997.00	98760.00	2026-11-14 11:58:25.845644+00
+9910	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504584/2026	ABAÚJTEJ Kft.	2026-11-13	0.1800	6592.00	1185.00	7777.00	2026-11-14 11:58:25.845644+00
+9911	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	Észak-Kelet N.S. Energy Kft.	2026-11-13	0.2700	42629.00	11510.00	0.00	2026-11-14 11:58:25.845644+00
+9912	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261347234	Észak-Kelet N.S. Energy Kft.	2026-11-13	0.0000	13200.00	0.00	0.00	2026-11-14 11:58:25.845644+00
+9913	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	BIZX00316/2026	Kerekes Norbert	2026-11-13	0.2700	32795.28	8854.72	41650.00	2026-11-14 11:58:25.845644+00
+9914	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227569	SZÉKELY ERZSÉBET	2026-11-11	0.0000	74000.00	0.00	74000.00	2026-11-14 11:58:25.845644+00
+9915	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02400	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-14	0.1800	38040.00	6848.00	44888.00	2026-11-14 11:58:25.845644+00
+10112	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MG-2026-449	MEGA Gumiszerviz Kft.	2026-11-16	0.2700	55118.11	14881.89	0.00	2026-11-16 13:25:19.357516+00
+10208	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005978	Hangony Hús Kft.	2026-11-16	0.2700	78622.70	21228.30	99851.00	2026-11-17 14:10:41.389783+00
+11433	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227570	SZÉKELY ERZSÉBET	2026-11-18	0.0000	62000.00	0.00	62000.00	2026-11-21 13:17:00.887897+00
+13961	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1566	COMPKERNET KFT.	2026-12-15	0.1800	52203.39	9396.61	61600.00	2026-12-16 00:57:54.794768+00
+13962	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1567	COMPKERNET KFT.	2026-12-15	0.1800	-52203.39	-9396.61	-61600.00	2026-12-16 00:57:54.794768+00
+13963	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1568	COMPKERNET KFT.	2026-12-15	0.1800	48305.08	8694.92	57000.00	2026-12-16 00:57:54.794768+00
+13964	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227572	SZÉKELY ERZSÉBET	2026-12-15	0.0000	80700.00	0.00	80700.00	2026-12-16 00:57:54.794768+00
 11633	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FO09973/2026	Parketta Technika Shop Kft.	2026-11-23	0.2700	156519.00	42260.00	198779.00	2026-11-23 15:44:51.334363+00
 11634	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7024096735	ÉRV. Zrt.	2026-11-23	0.2700	0.00	0.00	0.00	2026-11-23 15:44:51.334363+00
 11635	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7024096736	ÉRV. Zrt.	2026-11-23	0.2700	2708.00	731.00	3439.00	2026-11-23 15:44:51.334363+00
@@ -7851,6 +7851,7 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 13011	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917966	MVM Next Energiakereskedelmi Zrt.	2026-12-05	0.2700	50273.00	13574.00	63847.00	2026-12-07 16:44:35.518449+00
 13012	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917966	MVM Next Energiakereskedelmi Zrt.	2026-12-05	0.0000	1499.00	0.00	1499.00	2026-12-07 16:44:35.518449+00
 10307	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	0.2700	101095.97	27295.91	128392.00	2026-11-18 13:42:48.007362+00
+2837	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/00658	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-03-31	0.1800	44960.00	8092.00	53052.00	2026-09-04 14:21:21.742423+00
 10405	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S049044	Hús Depó	2026-11-19	0.2700	71823.00	19392.00	91215.00	2026-11-19 14:11:00.216945+00
 10406	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-445	J & E KFT.	2026-11-19	0.0500	44571.43	2228.57	46800.00	2026-11-19 14:11:00.216945+00
 10500	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23131	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-19	0.2700	81255.00	21940.00	103195.00	2026-11-20 11:03:40.389995+00
@@ -7860,7 +7861,6 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 11434	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/02451	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-11-21	0.1800	33960.00	6112.00	40072.00	2026-11-21 13:17:00.887897+00
 11435	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	0.0000	8050.00	0.00	8050.00	2026-11-21 13:17:00.887897+00
 11436	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054495	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-21	0.2700	66698.20	18008.51	84707.00	2026-11-21 13:17:00.887897+00
-2837	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/00658	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-03-31	0.1800	44960.00	8092.00	53052.00	2026-09-04 14:21:21.742423+00
 2353	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	BIZX00244/2026	Kerekes Norbert	2026-09-01	0.2700	32874.00	8874.00	41748.00	2026-09-02 09:21:16.190395+00
 2354	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2503445/2026	ABAÚJTEJ Kft.	2026-09-02	0.0500	5112.00	256.00	5368.00	2026-09-02 09:21:16.190395+00
 2355	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2503445/2026	ABAÚJTEJ Kft.	2026-09-02	0.1800	8682.00	1561.00	10243.00	2026-09-02 09:21:16.190395+00
@@ -7880,15 +7880,15 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 7519	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	7023930400	ÉRV. Zrt.	2026-10-19	0.2700	5871.00	1584.00	7455.00	2026-10-20 09:51:12.11016+00
 7520	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/109773	Kevaimpex Zrt.	2026-10-19	0.1800	25300.67	4554.12	0.00	2026-10-20 09:51:12.11016+00
 7521	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/109773	Kevaimpex Zrt.	2026-10-19	0.2700	34833.90	9405.16	0.00	2026-10-20 09:51:12.11016+00
-10304	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/111211	Kevaimpex Zrt.	2026-11-18	0.1800	45139.38	8125.09	0.00	2026-11-18 13:42:48.007362+00
 7629	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26102449	Italkereskedő-Ház ZRt. Miskolc	2026-10-20	0.0000	11200.00	0.00	11200.00	2026-10-21 09:53:32.459716+00
+10304	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/111211	Kevaimpex Zrt.	2026-11-18	0.1800	45139.38	8125.09	0.00	2026-11-18 13:42:48.007362+00
 10305	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/111211	Kevaimpex Zrt.	2026-11-18	0.2700	18862.20	5092.80	0.00	2026-11-18 13:42:48.007362+00
 10306	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054197	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-18	0.1800	24673.37	4441.21	29115.00	2026-11-18 13:42:48.007362+00
+4368	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/108364	Kevaimpex Zrt.	2026-09-17	0.0000	1300.00	0.00	0.00	2026-09-17 09:53:04.534519+00
 11832	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	0.0000	2450.00	0.00	2450.00	2026-11-25 15:21:13.039126+00
 11833	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	0.1800	30263.05	5447.35	35710.00	2026-11-25 15:21:13.039126+00
 11834	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054761	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-24	0.2700	151160.93	40813.45	191974.00	2026-11-25 15:21:13.039126+00
 11835	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FO10065/2026	Parketta Technika Shop Kft.	2026-11-25	0.2700	88737.00	23959.00	112696.00	2026-11-25 15:21:13.039126+00
-4368	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/108364	Kevaimpex Zrt.	2026-09-17	0.0000	1300.00	0.00	0.00	2026-09-17 09:53:04.534519+00
 7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	RKZPL-2026-587	Erkazo-Plusz Kft	2026-07-07	0.2700	78750.00	21263.00	100013.00	2026-08-06 13:02:20.541146+00
 8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-235	J & E KFT.	2026-07-07	0.0500	11142.86	557.14	11700.00	2026-08-06 13:02:20.541146+00
 9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005659	Hangony Hús Kft.	2026-07-09	0.2700	97098.30	26216.60	123314.90	2026-08-06 13:02:20.541146+00
@@ -7922,9 +7922,6 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 3485	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005811	Hangony Hús Kft.	2026-09-07	0.2700	128750.40	34762.50	163512.90	2026-09-08 09:25:27.400173+00
 3486	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/107892	Kevaimpex Zrt.	2026-09-07	0.1800	17885.42	3219.37	0.00	2026-09-08 09:25:27.400173+00
 3487	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/107892	Kevaimpex Zrt.	2026-09-07	0.2700	2374.02	640.98	0.00	2026-09-08 09:25:27.400173+00
-11836	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375388	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-11-24	0.2700	17086.64	4613.39	21700.03	2026-11-25 15:21:13.039126+00
-11933	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KS-726016S-2026/1015	MÁLYI KÖZSÉG ÖNKORMÁNYZATA	2026-11-26	0.2700	9449.00	2551.00	12000.00	2026-11-26 14:48:07.305456+00
-11934	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	0.2700	121238.68	32734.44	153973.00	2026-11-26 14:48:07.305456+00
 2658	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-01581	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-01-22	0.2700	81627.00	22041.00	103668.00	2026-09-04 14:20:22.069428+00
 2659	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261302721	Észak-Kelet N.S. Energy Kft.	2026-01-23	0.1800	9762.00	1757.00	0.00	2026-09-04 14:20:22.069428+00
 3577	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2503555/2026	ABAÚJTEJ Kft.	2026-09-09	0.0500	4301.00	214.00	4515.00	2026-09-09 09:26:35.030863+00
@@ -7937,6 +7934,9 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 6246	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504011/2026	ABAÚJTEJ Kft.	2026-10-08	0.0500	6822.00	341.00	7163.00	2026-10-08 11:50:57.228454+00
 6247	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504011/2026	ABAÚJTEJ Kft.	2026-10-08	0.1800	17540.00	3158.00	20698.00	2026-10-08 11:50:57.228454+00
 6248	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504011/2026	ABAÚJTEJ Kft.	2026-10-08	0.2700	579.00	157.00	736.00	2026-10-08 11:50:57.228454+00
+11836	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375388	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-11-24	0.2700	17086.64	4613.39	21700.03	2026-11-25 15:21:13.039126+00
+11933	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KS-726016S-2026/1015	MÁLYI KÖZSÉG ÖNKORMÁNYZATA	2026-11-26	0.2700	9449.00	2551.00	12000.00	2026-11-26 14:48:07.305456+00
+11934	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00054965	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-11-26	0.2700	121238.68	32734.44	153973.00	2026-11-26 14:48:07.305456+00
 2660	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261302721	Észak-Kelet N.S. Energy Kft.	2026-01-23	0.2700	51231.00	13832.00	0.00	2026-09-04 14:20:22.069428+00
 2661	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261302721	Észak-Kelet N.S. Energy Kft.	2026-01-23	0.0000	15600.00	0.00	0.00	2026-09-04 14:20:22.069428+00
 2662	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26081678	Italkereskedő-Ház ZRt. Miskolc	2026-01-23	0.0000	6250.00	0.00	6250.00	2026-09-04 14:20:22.069428+00
@@ -7945,12 +7945,13 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 2670	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-01754	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-01-26	0.2700	27752.00	7492.00	35244.00	2026-09-04 14:20:22.069428+00
 2671	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	S258028963	Pannon Kávé Kft	2026-01-27	0.2700	18283.00	4936.00	0.00	2026-09-04 14:20:22.069428+00
 2672	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA1880227	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-01-27	0.2700	22047.28	5952.76	28000.04	2026-09-04 14:20:22.069428+00
-12033	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	0.0000	1.00	0.00	1.00	2026-11-27 14:46:36.013475+00
-12034	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	0.2700	50996.00	13768.00	64764.00	2026-11-27 14:46:36.013475+00
 8261	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504301/2026	ABAÚJTEJ Kft.	2026-10-27	0.0500	5248.00	262.00	5510.00	2026-10-27 10:15:40.795364+00
+12033	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	0.0000	1.00	0.00	1.00	2026-11-27 14:46:36.013475+00
 10	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-13492	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-07-09	0.2700	81273.00	21943.00	103216.00	2026-08-06 13:02:20.541146+00
 11	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S029078	Hús Depó	2026-07-10	0.2700	22347.00	6033.00	28380.00	2026-08-06 13:02:20.541146+00
 6347	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-19933	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-10-08	0.2700	52898.00	14282.00	67180.00	2026-10-09 11:42:57.665191+00
+12034	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23623	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-26	0.2700	50996.00	13768.00	64764.00	2026-11-27 14:46:36.013475+00
+12035	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-454	J & E KFT.	2026-11-27	0.0500	44571.43	2228.57	46800.00	2026-11-27 14:46:36.013475+00
 8256	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP005931	Hangony Hús Kft.	2026-10-26	0.2700	105291.20	28428.60	133719.80	2026-10-27 10:15:40.795364+00
 8257	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-21120	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-10-26	0.0000	-2.00	0.00	-2.00	2026-10-27 10:15:40.795364+00
 8258	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-21120	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-10-26	0.2700	20521.00	5541.00	26062.00	2026-10-27 10:15:40.795364+00
@@ -7970,15 +7971,14 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 23	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/105782	Kevaimpex Zrt.	2026-07-15	0.1800	1523.71	274.27	0.00	2026-08-06 13:02:20.541146+00
 24	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/105782	Kevaimpex Zrt.	2026-07-15	0.2700	22157.48	5982.52	0.00	2026-08-06 13:02:20.541146+00
 25	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00043472	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-07-15	0.0000	800.00	0.00	800.00	2026-08-06 13:02:20.541146+00
-12035	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-454	J & E KFT.	2026-11-27	0.0500	44571.43	2228.57	46800.00	2026-11-27 14:46:36.013475+00
 7631	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504217/2026	ABAÚJTEJ Kft.	2026-10-21	0.0500	5248.00	262.00	5510.00	2026-10-21 09:53:32.459716+00
 7632	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504217/2026	ABAÚJTEJ Kft.	2026-10-21	0.1800	19739.00	3553.00	23292.00	2026-10-21 09:53:32.459716+00
 12036	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/05351OU	OPEN FAMILY TRADE "96. Kereskedelmi Bt.	2026-11-27	0.2700	19767.00	5337.00	25104.00	2026-11-27 14:46:36.013475+00
-13013	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917967	MVM Next Energiakereskedelmi Zrt.	2026-12-05	0.2700	50184.00	13550.00	63734.00	2026-12-07 16:44:35.518449+00
-12038	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	KORCSMÁRSZKI GERGŐ	2026-11-26	0.2700	196850.39	53149.61	250000.00	2026-11-27 14:46:36.278243+00
 26	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00043472	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-07-15	0.1800	6729.81	1211.37	7941.00	2026-08-06 13:02:20.541146+00
 27	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00043472	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-07-15	0.2700	15929.86	4301.06	20231.00	2026-08-06 13:02:20.541146+00
+13013	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115917967	MVM Next Energiakereskedelmi Zrt.	2026-12-05	0.2700	50184.00	13550.00	63734.00	2026-12-07 16:44:35.518449+00
 8987	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504428/2026	ABAÚJTEJ Kft.	2026-11-03	0.0000	-2.00	0.00	-2.00	2026-11-03 12:40:08.291923+00
+12038	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-87	KORCSMÁRSZKI GERGŐ	2026-11-26	0.2700	196850.39	53149.61	250000.00	2026-11-27 14:46:36.278243+00
 2673	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KS-726016S-2026/76	MÁLYI KÖZSÉG ÖNKORMÁNYZATA	2026-01-28	0.2700	4724.00	1276.00	6000.00	2026-09-04 14:20:22.069428+00
 2674	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-02080	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-01-29	0.2700	54925.00	14830.00	69755.00	2026-09-04 14:20:22.069428+00
 2675	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S004399	Hús Depó	2026-01-30	0.2700	38268.00	10332.00	48600.00	2026-09-04 14:20:22.069428+00
@@ -7996,16 +7996,16 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 8574	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-21435	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-10-29	0.0000	-1.00	0.00	-1.00	2026-10-30 11:13:40.184309+00
 9091	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	LAF-2026-344	La-Farm Foods Kft.	2026-11-04	0.0500	65400.00	3270.00	68670.00	2026-11-04 12:49:32.993349+00
 5236	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2503830/2026	ABAÚJTEJ Kft.	2026-09-28	0.0500	5112.00	256.00	5368.00	2026-09-28 11:31:48.541386+00
+13020	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	Fine Sweet Kft	2026-12-07	0.2700	10232.28	2762.72	12995.00	2026-12-07 16:44:35.518449+00
 8368	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26102892	Italkereskedő-Ház ZRt. Miskolc	2026-10-27	0.2700	44908.65	12125.00	57033.65	2026-10-28 11:04:30.093117+00
 8989	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504428/2026	ABAÚJTEJ Kft.	2026-11-03	0.1800	19725.00	3547.00	23272.00	2026-11-03 12:40:08.291923+00
 8990	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504428/2026	ABAÚJTEJ Kft.	2026-11-03	0.2700	1248.00	337.00	1585.00	2026-11-03 12:40:08.291923+00
 9290	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-22033	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-05	0.0000	1.00	0.00	1.00	2026-11-06 12:46:38.846251+00
-13020	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26005479	Fine Sweet Kft	2026-12-07	0.2700	10232.28	2762.72	12995.00	2026-12-07 16:44:35.518449+00
 7630	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26102449	Italkereskedő-Ház ZRt. Miskolc	2026-10-20	0.2700	119222.28	32190.00	151412.28	2026-10-21 09:53:32.459716+00
-7733	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	336486556	MOHU MOL Hulladékgazdálkodási Zrt.	2026-10-21	0.2700	6058.00	1636.00	7694.00	2026-10-22 09:53:22.330261+00
 12139	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	0.0000	1700.00	0.00	1700.00	2026-11-28 13:58:01.979593+00
 12140	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26105300	Italkereskedő-Ház ZRt. Miskolc	2026-11-27	0.2700	101799.21	27486.00	129285.21	2026-11-28 13:58:01.979593+00
 12141	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23703	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-27	0.0000	-2.00	0.00	-2.00	2026-11-28 13:58:01.979593+00
+7733	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	336486556	MOHU MOL Hulladékgazdálkodási Zrt.	2026-10-21	0.2700	6058.00	1636.00	7694.00	2026-10-22 09:53:22.330261+00
 12142	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23703	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-27	0.2700	-17306.00	-4672.00	-21978.00	2026-11-28 13:58:01.979593+00
 12143	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGSA2227571	SZÉKELY ERZSÉBET	2026-11-26	0.0000	52000.00	0.00	52000.00	2026-11-28 13:58:01.979593+00
 36	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2026/01470	Várdombi Sütőüzem Sütőipari és Kereskedelmi Kft.	2026-07-18	0.1800	50680.00	9122.00	59802.00	2026-08-06 13:02:20.541146+00
@@ -8041,11 +8041,11 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 8576	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2504356/2026	ABAÚJTEJ Kft.	2026-10-30	0.0500	2665.00	133.00	2798.00	2026-10-30 11:13:40.184309+00
 9192	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046893	Hús Depó	2026-11-05	0.2700	50335.00	13590.00	63925.00	2026-11-05 12:58:24.442363+00
 9193	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26/S046894	Hús Depó	2026-11-05	0.2700	15445.00	4170.00	19615.00	2026-11-05 12:58:24.442363+00
-13145	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	MVM Next Energiakereskedelmi Zrt.	2026-12-08	0.2700	50273.00	13574.00	63847.00	2026-12-08 16:19:04.210175+00
 48	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-14530	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-07-23	0.0000	1.00	0.00	1.00	2026-08-06 13:02:20.541146+00
 8469	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	FUGEA3375371	DIÓSGYŐRI VITÉZ MEZŐGAZDASÁGI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-10-27	0.2700	27559.10	7440.95	35000.05	2026-10-29 11:21:09.943998+00
 8470	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	LAF-2026-298	La-Farm Foods Kft.	2026-10-28	0.0500	25800.00	1290.00	27090.00	2026-10-29 11:21:09.943998+00
 8575	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-21435	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-10-29	0.2700	66001.00	17820.00	83821.00	2026-10-30 11:13:40.184309+00
+13145	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	MVM Next Energiakereskedelmi Zrt.	2026-12-08	0.2700	50273.00	13574.00	63847.00	2026-12-08 16:19:04.210175+00
 13146	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	845115931702	MVM Next Energiakereskedelmi Zrt.	2026-12-08	0.0000	1499.00	0.00	1499.00	2026-12-08 16:19:04.210175+00
 7737	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-401	J & E KFT.	2026-10-22	0.0500	22285.71	1114.29	23400.00	2026-10-22 09:53:22.330261+00
 49	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-14530	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-07-23	0.2700	83305.00	22494.00	105799.00	2026-08-06 13:02:20.541146+00
@@ -8128,15 +8128,15 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 75	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	JE-2026-281	J & E KFT.	2026-08-04	0.0500	14857.14	742.86	15600.00	2026-08-06 13:02:20.541146+00
 12356	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23767	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-30	0.0000	-1.00	0.00	-1.00	2026-11-30 16:39:27.449374+00
 13021	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	Kevaimpex Zrt.	2026-12-07	0.1800	19175.46	3451.58	0.00	2026-12-07 16:44:35.518449+00
-13022	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	Kevaimpex Zrt.	2026-12-07	0.2700	23283.36	6286.53	0.00	2026-12-07 16:44:35.518449+00
-13023	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	CNTRM-2026-3556	Centrum Pont Kft.	2026-12-07	0.2700	35433.00	9567.00	45000.00	2026-12-07 16:44:35.518449+00
-13024	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24354	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-07	0.0000	1.00	0.00	1.00	2026-12-07 16:44:35.518449+00
 76	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26096471	Italkereskedő-Ház ZRt. Miskolc	2026-08-04	0.0000	11250.00	0.00	11250.00	2026-08-06 13:02:20.541146+00
 77	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	26096471	Italkereskedő-Ház ZRt. Miskolc	2026-08-04	0.2700	79537.09	21475.00	101012.09	2026-08-06 13:02:20.541146+00
 78	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	2503014/2026	ABAÚJTEJ Kft.	2026-08-05	0.1800	2361.00	424.00	2785.00	2026-08-06 13:02:20.541146+00
 155	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-15514	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-08-06	0.0000	-2.00	0.00	-2.00	2026-08-07 12:50:55.376314+00
 156	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-15514	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-08-06	0.2700	46058.00	12436.00	58494.00	2026-08-07 12:50:55.376314+00
 157	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-15514	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-08-06	0.1800	2880.00	518.00	3398.00	2026-08-07 12:50:55.376314+00
+13022	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	MISK/112163	Kevaimpex Zrt.	2026-12-07	0.2700	23283.36	6286.53	0.00	2026-12-07 16:44:35.518449+00
+13023	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	CNTRM-2026-3556	Centrum Pont Kft.	2026-12-07	0.2700	35433.00	9567.00	45000.00	2026-12-07 16:44:35.518449+00
+13024	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24354	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-07	0.0000	1.00	0.00	1.00	2026-12-07 16:44:35.518449+00
 236	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00045490	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-08-07	0.0000	50.00	0.00	50.00	2026-08-09 08:14:40.010002+00
 237	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00045490	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-08-07	0.1800	16245.99	2924.28	19170.00	2026-08-09 08:14:40.010002+00
 238	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00045490	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-08-07	0.2700	33678.27	9093.13	42771.00	2026-08-09 08:14:40.010002+00
@@ -8247,9 +8247,10 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 1905	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261334987	Észak-Kelet N.S. Energy Kft.	2026-08-28	0.2700	43678.00	11793.00	0.00	2026-08-28 17:12:00.711234+00
 1906	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	261334987	Észak-Kelet N.S. Energy Kft.	2026-08-28	0.0000	13500.00	0.00	0.00	2026-08-28 17:12:00.711234+00
 1907	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	CQFEA0193704	FÜRELI-TRADE KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	2026-08-26	0.1800	4194.92	755.09	4950.01	2026-08-28 17:12:00.711234+00
-12680	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	KORCSMÁRSZKI GERGŐ	2026-12-03	0.2700	12204.72	3295.28	15500.00	2026-12-04 05:47:21.592488+00
-12357	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23767	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-30	0.2700	57685.00	15576.00	73261.00	2026-11-30 16:39:27.449374+00
 12675	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-24137	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-12-03	0.2700	67000.00	18090.00	85090.00	2026-12-04 05:47:21.250773+00
+12680	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	KORCSMÁRSZKI GERGŐ	2026-12-03	0.2700	12204.72	3295.28	15500.00	2026-12-04 05:47:21.592488+00
+12681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	KORCSMÁRSZKI GERGŐ	2026-12-03	0.0000	1550.00	0.00	1550.00	2026-12-04 05:47:21.592488+00
+12357	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SBP126-23767	"Pa-Rol" Kereskedelmi és Szolgáltató Kft	2026-11-30	0.2700	57685.00	15576.00	73261.00	2026-11-30 16:39:27.449374+00
 12358	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	KP006018	Hangony Hús Kft.	2026-11-30	0.2700	106244.00	28685.80	134929.80	2026-11-30 16:39:27.449374+00
 12462	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1501	COMPKERNET KFT.	2026-12-01	0.2700	39842.52	10757.48	50600.00	2026-12-01 23:33:12.702884+00
 12463	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	COMP-2026-1501	COMPKERNET KFT.	2026-12-01	0.1800	16271.19	2928.81	19200.00	2026-12-01 23:33:12.702884+00
@@ -8258,7 +8259,6 @@ COPY public.invoice_vat_lines (id, company_id, direction, invoice_number, partne
 12566	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	RKZPL-2026-998	Erkazo-Plusz Kft	2026-12-02	0.2700	78750.00	21263.00	100013.00	2026-12-03 04:41:37.515884+00
 12567	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	0.0000	800.00	0.00	800.00	2026-12-03 04:41:37.515884+00
 12568	a9d23ad5-2c8d-48ce-8089-3b95902a3632	INBOUND	SZAM-0002/00055432	Forrás Áruház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	2026-12-02	0.1800	11900.87	2142.16	14043.00	2026-12-03 04:41:37.515884+00
-12681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	OUTBOUND	KG-2023-88	KORCSMÁRSZKI GERGŐ	2026-12-03	0.0000	1550.00	0.00	1550.00	2026-12-04 05:47:21.592488+00
 \.
 
 
@@ -15500,15 +15500,29 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 110951	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00013	2026-11-18 09:36:50+00	C	0.2700	874.02	235.98	1110.00	2026-11-18 13:42:02.731782+00	3
 110952	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00013	2026-11-18 09:36:50+00	C	0.2700	846.46	228.54	1075.00	2026-11-18 13:42:02.731782+00	4
 110959	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00013	2026-11-18 09:36:50+00	A	0.0500	714.29	35.71	750.00	2026-11-18 13:42:02.731782+00	11
+134766	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00012	2026-12-03 10:19:41+00	B	0.1800	1909.32	343.68	2253.00	2026-12-04 05:46:34.840074+00	0
+135956	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00005	2026-12-04 07:52:37+00	C	0.2700	1255.91	339.09	1595.00	2026-12-05 14:03:26.335696+00	2
 108034	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00009	2026-11-16 10:22:03+00	C	0.2700	346.46	93.54	440.00	2026-11-16 13:24:41.919521+00	0
 108035	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00009	2026-11-16 10:22:03+00	C	0.2700	209.45	56.55	266.00	2026-11-16 13:24:41.919521+00	1
 108036	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00009	2026-11-16 10:22:03+00	C	0.2700	550.39	148.61	699.00	2026-11-16 13:24:41.919521+00	2
 108037	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00009	2026-11-16 10:22:03+00	A	0.0500	380.95	19.05	400.00	2026-11-16 13:24:41.919521+00	3
 110960	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00014	2026-11-18 09:43:59+00	C	0.2700	763.78	206.22	970.00	2026-11-18 13:42:02.731782+00	0
 110961	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00014	2026-11-18 09:43:59+00	C	0.2700	287.40	77.60	365.00	2026-11-18 13:42:02.731782+00	1
+136006	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00043	2026-12-04 15:11:34+00	C	0.2700	188.98	51.02	240.00	2026-12-05 14:03:26.335696+00	2
+136007	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00043	2026-12-04 15:11:34+00	E	0.0000	50.00	0.00	50.00	2026-12-05 14:03:26.335696+00	3
+136008	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00044	2026-12-04 15:22:13+00	C	0.2700	2696.85	728.15	3425.00	2026-12-05 14:03:26.335696+00	0
+136009	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00045	2026-12-04 15:26:25+00	C	0.2700	1314.96	355.04	1670.00	2026-12-05 14:03:26.335696+00	0
+136010	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00046	2026-12-04 15:29:27+00	C	0.2700	2645.67	714.33	3360.00	2026-12-05 14:03:26.335696+00	0
+136011	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00047	2026-12-04 15:55:28+00	B	0.1800	3666.95	660.05	4327.00	2026-12-05 14:03:26.335696+00	0
 62086	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4055/00009	2026-10-07 10:02:48+00	B	0.1800	974.58	175.42	1150.00	2026-10-08 11:50:22.113793+00	0
 110962	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00014	2026-11-18 09:43:59+00	C	0.2700	287.40	77.60	365.00	2026-11-18 13:42:02.731782+00	2
 110963	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00014	2026-11-18 09:43:59+00	C	0.2700	1515.75	409.25	1925.00	2026-11-18 13:42:02.731782+00	3
+136012	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00048	2026-12-04 16:27:11+00	A	0.0500	952.38	47.62	1000.00	2026-12-05 14:03:26.335696+00	0
+136013	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00049	2026-12-04 16:46:13+00	A	0.0500	9523.81	476.19	10000.00	2026-12-05 14:03:26.335696+00	0
+136048	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00011	2026-12-05 09:17:57+00	C	0.2700	1259.84	340.16	1600.00	2026-12-05 14:03:26.335696+00	0
+136049	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00011	2026-12-05 09:17:57+00	E	0.0000	100.00	0.00	100.00	2026-12-05 14:03:26.335696+00	1
+136070	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	669.29	180.71	850.00	2026-12-05 14:03:26.335696+00	1
+136071	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	669.29	180.71	850.00	2026-12-05 14:03:26.335696+00	2
 62088	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4055/00010	2026-10-07 10:40:15+00	B	0.1800	2754.24	495.76	3250.00	2026-10-08 11:50:22.113793+00	1
 62091	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4055/00012	2026-10-07 12:19:41+00	C	0.2700	511.81	138.19	650.00	2026-10-08 11:50:22.113793+00	0
 62092	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4055/00012	2026-10-07 12:19:41+00	C	0.2700	511.81	138.19	650.00	2026-10-08 11:50:22.113793+00	1
@@ -15581,6 +15595,32 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 63442	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00032	2026-10-08 14:01:18+00	C	0.2700	496.06	133.94	630.00	2026-10-09 11:42:12.800494+00	3
 64558	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4057/00002	2026-10-09 05:33:13+00	C	0.2700	236.22	63.78	300.00	2026-10-10 11:00:16.61123+00	1
 64560	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4057/00002	2026-10-09 05:33:13+00	E	0.0000	50.00	0.00	50.00	2026-10-10 11:00:16.61123+00	3
+136072	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	A	0.0500	1142.86	57.14	1200.00	2026-12-05 14:03:26.335696+00	3
+136073	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	362.20	97.80	460.00	2026-12-05 14:03:26.335696+00	4
+136074	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	362.20	97.80	460.00	2026-12-05 14:03:26.335696+00	5
+136075	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	708.66	191.34	900.00	2026-12-05 14:03:26.335696+00	6
+136076	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	425.20	114.80	540.00	2026-12-05 14:03:26.335696+00	7
+136077	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	425.20	114.80	540.00	2026-12-05 14:03:26.335696+00	8
+136078	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	322.83	87.17	410.00	2026-12-05 14:03:26.335696+00	9
+136079	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	322.83	87.17	410.00	2026-12-05 14:03:26.335696+00	10
+136080	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	1574.80	425.20	2000.00	2026-12-05 14:03:26.335696+00	11
+136083	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	452.76	122.24	575.00	2026-12-05 14:03:26.335696+00	14
+136084	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00021	2026-12-05 10:00:38+00	C	0.2700	236.22	63.78	300.00	2026-12-05 14:03:26.335696+00	0
+138424	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00006	2026-12-07 07:18:26+00	C	0.2700	1129.92	305.08	1435.00	2026-12-07 16:43:40.206132+00	0
+138425	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00007	2026-12-07 07:34:15+00	C	0.2700	1448.82	391.18	1840.00	2026-12-07 16:43:40.206132+00	0
+138426	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00007	2026-12-07 07:34:15+00	A	0.0500	1180.95	59.05	1240.00	2026-12-07 16:43:40.206132+00	1
+138427	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00007	2026-12-07 07:34:15+00	C	0.2700	1618.11	436.89	2055.00	2026-12-07 16:43:40.206132+00	2
+138428	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00007	2026-12-07 07:34:15+00	A	0.0500	1785.71	89.29	1875.00	2026-12-07 16:43:40.206132+00	3
+139452	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00008	2026-12-07 08:05:01+00	C	0.2700	800.79	216.21	1017.00	2026-12-08 16:18:16.269278+00	3
+139453	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	2039.37	550.63	2590.00	2026-12-08 16:18:16.269278+00	0
+139454	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	1500.00	405.00	1905.00	2026-12-08 16:18:16.269278+00	1
+139455	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	921.26	248.74	1170.00	2026-12-08 16:18:16.269278+00	2
+139456	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	700.79	189.21	890.00	2026-12-08 16:18:16.269278+00	3
+139457	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	452.76	122.24	575.00	2026-12-08 16:18:16.269278+00	4
+139458	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	A	0.0500	547.62	27.38	575.00	2026-12-08 16:18:16.269278+00	5
+139468	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00011	2026-12-07 08:22:49+00	C	0.2700	2893.70	781.30	3675.00	2026-12-08 16:18:16.269278+00	0
+139469	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00012	2026-12-07 08:55:48+00	C	0.2700	648.03	174.97	823.00	2026-12-08 16:18:16.269278+00	0
+139491	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00020	2026-12-07 10:37:26+00	C	0.2700	937.01	252.99	1190.00	2026-12-08 16:18:16.269278+00	0
 57347	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4051/00003	2026-10-03 06:13:46+00	E	0.0000	300.00	0.00	300.00	2026-10-04 10:58:33.882716+00	2
 57348	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4051/00003	2026-10-03 06:13:46+00	C	0.2700	342.52	92.48	435.00	2026-10-04 10:58:33.882716+00	3
 57349	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4051/00003	2026-10-03 06:13:46+00	C	0.2700	291.34	78.66	370.00	2026-10-04 10:58:33.882716+00	4
@@ -15605,6 +15645,12 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 65759	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00020	2026-10-10 08:51:09+00	C	0.2700	472.44	127.56	600.00	2026-10-11 11:17:03.999543+00	0
 65760	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00020	2026-10-10 08:51:09+00	C	0.2700	314.96	85.04	400.00	2026-10-11 11:17:03.999543+00	1
 65761	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00020	2026-10-10 08:51:09+00	C	0.2700	354.33	95.67	450.00	2026-10-11 11:17:03.999543+00	2
+139492	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00020	2026-12-07 10:37:26+00	A	0.0500	490.48	24.52	515.00	2026-12-08 16:18:16.269278+00	1
+139493	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00020	2026-12-07 10:37:26+00	C	0.2700	716.54	193.46	910.00	2026-12-08 16:18:16.269278+00	2
+139494	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00021	2026-12-07 10:49:56+00	C	0.2700	1671.65	451.35	2123.00	2026-12-08 16:18:16.269278+00	0
+139495	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00021	2026-12-07 10:49:56+00	C	0.2700	1151.97	311.03	1463.00	2026-12-08 16:18:16.269278+00	1
+139496	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00021	2026-12-07 10:49:56+00	A	0.0500	754.29	37.71	792.00	2026-12-08 16:18:16.269278+00	2
+139497	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00022	2026-12-07 10:51:25+00	C	0.2700	962.20	259.80	1222.00	2026-12-08 16:18:16.269278+00	0
 65762	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00020	2026-10-10 08:51:09+00	C	0.2700	314.96	85.04	400.00	2026-10-11 11:17:03.999543+00	3
 63376	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00015	2026-10-08 09:25:54+00	C	0.2700	570.87	154.13	725.00	2026-10-09 11:42:12.800494+00	1
 63377	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00015	2026-10-08 09:25:54+00	C	0.2700	716.54	193.46	910.00	2026-10-09 11:42:12.800494+00	2
@@ -15613,10 +15659,22 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 63380	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00016	2026-10-08 09:42:56+00	C	0.2700	358.27	96.73	455.00	2026-10-09 11:42:12.800494+00	2
 63381	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00017	2026-10-08 09:45:06+00	C	0.2700	1535.43	414.57	1950.00	2026-10-09 11:42:12.800494+00	0
 63382	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00017	2026-10-08 09:45:06+00	C	0.2700	1716.54	463.46	2180.00	2026-10-09 11:42:12.800494+00	1
+139498	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00022	2026-12-07 10:51:25+00	C	0.2700	354.33	95.67	450.00	2026-12-08 16:18:16.269278+00	1
+139499	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00022	2026-12-07 10:51:25+00	C	0.2700	629.92	170.08	800.00	2026-12-08 16:18:16.269278+00	2
 56311	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4050/00042	2026-10-02 13:45:19+00	A	0.0500	9523.81	476.19	10000.00	2026-10-03 10:15:17.757096+00	0
 56320	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4050/00046	2026-10-02 14:05:00+00	A	0.0500	2123.81	106.19	2230.00	2026-10-03 10:15:17.757096+00	0
 56321	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4050/00047	2026-10-02 14:06:26+00	B	0.1800	436.44	78.56	515.00	2026-10-03 10:15:17.757096+00	0
 56322	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4050/00048	2026-10-02 15:19:18+00	B	0.1800	6653.39	1197.61	7851.00	2026-10-03 10:15:17.757096+00	0
+139503	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00024	2026-12-07 10:55:18+00	C	0.2700	758.27	204.73	963.00	2026-12-08 16:18:16.269278+00	0
+139504	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00024	2026-12-07 10:55:18+00	A	0.0500	1752.38	87.62	1840.00	2026-12-08 16:18:16.269278+00	1
+139505	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00025	2026-12-07 10:56:18+00	C	0.2700	415.75	112.25	528.00	2026-12-08 16:18:16.269278+00	0
+139506	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00025	2026-12-07 10:56:18+00	C	0.2700	775.59	209.41	985.00	2026-12-08 16:18:16.269278+00	1
+139507	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00025	2026-12-07 10:56:18+00	C	0.2700	1519.69	410.31	1930.00	2026-12-08 16:18:16.269278+00	2
+139508	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00025	2026-12-07 10:56:18+00	C	0.2700	551.18	148.82	700.00	2026-12-08 16:18:16.269278+00	3
+139511	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00026	2026-12-07 11:01:45+00	C	0.2700	845.67	228.33	1074.00	2026-12-08 16:18:16.269278+00	1
+139519	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00028	2026-12-07 11:49:15+00	C	0.2700	1588.19	428.81	2017.00	2026-12-08 16:18:16.269278+00	3
+139520	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00029	2026-12-07 12:19:54+00	C	0.2700	1397.64	377.36	1775.00	2026-12-08 16:18:16.269278+00	0
+139521	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00029	2026-12-07 12:19:54+00	C	0.2700	669.29	180.71	850.00	2026-12-08 16:18:16.269278+00	1
 55201	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4049/00021	2026-10-01 12:45:35+00	C	0.2700	1259.84	340.16	1600.00	2026-10-02 10:55:42.512338+00	0
 55202	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4049/00021	2026-10-01 12:45:35+00	E	0.0000	200.00	0.00	200.00	2026-10-02 10:55:42.512338+00	1
 55203	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4049/00022	2026-10-01 12:47:50+00	C	0.2700	1267.72	342.28	1610.00	2026-10-02 10:55:42.512338+00	0
@@ -15628,6 +15686,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 57435	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4051/00030	2026-10-03 10:39:22+00	C	0.2700	401.57	108.43	510.00	2026-10-04 10:58:33.882716+00	0
 57436	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4051/00030	2026-10-03 10:39:22+00	C	0.2700	956.69	258.31	1215.00	2026-10-04 10:58:33.882716+00	1
 57437	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4051/00031	2026-10-03 10:42:36+00	C	0.2700	1350.39	364.61	1715.00	2026-10-04 10:58:33.882716+00	0
+139522	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00029	2026-12-07 12:19:54+00	C	0.2700	1551.18	418.82	1970.00	2026-12-08 16:18:16.269278+00	2
 69354	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4061/00034	2026-10-13 13:16:50+00	C	0.2700	2791.34	753.66	3545.00	2026-10-14 09:57:25.940639+00	4
 69355	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4061/00034	2026-10-13 13:16:50+00	A	0.0500	1249.52	62.48	1312.00	2026-10-14 09:57:25.940639+00	5
 69356	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4061/00035	2026-10-13 14:06:37+00	C	0.2700	741.73	200.27	942.00	2026-10-14 09:57:25.940639+00	0
@@ -15661,21 +15720,28 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 65774	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00023	2026-10-10 09:13:29+00	C	0.2700	1314.96	355.04	1670.00	2026-10-11 11:17:03.999543+00	0
 110689	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00019	2026-11-17 12:08:48+00	C	0.2700	1279.53	345.47	1625.00	2026-11-18 13:42:02.002963+00	1
 98159	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00019	2026-11-06 10:13:22+00	B	0.1800	7411.02	1333.98	8745.00	2026-11-07 11:33:31.561325+00	2
+139523	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00029	2026-12-07 12:19:54+00	C	0.2700	177.17	47.83	225.00	2026-12-08 16:18:16.269278+00	3
 92949	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00006	2026-11-02 08:27:31+00	A	0.0500	809.52	40.48	850.00	2026-11-03 12:39:30.972728+00	0
+139524	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00029	2026-12-07 12:19:54+00	E	0.0000	50.00	0.00	50.00	2026-12-08 16:18:16.269278+00	4
 65775	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00023	2026-10-10 09:13:29+00	C	0.2700	2062.99	557.01	2620.00	2026-10-11 11:17:03.999543+00	1
+139543	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	C	0.2700	314.96	85.04	400.00	2026-12-08 16:18:16.269278+00	0
+139546	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	A	0.0500	1380.95	69.05	1450.00	2026-12-08 16:18:16.269278+00	3
 88064	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00008	2026-10-29 08:54:12+00	C	0.2700	1357.48	366.52	1724.00	2026-10-30 11:13:00.858999+00	1
+139547	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	C	0.2700	904.72	244.28	1149.00	2026-12-08 16:18:16.269278+00	4
 110690	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00019	2026-11-17 12:08:48+00	C	0.2700	413.39	111.61	525.00	2026-11-18 13:42:02.002963+00	2
 110691	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00019	2026-11-17 12:08:48+00	A	0.0500	671.43	33.57	705.00	2026-11-18 13:42:02.002963+00	3
 110692	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00019	2026-11-17 12:08:48+00	C	0.2700	562.99	152.01	715.00	2026-11-18 13:42:02.002963+00	4
 110693	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00019	2026-11-17 12:08:48+00	C	0.2700	314.17	84.83	399.00	2026-11-18 13:42:02.002963+00	5
 110694	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00019	2026-11-17 12:08:48+00	A	0.0500	304.76	15.24	320.00	2026-11-18 13:42:02.002963+00	6
 110734	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00027	2026-11-17 13:25:04+00	C	0.2700	354.33	95.67	450.00	2026-11-18 13:42:02.002963+00	11
+139548	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	C	0.2700	648.82	175.18	824.00	2026-12-08 16:18:16.269278+00	5
 59689	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4053/00011	2026-10-05 10:05:36+00	C	0.2700	659.84	178.16	838.00	2026-10-06 11:50:35.35099+00	0
 59713	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4053/00020	2026-10-05 11:56:33+00	C	0.2700	421.26	113.74	535.00	2026-10-06 11:50:35.35099+00	0
 59714	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4053/00021	2026-10-05 12:02:18+00	C	0.2700	535.43	144.57	680.00	2026-10-06 11:50:35.35099+00	0
 81993	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00028	2026-10-24 09:04:02+00	C	0.2700	1082.68	292.32	1375.00	2026-10-25 09:37:09.066064+00	0
 81994	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00028	2026-10-24 09:04:02+00	C	0.2700	1818.90	491.10	2310.00	2026-10-25 09:37:09.066064+00	1
 81995	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00028	2026-10-24 09:04:02+00	C	0.2700	1561.42	421.58	1983.00	2026-10-25 09:37:09.066064+00	2
+139551	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00037	2026-12-07 14:31:08+00	C	0.2700	454.33	122.67	577.00	2026-12-08 16:18:16.269278+00	1
 65776	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00024	2026-10-10 09:19:51+00	C	0.2700	429.13	115.87	545.00	2026-10-11 11:17:03.999543+00	0
 110696	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00019	2026-11-17 12:08:48+00	C	0.2700	472.44	127.56	600.00	2026-11-18 13:42:02.002963+00	8
 110735	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00027	2026-11-17 13:25:04+00	E	0.0000	100.00	0.00	100.00	2026-11-18 13:42:02.002963+00	12
@@ -15713,6 +15779,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 69366	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4061/00039	2026-10-13 14:32:31+00	C	0.2700	1659.84	448.16	2108.00	2026-10-14 09:57:25.940639+00	0
 69367	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4061/00039	2026-10-13 14:32:31+00	C	0.2700	1999.21	539.79	2539.00	2026-10-14 09:57:25.940639+00	1
 88067	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00008	2026-10-29 08:54:12+00	C	0.2700	1244.09	335.91	1580.00	2026-10-30 11:13:00.858999+00	4
+139552	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00037	2026-12-07 14:31:08+00	C	0.2700	389.76	105.24	495.00	2026-12-08 16:18:16.269278+00	2
 63406	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00024	2026-10-08 10:37:41+00	C	0.2700	672.44	181.56	854.00	2026-10-09 11:42:12.800494+00	0
 63407	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00024	2026-10-08 10:37:41+00	C	0.2700	692.91	187.09	880.00	2026-10-09 11:42:12.800494+00	1
 63408	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00024	2026-10-08 10:37:41+00	B	0.1800	1179.66	212.34	1392.00	2026-10-09 11:42:12.800494+00	2
@@ -15723,6 +15790,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 64556	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4057/00001	2026-10-09 05:24:35+00	E	0.0000	50.00	0.00	50.00	2026-10-10 11:00:16.61123+00	1
 64557	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4057/00002	2026-10-09 05:33:13+00	C	0.2700	374.02	100.98	475.00	2026-10-10 11:00:16.61123+00	0
 64559	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4057/00002	2026-10-09 05:33:13+00	E	0.0000	50.00	0.00	50.00	2026-10-10 11:00:16.61123+00	2
+139553	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00037	2026-12-07 14:31:08+00	A	0.0500	1009.52	50.48	1060.00	2026-12-08 16:18:16.269278+00	3
 102287	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00023	2026-11-10 13:59:40+00	C	0.2700	2885.83	779.17	3665.00	2026-11-11 12:29:37.623633+00	1
 92958	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00008	2026-11-02 09:09:59+00	C	0.2700	1299.21	350.79	1650.00	2026-11-03 12:39:30.972728+00	0
 92959	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00008	2026-11-02 09:09:59+00	E	0.0000	50.00	0.00	50.00	2026-11-03 12:39:30.972728+00	1
@@ -15762,6 +15830,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 65777	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00025	2026-10-10 09:31:00+00	C	0.2700	1637.80	442.20	2080.00	2026-10-11 11:17:03.999543+00	0
 65778	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00026	2026-10-10 09:37:02+00	C	0.2700	606.30	163.70	770.00	2026-10-11 11:17:03.999543+00	0
 65779	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00026	2026-10-10 09:37:02+00	C	0.2700	1078.74	291.26	1370.00	2026-10-11 11:17:03.999543+00	1
+139554	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00038	2026-12-07 14:45:07+00	C	0.2700	1157.48	312.52	1470.00	2026-12-08 16:18:16.269278+00	0
+139555	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00038	2026-12-07 14:45:07+00	C	0.2700	370.08	99.92	470.00	2026-12-08 16:18:16.269278+00	1
+139556	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00038	2026-12-07 14:45:07+00	A	0.0500	304.76	15.24	320.00	2026-12-08 16:18:16.269278+00	2
 92970	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00012	2026-11-02 09:42:13+00	C	0.2700	1220.47	329.53	1550.00	2026-11-03 12:39:30.972728+00	0
 65780	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00026	2026-10-10 09:37:02+00	C	0.2700	909.45	245.55	1155.00	2026-10-11 11:17:03.999543+00	2
 65781	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00027	2026-10-10 10:10:23+00	C	0.2700	1094.49	295.51	1390.00	2026-10-11 11:17:03.999543+00	0
@@ -15781,6 +15852,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 117053	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00017	2026-11-21 08:47:40+00	C	0.2700	551.18	148.82	700.00	2026-11-21 13:16:15.684319+00	4
 117054	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00018	2026-11-21 08:51:54+00	C	0.2700	3803.15	1026.85	4830.00	2026-11-21 13:16:15.684319+00	0
 117055	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00018	2026-11-21 08:51:54+00	C	0.2700	-3803.15	-1026.85	-4830.00	2026-11-21 13:16:15.684319+00	1
+139557	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00039	2026-12-07 15:20:28+00	C	0.2700	354.33	95.67	450.00	2026-12-08 16:18:16.269278+00	0
+139558	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00039	2026-12-07 15:20:28+00	C	0.2700	413.39	111.61	525.00	2026-12-08 16:18:16.269278+00	1
+139559	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00039	2026-12-07 15:20:28+00	E	0.0000	100.00	0.00	100.00	2026-12-08 16:18:16.269278+00	2
 59715	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4053/00021	2026-10-05 12:02:18+00	C	0.2700	803.15	216.85	1020.00	2026-10-06 11:50:35.35099+00	1
 59716	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4053/00021	2026-10-05 12:02:18+00	C	0.2700	564.57	152.43	717.00	2026-10-06 11:50:35.35099+00	2
 59717	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4053/00021	2026-10-05 12:02:18+00	C	0.2700	1062.99	287.01	1350.00	2026-10-06 11:50:35.35099+00	3
@@ -15831,6 +15905,14 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 65795	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00030	2026-10-10 10:34:04+00	C	0.2700	775.59	209.41	985.00	2026-10-11 11:17:03.999543+00	1
 67008	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4060/00021	2026-10-12 10:08:54+00	A	0.0500	304.76	15.24	320.00	2026-10-12 12:50:46.980098+00	1
 67009	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4060/00021	2026-10-12 10:08:54+00	A	0.0500	419.05	20.95	440.00	2026-10-12 12:50:46.980098+00	2
+139560	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00040	2026-12-07 15:25:07+00	C	0.2700	661.42	178.58	840.00	2026-12-08 16:18:16.269278+00	0
+139561	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00041	2026-12-07 15:47:02+00	C	0.2700	594.49	160.51	755.00	2026-12-08 16:18:16.269278+00	0
+139562	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00041	2026-12-07 15:47:02+00	C	0.2700	803.15	216.85	1020.00	2026-12-08 16:18:16.269278+00	1
+139563	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00041	2026-12-07 15:47:02+00	C	0.2700	881.89	238.11	1120.00	2026-12-08 16:18:16.269278+00	2
+139564	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00041	2026-12-07 15:47:02+00	C	0.2700	658.27	177.73	836.00	2026-12-08 16:18:16.269278+00	3
+139565	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00042	2026-12-07 16:00:36+00	C	0.2700	385.83	104.17	490.00	2026-12-08 16:18:16.269278+00	0
+139569	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00003	2026-12-08 06:36:36+00	B	0.1800	1186.44	213.56	1400.00	2026-12-08 16:18:16.269278+00	0
+139570	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00004	2026-12-08 06:42:25+00	C	0.2700	236.22	63.78	300.00	2026-12-08 16:18:16.269278+00	0
 127649	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00014	2026-11-28 09:20:47+00	C	0.2700	1062.99	287.01	1350.00	2026-11-28 13:57:21.848324+00	3
 127650	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00014	2026-11-28 09:20:47+00	C	0.2700	1671.65	451.35	2123.00	2026-11-28 13:57:22.283069+00	4
 129107	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00026	2026-11-28 10:39:15+00	E	0.0000	150.00	0.00	150.00	2026-11-29 13:59:17.466294+00	1
@@ -15844,12 +15926,33 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 95601	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00024	2026-11-04 13:27:30+00	C	0.2700	156.69	42.31	199.00	2026-11-05 12:57:47.367626+00	1
 114004	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00033	2026-11-19 15:59:42+00	C	0.2700	1669.29	450.71	2120.00	2026-11-20 11:02:58.798703+00	0
 114005	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00033	2026-11-19 15:59:42+00	C	0.2700	629.92	170.08	800.00	2026-11-20 11:02:58.798703+00	1
+139571	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00004	2026-12-08 06:42:25+00	C	0.2700	188.98	51.02	240.00	2026-12-08 16:18:16.269278+00	1
+139572	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00004	2026-12-08 06:42:25+00	E	0.0000	50.00	0.00	50.00	2026-12-08 16:18:16.269278+00	2
+140674	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00026	2026-12-08 12:18:28+00	C	0.2700	787.40	212.60	1000.00	2026-12-09 18:43:52.610239+00	2
+140675	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00026	2026-12-08 12:18:28+00	C	0.2700	519.69	140.31	660.00	2026-12-09 18:43:52.610239+00	3
+140676	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	C	0.2700	1007.87	272.13	1280.00	2026-12-09 18:43:52.610239+00	0
+140677	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	C	0.2700	519.69	140.31	660.00	2026-12-09 18:43:52.610239+00	1
+140678	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	C	0.2700	1015.75	274.25	1290.00	2026-12-09 18:43:52.610239+00	2
+140679	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	C	0.2700	1700.79	459.21	2160.00	2026-12-09 18:43:52.610239+00	3
+140680	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	C	0.2700	775.59	209.41	985.00	2026-12-09 18:43:52.610239+00	4
+140681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	C	0.2700	500.00	135.00	635.00	2026-12-09 18:43:52.610239+00	5
+140682	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	A	0.0500	1666.67	83.33	1750.00	2026-12-09 18:43:52.610239+00	6
+140683	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00028	2026-12-08 12:30:28+00	C	0.2700	917.32	247.68	1165.00	2026-12-09 18:43:52.610239+00	0
+140684	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00028	2026-12-08 12:30:28+00	C	0.2700	1169.29	315.71	1485.00	2026-12-09 18:43:52.610239+00	1
+140685	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00028	2026-12-08 12:30:28+00	C	0.2700	417.32	112.68	530.00	2026-12-09 18:43:52.610239+00	2
+140686	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00028	2026-12-08 12:30:28+00	C	0.2700	417.32	112.68	530.00	2026-12-09 18:43:52.610239+00	3
+140687	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00028	2026-12-08 12:30:28+00	C	0.2700	570.87	154.13	725.00	2026-12-09 18:43:52.610239+00	4
+140688	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00029	2026-12-08 12:45:46+00	C	0.2700	437.01	117.99	555.00	2026-12-09 18:43:52.610239+00	0
+140789	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	C	0.2700	724.41	195.59	920.00	2026-12-09 18:43:52.610239+00	0
+140790	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	C	0.2700	185.04	49.96	235.00	2026-12-09 18:43:52.610239+00	1
 117071	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00018	2026-11-21 08:51:54+00	A	0.0500	-714.29	-35.71	-750.00	2026-11-21 13:16:15.684319+00	17
+140791	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	C	0.2700	185.04	49.96	235.00	2026-12-09 18:43:52.610239+00	2
 68122	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4060/00027	2026-10-12 12:23:00+00	E	0.0000	50.00	0.00	50.00	2026-10-13 12:30:11.454381+00	3
 86880	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00044	2026-10-28 14:42:19+00	E	0.0000	300.00	0.00	300.00	2026-10-29 11:20:35.793511+00	2
 86881	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00044	2026-10-28 14:42:19+00	C	0.2700	429.13	115.87	545.00	2026-10-29 11:20:35.793511+00	3
 86882	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00045	2026-10-28 15:11:27+00	C	0.2700	779.53	210.47	990.00	2026-10-29 11:20:35.793511+00	0
 86883	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00046	2026-10-28 15:19:36+00	C	0.2700	885.83	239.17	1125.00	2026-10-29 11:20:35.793511+00	0
+140792	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	E	0.0000	100.00	0.00	100.00	2026-12-09 18:43:52.610239+00	3
 117084	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00020	2026-11-21 09:10:52+00	E	0.0000	300.00	0.00	300.00	2026-11-21 13:16:15.684319+00	1
 117085	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00020	2026-11-21 09:10:52+00	C	0.2700	2618.11	706.89	3325.00	2026-11-21 13:16:15.684319+00	2
 117086	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00020	2026-11-21 09:10:52+00	C	0.2700	5511.02	1487.98	6999.00	2026-11-21 13:16:15.684319+00	3
@@ -15869,6 +15972,11 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 117100	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00024	2026-11-21 10:00:10+00	C	0.2700	574.80	155.20	730.00	2026-11-21 13:16:15.684319+00	0
 117101	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00024	2026-11-21 10:00:10+00	C	0.2700	1338.58	361.42	1700.00	2026-11-21 13:16:15.684319+00	1
 117102	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00024	2026-11-21 10:00:10+00	C	0.2700	1842.52	497.48	2340.00	2026-11-21 13:16:15.684319+00	2
+140793	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	C	0.2700	153.54	41.46	195.00	2026-12-09 18:43:52.610239+00	4
+140794	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	C	0.2700	208.66	56.34	265.00	2026-12-09 18:43:52.610239+00	5
+140795	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	A	0.0500	1000.00	50.00	1050.00	2026-12-09 18:43:52.610239+00	6
+140796	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00018	2026-12-09 11:00:44+00	A	0.0500	457.14	22.86	480.00	2026-12-09 18:43:52.610239+00	0
+140797	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00019	2026-12-09 11:35:26+00	C	0.2700	1259.06	339.94	1599.00	2026-12-09 18:43:52.610239+00	0
 65807	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4059/00001	2026-10-11 06:13:46+00	B	0.1800	-10.17	-1.83	-12.00	2026-10-11 11:17:03.999543+00	3
 69353	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4061/00034	2026-10-13 13:16:50+00	C	0.2700	1653.54	446.46	2100.00	2026-10-14 09:57:25.940639+00	3
 69357	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4061/00035	2026-10-13 14:06:37+00	C	0.2700	1952.76	527.24	2480.00	2026-10-14 09:57:25.940639+00	1
@@ -15903,6 +16011,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 62141	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4055/00023	2026-10-07 14:32:25+00	C	0.2700	937.01	252.99	1190.00	2026-10-08 11:50:22.113793+00	1
 89365	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4079/00025	2026-10-30 11:17:38+00	A	0.0500	1619.05	80.95	1700.00	2026-10-31 10:45:18.843828+00	0
 89366	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4079/00026	2026-10-30 11:25:40+00	B	0.1800	2305.08	414.92	2720.00	2026-10-31 10:45:18.843828+00	0
+140798	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00019	2026-12-09 11:35:26+00	C	0.2700	1220.47	329.53	1550.00	2026-12-09 18:43:52.610239+00	1
 66941	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4060/00001	2026-10-12 05:33:43+00	C	0.2700	314.96	85.04	400.00	2026-10-12 12:50:46.980098+00	0
 66942	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4060/00001	2026-10-12 05:33:43+00	E	0.0000	50.00	0.00	50.00	2026-10-12 12:50:46.980098+00	1
 66943	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4060/00001	2026-10-12 05:33:43+00	C	0.2700	314.17	84.83	399.00	2026-10-12 12:50:46.980098+00	2
@@ -15920,7 +16029,14 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 80646	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4071/00039	2026-10-22 14:23:55+00	C	0.2700	523.62	141.38	665.00	2026-10-24 09:20:07.846146+00	2
 80647	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4071/00039	2026-10-22 14:23:55+00	C	0.2700	629.92	170.08	800.00	2026-10-24 09:20:07.846146+00	3
 80648	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4071/00039	2026-10-22 14:23:55+00	A	0.0500	528.57	26.43	555.00	2026-10-24 09:20:07.846146+00	4
+140799	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00019	2026-12-09 11:35:26+00	C	0.2700	1180.31	318.69	1499.00	2026-12-09 18:43:52.610239+00	2
+140800	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00019	2026-12-09 11:35:26+00	C	0.2700	133.86	36.14	170.00	2026-12-09 18:43:52.610239+00	3
+140802	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	C	0.2700	2602.36	702.64	3305.00	2026-12-09 18:43:52.610239+00	1
+140803	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	C	0.2700	1476.38	398.62	1875.00	2026-12-09 18:43:52.610239+00	2
+140804	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	C	0.2700	767.72	207.28	975.00	2026-12-09 18:43:52.610239+00	3
+140805	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	C	0.2700	866.14	233.86	1100.00	2026-12-09 18:43:52.610239+00	4
 89367	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4079/00027	2026-10-30 11:33:36+00	C	0.2700	5196.85	1403.15	6600.00	2026-10-31 10:45:18.843828+00	0
+140806	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	C	0.2700	665.35	179.65	845.00	2026-12-09 18:43:52.610239+00	5
 116945	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00025	2026-11-20 13:17:54+00	B	0.1800	4991.53	898.47	5890.00	2026-11-21 13:16:15.371735+00	0
 110838	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00046	2026-11-17 15:46:26+00	C	0.2700	519.69	140.31	660.00	2026-11-18 13:42:02.002963+00	24
 115543	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00024	2026-11-20 13:11:49+00	C	0.2700	1181.10	318.90	1500.00	2026-11-20 13:52:27.408657+00	0
@@ -15939,6 +16055,8 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 102325	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00036	2026-11-10 16:10:02+00	C	0.2700	508.66	137.34	646.00	2026-11-11 12:29:37.623633+00	0
 102326	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00036	2026-11-10 16:10:02+00	C	0.2700	1960.63	529.37	2490.00	2026-11-11 12:29:37.623633+00	1
 116952	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00030	2026-11-20 14:05:12+00	E	0.0000	400.00	0.00	400.00	2026-11-21 13:16:15.371735+00	0
+136069	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	1062.99	287.01	1350.00	2026-12-05 14:03:26.335696+00	0
+141943	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00026	2026-12-09 13:37:52+00	C	0.2700	1547.24	417.76	1965.00	2026-12-10 20:38:14.783995+00	1
 102327	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00037	2026-11-10 16:13:29+00	C	0.2700	503.94	136.06	640.00	2026-11-11 12:29:37.623633+00	0
 86872	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00042	2026-10-28 14:36:31+00	C	0.2700	803.15	216.85	1020.00	2026-10-29 11:20:35.793511+00	0
 86873	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00042	2026-10-28 14:36:31+00	B	0.1800	889.83	160.17	1050.00	2026-10-29 11:20:35.793511+00	1
@@ -15962,14 +16080,22 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 102328	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00037	2026-11-10 16:13:29+00	A	0.0500	2452.38	122.62	2575.00	2026-11-11 12:29:37.623633+00	1
 102329	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00038	2026-11-10 16:31:58+00	C	0.2700	1582.68	427.32	2010.00	2026-11-11 12:29:37.623633+00	0
 102330	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00038	2026-11-10 16:31:58+00	C	0.2700	-1582.68	-427.32	-2010.00	2026-11-11 12:29:37.623633+00	1
+141944	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00026	2026-12-09 13:37:52+00	C	0.2700	157.48	42.52	200.00	2026-12-10 20:38:14.783995+00	2
+141945	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00026	2026-12-09 13:37:52+00	E	0.0000	50.00	0.00	50.00	2026-12-10 20:38:14.783995+00	3
+141970	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00032	2026-12-09 14:34:50+00	C	0.2700	2838.58	766.42	3605.00	2026-12-10 20:38:14.783995+00	0
+141971	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00032	2026-12-09 14:34:50+00	C	0.2700	1960.63	529.37	2490.00	2026-12-10 20:38:14.783995+00	1
+141972	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00032	2026-12-09 14:34:50+00	C	0.2700	2685.04	724.96	3410.00	2026-12-10 20:38:14.783995+00	2
+141973	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00033	2026-12-09 14:37:06+00	C	0.2700	663.78	179.22	843.00	2026-12-10 20:38:14.783995+00	0
+141974	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00033	2026-12-09 14:37:06+00	C	0.2700	666.14	179.86	846.00	2026-12-10 20:38:14.783995+00	1
+141975	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00033	2026-12-09 14:37:06+00	C	0.2700	826.77	223.23	1050.00	2026-12-10 20:38:14.783995+00	2
 95613	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00027	2026-11-04 13:57:41+00	C	0.2700	938.58	253.42	1192.00	2026-11-05 12:57:47.367626+00	5
+141976	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00034	2026-12-09 14:39:53+00	C	0.2700	2296.85	620.15	2917.00	2026-12-10 20:38:14.783995+00	0
 105013	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00012	2026-11-13 09:44:27+00	C	0.2700	5905.51	1594.49	7500.00	2026-11-14 11:57:48.335133+00	0
 105014	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00012	2026-11-13 09:44:27+00	C	0.2700	6255.91	1689.09	7945.00	2026-11-14 11:57:48.335133+00	1
 105015	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00012	2026-11-13 09:44:27+00	A	0.0500	476.19	23.81	500.00	2026-11-14 11:57:48.335133+00	2
 105016	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00013	2026-11-13 09:51:05+00	A	0.0500	3761.90	188.10	3950.00	2026-11-14 11:57:48.335133+00	0
 105017	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00014	2026-11-13 10:00:52+00	C	0.2700	1692.91	457.09	2150.00	2026-11-14 11:57:48.335133+00	0
 105018	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00015	2026-11-13 10:28:22+00	C	0.2700	3381.89	913.11	4295.00	2026-11-14 11:57:48.335133+00	0
-136069	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	1062.99	287.01	1350.00	2026-12-05 14:03:26.335696+00	0
 69268	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4061/00001	2026-10-13 05:41:21+00	C	0.2700	1515.75	409.25	1925.00	2026-10-14 09:57:25.940639+00	0
 69399	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00001	2026-10-14 06:23:07+00	C	0.2700	968.50	261.50	1230.00	2026-10-14 09:57:25.940639+00	0
 69400	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00002	2026-10-14 06:47:43+00	C	0.2700	787.40	212.60	1000.00	2026-10-14 09:57:25.940639+00	0
@@ -16043,6 +16169,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 76767	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4068/00003	2026-10-19 06:36:52+00	C	0.2700	1271.65	343.35	1615.00	2026-10-20 09:50:24.403137+00	2
 76768	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4068/00004	2026-10-19 06:37:50+00	C	0.2700	157.48	42.52	200.00	2026-10-20 09:50:24.403137+00	0
 76769	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4068/00005	2026-10-19 07:29:37+00	C	0.2700	4712.60	1272.40	5985.00	2026-10-20 09:50:24.403137+00	0
+141977	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00034	2026-12-09 14:39:53+00	C	0.2700	-2296.85	-620.15	-2917.00	2026-12-10 20:38:14.783995+00	1
+141978	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00034	2026-12-09 14:39:53+00	C	0.2700	3018.11	814.89	3833.00	2026-12-10 20:38:14.783995+00	2
+141990	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00004	2026-12-10 07:34:46+00	E	0.0000	50.00	0.00	50.00	2026-12-10 20:38:14.783995+00	3
 70667	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00038	2026-10-14 15:07:30+00	C	0.2700	220.47	59.53	280.00	2026-10-15 09:39:51.159334+00	5
 70668	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00039	2026-10-14 15:11:41+00	C	0.2700	1692.91	457.09	2150.00	2026-10-15 09:39:51.159334+00	0
 70669	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00040	2026-10-14 15:12:47+00	C	0.2700	287.40	77.60	365.00	2026-10-15 09:39:51.159334+00	0
@@ -16071,6 +16200,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 70634	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00029	2026-10-14 13:50:40+00	C	0.2700	1606.30	433.70	2040.00	2026-10-15 09:39:51.159334+00	0
 70635	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00029	2026-10-14 13:50:40+00	C	0.2700	795.28	214.72	1010.00	2026-10-15 09:39:51.159334+00	1
 70636	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00030	2026-10-14 13:53:36+00	C	0.2700	803.15	216.85	1020.00	2026-10-15 09:39:51.159334+00	0
+141991	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00005	2026-12-10 08:09:02+00	E	0.0000	700.00	0.00	700.00	2026-12-10 20:38:14.783995+00	0
+141992	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00006	2026-12-10 08:21:08+00	B	0.1800	593.22	106.78	700.00	2026-12-10 20:38:14.783995+00	0
+141993	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00007	2026-12-10 08:31:41+00	E	0.0000	1350.00	0.00	1350.00	2026-12-10 20:38:14.783995+00	0
 120113	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00011	2026-11-23 09:29:36+00	A	0.0500	1719.05	85.95	1805.00	2026-11-23 15:44:10.259768+00	1
 63367	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00011	2026-10-08 08:57:19+00	C	0.2700	421.26	113.74	535.00	2026-10-09 11:42:12.800494+00	0
 63368	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00011	2026-10-08 08:57:19+00	C	0.2700	1677.17	452.83	2130.00	2026-10-09 11:42:12.800494+00	1
@@ -16104,6 +16236,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 70683	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4063/00003	2026-10-15 06:18:12+00	B	0.1800	444.92	80.08	525.00	2026-10-15 09:39:51.159334+00	2
 70684	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4063/00004	2026-10-15 06:48:32+00	B	0.1800	5610.17	1009.83	6620.00	2026-10-15 09:39:51.159334+00	0
 70685	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4063/00005	2026-10-15 06:59:49+00	A	0.0500	9523.81	476.19	10000.00	2026-10-15 09:39:51.159334+00	0
+141994	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00008	2026-12-10 08:49:42+00	C	0.2700	6179.53	1668.47	7848.00	2026-12-10 20:38:14.783995+00	0
 64616	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00006	2026-10-10 06:57:40+00	C	0.2700	582.68	157.32	740.00	2026-10-10 11:00:16.61123+00	2
 70637	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00031	2026-10-14 14:16:52+00	A	0.0500	357.14	17.86	375.00	2026-10-15 09:39:51.159334+00	0
 70639	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00031	2026-10-14 14:16:52+00	C	0.2700	1248.03	336.97	1585.00	2026-10-15 09:39:51.159334+00	2
@@ -16115,6 +16248,10 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 70645	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00032	2026-10-14 14:20:52+00	C	0.2700	1818.90	491.10	2310.00	2026-10-15 09:39:51.159334+00	3
 70646	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00032	2026-10-14 14:20:52+00	C	0.2700	133.86	36.14	170.00	2026-10-15 09:39:51.159334+00	4
 70647	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00032	2026-10-14 14:20:52+00	A	0.0500	500.00	25.00	525.00	2026-10-15 09:39:51.159334+00	5
+141995	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00009	2026-12-10 09:36:48+00	C	0.2700	1065.35	287.65	1353.00	2026-12-10 20:38:14.783995+00	0
+141996	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00010	2026-12-10 09:53:16+00	C	0.2700	5198.43	1403.57	6602.00	2026-12-10 20:38:14.783995+00	0
+141997	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00011	2026-12-10 09:54:26+00	A	0.0500	2590.48	129.52	2720.00	2026-12-10 20:38:14.783995+00	0
+141998	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00012	2026-12-10 10:14:40+00	C	0.2700	1133.86	306.14	1440.00	2026-12-10 20:38:14.783995+00	0
 63452	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00034	2026-10-08 14:43:40+00	E	0.0000	100.00	0.00	100.00	2026-10-09 11:42:12.800494+00	5
 63453	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00034	2026-10-08 14:43:40+00	C	0.2700	133.86	36.14	170.00	2026-10-09 11:42:12.800494+00	6
 63455	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00035	2026-10-08 15:13:51+00	C	0.2700	629.92	170.08	800.00	2026-10-09 11:42:12.800494+00	1
@@ -16129,12 +16266,17 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 64582	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4057/00020	2026-10-09 10:18:45+00	A	0.0500	8219.05	410.95	8630.00	2026-10-10 11:00:16.61123+00	0
 64583	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4057/00021	2026-10-09 10:34:48+00	B	0.1800	5364.41	965.59	6330.00	2026-10-10 11:00:16.61123+00	0
 64584	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4057/00022	2026-10-09 10:35:14+00	B	0.1800	5364.41	965.59	6330.00	2026-10-10 11:00:16.61123+00	0
+141999	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00013	2026-12-10 10:27:50+00	A	0.0500	4380.95	219.05	4600.00	2026-12-10 20:38:14.783995+00	0
+142000	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00014	2026-12-10 10:32:42+00	B	0.1800	7728.81	1391.19	9120.00	2026-12-10 20:38:14.783995+00	0
 70654	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00035	2026-10-14 14:41:08+00	C	0.2700	913.39	246.61	1160.00	2026-10-15 09:39:51.159334+00	1
 70655	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00036	2026-10-14 14:46:43+00	C	0.2700	295.28	79.72	375.00	2026-10-15 09:39:51.159334+00	0
 70666	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00038	2026-10-14 15:07:30+00	C	0.2700	1433.07	386.93	1820.00	2026-10-15 09:39:51.159334+00	4
 70672	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00041	2026-10-14 15:13:49+00	C	0.2700	295.28	79.72	375.00	2026-10-15 09:39:51.159334+00	1
 70673	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00042	2026-10-14 15:25:24+00	C	0.2700	787.40	212.60	1000.00	2026-10-15 09:39:51.159334+00	0
 70674	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4062/00042	2026-10-14 15:25:24+00	C	0.2700	468.50	126.50	595.00	2026-10-15 09:39:51.159334+00	1
+142001	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00015	2026-12-10 10:42:03+00	B	0.1800	3908.47	703.53	4612.00	2026-12-10 20:38:14.783995+00	0
+142002	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00016	2026-12-10 10:44:20+00	C	0.2700	3653.54	986.46	4640.00	2026-12-10 20:38:14.783995+00	0
+142003	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00017	2026-12-10 10:48:40+00	B	0.1800	2796.61	503.39	3300.00	2026-12-10 20:38:14.783995+00	0
 88104	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00020	2026-10-29 11:11:52+00	C	0.2700	913.39	246.61	1160.00	2026-10-30 11:13:00.858999+00	7
 88105	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00020	2026-10-29 11:11:52+00	C	0.2700	881.89	238.11	1120.00	2026-10-30 11:13:00.858999+00	8
 88106	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00021	2026-10-29 11:24:09+00	C	0.2700	1220.47	329.53	1550.00	2026-10-30 11:13:00.858999+00	0
@@ -16178,6 +16320,10 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 132068	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00019	2026-11-30 12:17:44+00	E	0.0000	50.00	0.00	50.00	2026-12-01 23:32:23.542873+00	3
 132069	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00019	2026-11-30 12:17:44+00	A	0.0500	1028.57	51.43	1080.00	2026-12-01 23:32:23.542873+00	4
 120099	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00009	2026-11-23 08:57:20+00	A	0.0500	1285.71	64.29	1350.00	2026-11-23 15:44:09.981832+00	0
+136095	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00024	2026-12-05 10:24:51+00	C	0.2700	892.13	240.87	1133.00	2026-12-05 14:03:26.335696+00	0
+136096	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00024	2026-12-05 10:24:51+00	C	0.2700	1181.10	318.90	1500.00	2026-12-05 14:03:26.335696+00	1
+142004	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00018	2026-12-10 11:00:21+00	C	0.2700	3251.97	878.03	4130.00	2026-12-10 20:38:14.783995+00	0
+142005	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00019	2026-12-10 11:06:14+00	B	0.1800	5.93	1.07	7.00	2026-12-10 20:38:14.783995+00	0
 93014	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00017	2026-11-02 12:47:48+00	C	0.2700	874.02	235.98	1110.00	2026-11-03 12:39:30.972728+00	0
 93015	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00017	2026-11-02 12:47:48+00	C	0.2700	196.85	53.15	250.00	2026-11-03 12:39:30.972728+00	1
 93016	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00018	2026-11-02 13:08:41+00	C	0.2700	2031.50	548.50	2580.00	2026-11-03 12:39:30.972728+00	0
@@ -16187,8 +16333,8 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 93020	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00018	2026-11-02 13:08:41+00	A	0.0500	2466.67	123.33	2590.00	2026-11-03 12:39:30.972728+00	4
 93021	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00019	2026-11-02 13:22:28+00	C	0.2700	2716.54	733.46	3450.00	2026-11-03 12:39:30.972728+00	0
 93022	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00019	2026-11-02 13:22:28+00	C	0.2700	2283.46	616.54	2900.00	2026-11-03 12:39:30.972728+00	1
-136095	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00024	2026-12-05 10:24:51+00	C	0.2700	892.13	240.87	1133.00	2026-12-05 14:03:26.335696+00	0
-136096	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00024	2026-12-05 10:24:51+00	C	0.2700	1181.10	318.90	1500.00	2026-12-05 14:03:26.335696+00	1
+142006	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00019	2026-12-10 11:06:14+00	B	0.1800	-5.93	-1.07	-7.00	2026-12-10 20:38:14.783995+00	1
+142007	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00019	2026-12-10 11:06:14+00	C	0.2700	5811.81	1569.19	7381.00	2026-12-10 20:38:14.783995+00	2
 66945	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4060/00002	2026-10-12 05:48:41+00	E	0.0000	200.00	0.00	200.00	2026-10-12 12:50:46.980098+00	1
 66947	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4060/00004	2026-10-12 06:37:51+00	C	0.2700	858.27	231.73	1090.00	2026-10-12 12:50:46.980098+00	0
 66948	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4060/00005	2026-10-12 06:40:33+00	C	0.2700	1059.06	285.94	1345.00	2026-10-12 12:50:46.980098+00	0
@@ -16246,6 +16392,8 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 93025	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00019	2026-11-02 13:22:28+00	C	0.2700	78.74	21.26	100.00	2026-11-03 12:39:30.972728+00	4
 103582	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00011	2026-11-11 09:58:06+00	C	0.2700	566.93	153.07	720.00	2026-11-12 13:34:04.724531+00	6
 136101	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00025	2026-12-05 10:29:53+00	C	0.2700	649.61	175.39	825.00	2026-12-05 14:03:26.335696+00	3
+142008	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00020	2026-12-10 11:29:45+00	B	0.1800	4144.07	745.93	4890.00	2026-12-10 20:38:14.783995+00	0
+142009	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00021	2026-12-10 11:30:21+00	A	0.0500	1561.90	78.10	1640.00	2026-12-10 20:38:14.783995+00	0
 94231	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00006	2026-11-03 09:19:33+00	C	0.2700	1051.18	283.82	1335.00	2026-11-04 12:48:58.331838+00	0
 94232	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00007	2026-11-03 10:00:48+00	C	0.2700	3267.72	882.28	4150.00	2026-11-04 12:48:58.331838+00	0
 94233	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00008	2026-11-03 11:01:46+00	C	0.2700	3937.01	1062.99	5000.00	2026-11-04 12:48:58.331838+00	0
@@ -16293,6 +16441,8 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 99476	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00014	2026-11-07 08:58:14+00	C	0.2700	681.89	184.11	866.00	2026-11-08 11:46:18.249065+00	4
 121701	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00032	2026-11-23 15:46:57+00	C	0.2700	744.09	200.91	945.00	2026-11-24 15:35:44.738844+00	1
 121706	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00034	2026-11-23 16:06:19+00	C	0.2700	614.17	165.83	780.00	2026-11-24 15:35:44.738844+00	2
+136116	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00029	2026-12-05 10:51:15+00	C	0.2700	1850.39	499.61	2350.00	2026-12-05 14:03:26.335696+00	0
+137273	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4116/00003	2026-12-06 07:26:42+00	C	0.2700	4822.83	1302.17	6125.00	2026-12-06 14:13:07.625289+00	0
 105044	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00029	2026-11-13 13:27:53+00	C	0.2700	1732.28	467.72	2200.00	2026-11-14 11:57:48.335133+00	1
 105045	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00029	2026-11-13 13:27:53+00	E	0.0000	100.00	0.00	100.00	2026-11-14 11:57:48.335133+00	2
 116988	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	C	0.2700	944.88	255.12	1200.00	2026-11-21 13:16:15.371735+00	7
@@ -16301,8 +16451,8 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 120109	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00010	2026-11-23 09:19:33+00	A	0.0500	428.57	21.43	450.00	2026-11-23 15:44:10.259768+00	4
 120110	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00010	2026-11-23 09:19:33+00	A	0.0500	357.14	17.86	375.00	2026-11-23 15:44:10.259768+00	5
 120111	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00010	2026-11-23 09:19:33+00	A	0.0500	500.00	25.00	525.00	2026-11-23 15:44:10.259768+00	6
-136116	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00029	2026-12-05 10:51:15+00	C	0.2700	1850.39	499.61	2350.00	2026-12-05 14:03:26.335696+00	0
-137273	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4116/00003	2026-12-06 07:26:42+00	C	0.2700	4822.83	1302.17	6125.00	2026-12-06 14:13:07.625289+00	0
+142010	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00022	2026-12-10 11:51:51+00	B	0.1800	2440.68	439.32	2880.00	2026-12-10 20:38:14.783995+00	0
+142011	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00023	2026-12-10 13:10:24+00	A	0.0500	3942.86	197.14	4140.00	2026-12-10 20:38:14.783995+00	0
 74234	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4066/00001	2026-10-17 05:29:05+00	C	0.2700	615.75	166.25	782.00	2026-10-18 09:22:04.318458+00	3
 74235	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4066/00002	2026-10-17 05:58:35+00	C	0.2700	2547.24	687.76	3235.00	2026-10-18 09:22:04.318458+00	0
 74236	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4066/00002	2026-10-17 05:58:35+00	C	0.2700	354.33	95.67	450.00	2026-10-18 09:22:04.318458+00	1
@@ -16341,8 +16491,12 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 74328	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4066/00035	2026-10-17 10:10:59+00	C	0.2700	133.86	36.14	170.00	2026-10-18 09:22:04.318458+00	4
 74329	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4066/00036	2026-10-17 10:14:25+00	C	0.2700	220.47	59.53	280.00	2026-10-18 09:22:04.318458+00	0
 74335	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4066/00037	2026-10-17 10:16:56+00	B	0.1800	2161.02	388.98	2550.00	2026-10-18 09:22:04.318458+00	3
+142012	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00024	2026-12-10 13:12:38+00	C	0.2700	4409.45	1190.55	5600.00	2026-12-10 20:38:14.783995+00	0
+142013	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00025	2026-12-10 13:53:06+00	C	0.2700	4414.17	1191.83	5606.00	2026-12-10 20:38:14.783995+00	0
 116994	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00004	2026-11-21 06:54:26+00	C	0.2700	236.22	63.78	300.00	2026-11-21 13:16:15.371735+00	0
 116995	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00004	2026-11-21 06:54:26+00	E	0.0000	50.00	0.00	50.00	2026-11-21 13:16:15.371735+00	1
+142014	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00025	2026-12-10 13:53:06+00	A	0.0500	4761.90	238.10	5000.00	2026-12-10 20:38:14.783995+00	1
+142015	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00026	2026-12-10 14:22:00+00	E	0.0000	1700.00	0.00	1700.00	2026-12-10 20:38:14.783995+00	0
 71873	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4063/00031	2026-10-15 13:14:28+00	C	0.2700	1850.39	499.61	2350.00	2026-10-16 09:33:12.272836+00	0
 71874	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4063/00032	2026-10-15 13:30:25+00	B	0.1800	7156.78	1288.22	8445.00	2026-10-16 09:33:12.272836+00	0
 71875	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4063/00033	2026-10-15 13:36:03+00	C	0.2700	1862.20	502.80	2365.00	2026-10-16 09:33:12.272836+00	0
@@ -16407,7 +16561,15 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 99508	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00018	2026-11-07 09:28:34+00	C	0.2700	834.65	225.35	1060.00	2026-11-08 11:46:18.249065+00	9
 99509	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00018	2026-11-07 09:28:34+00	C	0.2700	748.03	201.97	950.00	2026-11-08 11:46:18.249065+00	10
 99510	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00018	2026-11-07 09:28:34+00	C	0.2700	511.81	138.19	650.00	2026-11-08 11:46:18.249065+00	11
+142016	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00027	2026-12-10 14:26:28+00	A	0.0500	876.19	43.81	920.00	2026-12-10 20:38:14.783995+00	0
 103614	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00015	2026-11-11 10:52:54+00	C	0.2700	629.92	170.08	800.00	2026-11-12 13:34:04.724531+00	0
+142018	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00027	2026-12-10 14:26:28+00	C	0.2700	472.44	127.56	600.00	2026-12-10 20:38:14.783995+00	2
+143213	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00027	2026-12-11 11:56:13+00	B	0.1800	6039.83	1087.17	7127.00	2026-12-11 21:44:42.819712+00	0
+143214	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00028	2026-12-11 12:17:52+00	B	0.1800	3474.58	625.42	4100.00	2026-12-11 21:44:42.819712+00	0
+143215	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00029	2026-12-11 12:19:02+00	C	0.2700	236.22	63.78	300.00	2026-12-11 21:44:42.819712+00	0
+143216	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00029	2026-12-11 12:19:02+00	E	0.0000	50.00	0.00	50.00	2026-12-11 21:44:42.819712+00	1
+144277	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00037	2026-12-11 13:59:49+00	C	0.2700	1362.20	367.80	1730.00	2026-12-12 20:28:13.004158+00	0
+144278	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00038	2026-12-11 14:00:15+00	C	0.2700	444.88	120.12	565.00	2026-12-12 20:28:13.004158+00	0
 105065	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00036	2026-11-13 13:59:16+00	C	0.2700	2897.64	782.36	3680.00	2026-11-14 11:57:48.335133+00	1
 105066	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00037	2026-11-13 14:01:10+00	C	0.2700	803.15	216.85	1020.00	2026-11-14 11:57:48.335133+00	0
 105067	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00037	2026-11-13 14:01:10+00	C	0.2700	606.30	163.70	770.00	2026-11-14 11:57:48.335133+00	1
@@ -16426,6 +16588,10 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 103628	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00018	2026-11-11 11:10:09+00	C	0.2700	1329.13	358.87	1688.00	2026-11-12 13:34:04.724531+00	1
 103629	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00019	2026-11-11 12:06:54+00	C	0.2700	1181.10	318.90	1500.00	2026-11-12 13:34:04.724531+00	0
 103630	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00019	2026-11-11 12:06:54+00	B	0.1800	720.34	129.66	850.00	2026-11-12 13:34:04.724531+00	1
+144279	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00039	2026-12-11 14:22:26+00	C	0.2700	779.53	210.47	990.00	2026-12-12 20:28:13.004158+00	0
+144280	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00040	2026-12-11 15:38:55+00	C	0.2700	2538.58	685.42	3224.00	2026-12-12 20:28:13.004158+00	0
+144281	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00041	2026-12-11 15:40:50+00	B	0.1800	440.68	79.32	520.00	2026-12-12 20:28:13.004158+00	0
+144282	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00041	2026-12-11 15:40:50+00	B	0.1800	440.68	79.32	520.00	2026-12-12 20:28:13.004158+00	1
 117000	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00005	2026-11-21 06:58:02+00	C	0.2700	1271.65	343.35	1615.00	2026-11-21 13:16:15.371735+00	4
 84551	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00038	2026-10-26 15:17:51+00	C	0.2700	1141.73	308.27	1450.00	2026-10-27 10:15:05.130895+00	1
 84552	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00039	2026-10-26 15:26:07+00	C	0.2700	846.46	228.54	1075.00	2026-10-27 10:15:05.130895+00	0
@@ -16446,11 +16612,20 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 117045	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00014	2026-11-21 08:15:37+00	C	0.2700	322.83	87.17	410.00	2026-11-21 13:16:15.684319+00	15
 117046	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00015	2026-11-21 08:20:36+00	C	0.2700	1712.60	462.40	2175.00	2026-11-21 13:16:15.684319+00	0
 117047	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00016	2026-11-21 08:40:31+00	C	0.2700	1022.83	276.17	1299.00	2026-11-21 13:16:15.684319+00	0
+144283	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00042	2026-12-11 15:53:28+00	B	0.1800	6678.81	1202.19	7881.00	2026-12-12 20:28:13.004158+00	0
+144284	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00043	2026-12-11 16:37:18+00	B	0.1800	6924.58	1246.42	8171.00	2026-12-12 20:28:13.004158+00	0
 75581	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4067/00015	2026-10-18 07:50:35+00	C	0.2700	5883.46	1588.54	7472.00	2026-10-19 10:34:03.006192+00	0
+144285	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00043	2026-12-11 16:37:18+00	A	0.0500	9523.81	476.19	10000.00	2026-12-12 20:28:13.004158+00	1
 94325	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00009	2026-11-04 08:33:08+00	C	0.2700	551.18	148.82	700.00	2026-11-04 12:48:58.331838+00	0
 94326	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00009	2026-11-04 08:33:08+00	C	0.2700	480.31	129.69	610.00	2026-11-04 12:48:58.331838+00	1
 94327	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00009	2026-11-04 08:33:08+00	C	0.2700	535.43	144.57	680.00	2026-11-04 12:48:58.331838+00	2
 94328	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00010	2026-11-04 08:39:40+00	C	0.2700	661.42	178.58	840.00	2026-11-04 12:48:58.331838+00	0
+144287	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	1364.57	368.43	1733.00	2026-12-12 20:28:13.004158+00	0
+144288	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	704.72	190.28	895.00	2026-12-12 20:28:13.004158+00	1
+144289	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	551.18	148.82	700.00	2026-12-12 20:28:13.004158+00	2
+144290	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	2066.14	557.86	2624.00	2026-12-12 20:28:13.004158+00	3
+144291	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	2688.98	726.02	3415.00	2026-12-12 20:28:13.004158+00	4
+144292	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	3779.53	1020.47	4800.00	2026-12-12 20:28:13.004158+00	5
 94329	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00010	2026-11-04 08:39:40+00	B	0.1800	317.80	57.20	375.00	2026-11-04 12:48:58.331838+00	1
 94330	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00011	2026-11-04 08:40:52+00	C	0.2700	1141.73	308.27	1450.00	2026-11-04 12:48:58.331838+00	0
 94331	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00011	2026-11-04 08:40:52+00	B	0.1800	932.20	167.80	1100.00	2026-11-04 12:48:58.331838+00	1
@@ -16535,6 +16710,25 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 80640	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4071/00038	2026-10-22 13:59:47+00	A	0.0500	571.43	28.57	600.00	2026-10-24 09:20:07.846146+00	0
 80641	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4071/00038	2026-10-22 13:59:47+00	A	0.0500	1428.57	71.43	1500.00	2026-10-24 09:20:07.846146+00	1
 80655	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4071/00041	2026-10-22 14:34:49+00	A	0.0500	161.90	8.10	170.00	2026-10-24 09:20:07.846146+00	3
+139459	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	A	0.0500	547.62	27.38	575.00	2026-12-08 16:18:16.269278+00	6
+139460	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	488.19	131.81	620.00	2026-12-08 16:18:16.269278+00	7
+139461	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	A	0.0500	876.19	43.81	920.00	2026-12-08 16:18:16.269278+00	8
+139462	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	A	0.0500	876.19	43.81	920.00	2026-12-08 16:18:16.269278+00	9
+139463	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	1220.47	329.53	1550.00	2026-12-08 16:18:16.269278+00	10
+139464	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	2362.20	637.80	3000.00	2026-12-08 16:18:16.269278+00	11
+139465	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00010	2026-12-07 08:18:26+00	A	0.0500	357.14	17.86	375.00	2026-12-08 16:18:16.269278+00	0
+139466	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00010	2026-12-07 08:18:26+00	A	0.0500	1373.33	68.67	1442.00	2026-12-08 16:18:16.269278+00	1
+139467	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00010	2026-12-07 08:18:26+00	A	0.0500	976.19	48.81	1025.00	2026-12-08 16:18:16.269278+00	2
+144293	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	A	0.0500	170.48	8.52	179.00	2026-12-12 20:28:13.004158+00	6
+144294	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	A	0.0500	170.48	8.52	179.00	2026-12-12 20:28:13.004158+00	7
+144295	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	1127.56	304.44	1432.00	2026-12-12 20:28:13.004158+00	8
+144296	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00002	2026-12-12 06:59:09+00	C	0.2700	3511.81	948.19	4460.00	2026-12-12 20:28:13.004158+00	0
+144297	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00002	2026-12-12 06:59:09+00	A	0.0500	1723.81	86.19	1810.00	2026-12-12 20:28:13.004158+00	1
+144298	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00002	2026-12-12 06:59:09+00	C	0.2700	677.17	182.83	860.00	2026-12-12 20:28:13.004158+00	2
+144299	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00003	2026-12-12 07:01:54+00	C	0.2700	1913.39	516.61	2430.00	2026-12-12 20:28:13.004158+00	0
+144300	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00004	2026-12-12 07:04:19+00	C	0.2700	645.67	174.33	820.00	2026-12-12 20:28:13.004158+00	0
+144301	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00004	2026-12-12 07:04:19+00	C	0.2700	1889.76	510.24	2400.00	2026-12-12 20:28:13.004158+00	1
+144302	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00004	2026-12-12 07:04:19+00	C	0.2700	1724.41	465.59	2190.00	2026-12-12 20:28:13.004158+00	2
 121715	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00002	2026-11-24 06:49:30+00	A	0.0500	2428.57	121.43	2550.00	2026-11-24 15:35:44.738844+00	0
 121716	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00002	2026-11-24 06:49:30+00	C	0.2700	2282.68	616.32	2899.00	2026-11-24 15:35:44.738844+00	1
 121717	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00002	2026-11-24 06:49:30+00	A	0.0500	1142.86	57.14	1200.00	2026-11-24 15:35:44.738844+00	2
@@ -16552,15 +16746,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 132145	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00010	2026-12-01 11:39:42+00	A	0.0500	1259.05	62.95	1322.00	2026-12-01 23:32:24.145135+00	4
 132146	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00011	2026-12-01 12:22:40+00	C	0.2700	574.80	155.20	730.00	2026-12-01 23:32:24.145135+00	0
 132147	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00011	2026-12-01 12:22:40+00	C	0.2700	157.48	42.52	200.00	2026-12-01 23:32:24.145135+00	1
-139459	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	A	0.0500	547.62	27.38	575.00	2026-12-08 16:18:16.269278+00	6
-139460	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	488.19	131.81	620.00	2026-12-08 16:18:16.269278+00	7
-139461	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	A	0.0500	876.19	43.81	920.00	2026-12-08 16:18:16.269278+00	8
-139462	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	A	0.0500	876.19	43.81	920.00	2026-12-08 16:18:16.269278+00	9
-139463	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	1220.47	329.53	1550.00	2026-12-08 16:18:16.269278+00	10
-139464	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	2362.20	637.80	3000.00	2026-12-08 16:18:16.269278+00	11
-139465	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00010	2026-12-07 08:18:26+00	A	0.0500	357.14	17.86	375.00	2026-12-08 16:18:16.269278+00	0
-139466	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00010	2026-12-07 08:18:26+00	A	0.0500	1373.33	68.67	1442.00	2026-12-08 16:18:16.269278+00	1
-139467	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00010	2026-12-07 08:18:26+00	A	0.0500	976.19	48.81	1025.00	2026-12-08 16:18:16.269278+00	2
 73104	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4064/00040	2026-10-16 13:52:43+00	A	0.0500	2652.38	132.62	2785.00	2026-10-17 09:03:32.144325+00	10
 73105	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4064/00040	2026-10-16 13:52:43+00	C	0.2700	2215.75	598.25	2814.00	2026-10-17 09:03:32.144325+00	11
 73106	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4064/00040	2026-10-16 13:52:43+00	C	0.2700	893.70	241.30	1135.00	2026-10-17 09:03:32.144325+00	12
@@ -16615,6 +16800,8 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 132169	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00019	2026-12-01 16:09:38+00	C	0.2700	1346.46	363.54	1710.00	2026-12-01 23:32:24.145135+00	3
 103677	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00031	2026-11-11 14:32:41+00	C	0.2700	606.30	163.70	770.00	2026-11-12 13:34:04.724531+00	1
 103678	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00031	2026-11-11 14:32:41+00	C	0.2700	1968.50	531.50	2500.00	2026-11-12 13:34:04.724531+00	2
+144303	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00004	2026-12-12 07:04:19+00	C	0.2700	1027.56	277.44	1305.00	2026-12-12 20:28:13.004158+00	3
+144304	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00005	2026-12-12 07:06:55+00	C	0.2700	1783.46	481.54	2265.00	2026-12-12 20:28:13.004158+00	0
 110818	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00046	2026-11-17 15:46:26+00	C	0.2700	863.78	233.22	1097.00	2026-11-18 13:42:02.002963+00	4
 110819	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00046	2026-11-17 15:46:26+00	C	0.2700	1377.95	372.05	1750.00	2026-11-18 13:42:02.002963+00	5
 123176	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00018	2026-11-24 12:53:35+00	B	0.1800	940.68	169.32	1110.00	2026-11-25 15:20:35.770873+00	1
@@ -16638,8 +16825,12 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 110831	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00046	2026-11-17 15:46:26+00	C	0.2700	471.65	127.35	599.00	2026-11-18 13:42:02.002963+00	17
 85703	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4076/00029	2026-10-27 16:15:22+00	C	0.2700	1937.01	522.99	2460.00	2026-10-28 11:03:46.456424+00	0
 85704	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4076/00030	2026-10-27 16:46:05+00	C	0.2700	2488.19	671.81	3160.00	2026-10-28 11:03:46.456424+00	0
+144305	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00005	2026-12-12 07:06:55+00	C	0.2700	1976.38	533.62	2510.00	2026-12-12 20:28:13.004158+00	1
+144306	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00005	2026-12-12 07:06:55+00	A	0.0500	1885.71	94.29	1980.00	2026-12-12 20:28:13.004158+00	2
 99603	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4088/00013	2026-11-08 09:32:34+00	C	0.2700	1448.82	391.18	1840.00	2026-11-08 11:46:18.249065+00	2
 99604	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4088/00014	2026-11-08 09:50:07+00	C	0.2700	133.86	36.14	170.00	2026-11-08 11:46:18.249065+00	0
+144307	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00006	2026-12-12 07:14:18+00	C	0.2700	1508.66	407.34	1916.00	2026-12-12 20:28:13.004158+00	0
+144308	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00006	2026-12-12 07:14:18+00	C	0.2700	1251.97	338.03	1590.00	2026-12-12 20:28:13.004158+00	1
 85705	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00001	2026-10-28 06:40:32+00	C	0.2700	232.28	62.72	295.00	2026-10-28 11:03:46.456424+00	0
 85706	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00002	2026-10-28 06:43:07+00	C	0.2700	732.28	197.72	930.00	2026-10-28 11:03:46.456424+00	0
 103684	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00032	2026-11-11 14:43:33+00	C	0.2700	3425.20	924.80	4350.00	2026-11-12 13:34:04.724531+00	5
@@ -16648,6 +16839,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 110833	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00046	2026-11-17 15:46:26+00	A	0.0500	809.52	40.48	850.00	2026-11-18 13:42:02.002963+00	19
 103686	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00033	2026-11-11 15:16:56+00	C	0.2700	786.61	212.39	999.00	2026-11-12 13:34:04.724531+00	0
 103687	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00033	2026-11-11 15:16:56+00	C	0.2700	786.61	212.39	999.00	2026-11-12 13:34:04.724531+00	1
+144309	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00006	2026-12-12 07:14:18+00	C	0.2700	2181.10	588.90	2770.00	2026-12-12 20:28:13.004158+00	2
 80769	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00015	2026-10-24 08:03:47+00	E	0.0000	200.00	0.00	200.00	2026-10-24 09:20:07.846146+00	1
 80770	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00015	2026-10-24 08:03:47+00	A	0.0500	1223.81	61.19	1285.00	2026-10-24 09:20:07.846146+00	2
 80771	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00015	2026-10-24 08:03:47+00	C	0.2700	1426.77	385.23	1812.00	2026-10-24 09:20:07.846146+00	3
@@ -16667,6 +16859,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 81979	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00022	2026-10-24 08:41:36+00	B	0.1800	432.20	77.80	510.00	2026-10-25 09:37:09.066064+00	7
 81987	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00025	2026-10-24 08:54:33+00	C	0.2700	1007.87	272.13	1280.00	2026-10-25 09:37:09.066064+00	1
 81988	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00026	2026-10-24 08:55:53+00	C	0.2700	2204.72	595.28	2800.00	2026-10-25 09:37:09.066064+00	0
+144310	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00007	2026-12-12 07:46:44+00	C	0.2700	2417.32	652.68	3070.00	2026-12-12 20:28:13.004158+00	0
+144311	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00007	2026-12-12 07:46:44+00	C	0.2700	2468.50	666.50	3135.00	2026-12-12 20:28:13.004158+00	1
+144312	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00008	2026-12-12 07:56:02+00	C	0.2700	3881.89	1048.11	4930.00	2026-12-12 20:28:13.004158+00	0
 110834	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00046	2026-11-17 15:46:26+00	C	0.2700	629.92	170.08	800.00	2026-11-18 13:42:02.002963+00	20
 110835	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00046	2026-11-17 15:46:26+00	C	0.2700	354.33	95.67	450.00	2026-11-18 13:42:02.002963+00	21
 110836	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00046	2026-11-17 15:46:26+00	E	0.0000	100.00	0.00	100.00	2026-11-18 13:42:02.002963+00	22
@@ -16682,6 +16877,15 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 80681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4072/00006	2026-10-23 06:23:41+00	E	0.0000	100.00	0.00	100.00	2026-10-24 09:20:07.846146+00	3
 80682	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4072/00006	2026-10-23 06:23:41+00	C	0.2700	854.33	230.67	1085.00	2026-10-24 09:20:07.846146+00	4
 83261	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4074/00001	2026-10-25 07:13:47+00	B	0.1800	271.19	48.81	320.00	2026-10-26 10:48:51.602341+00	0
+133461	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00005	2026-12-02 08:49:53+00	A	0.0500	1428.57	71.43	1500.00	2026-12-03 04:40:52.172247+00	0
+133462	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00006	2026-12-02 09:26:06+00	C	0.2700	1417.32	382.68	1800.00	2026-12-03 04:40:52.172247+00	0
+139509	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00025	2026-12-07 10:56:18+00	C	0.2700	795.28	214.72	1010.00	2026-12-08 16:18:16.269278+00	4
+139510	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00026	2026-12-07 11:01:45+00	C	0.2700	2098.43	566.57	2665.00	2026-12-08 16:18:16.269278+00	0
+144313	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00009	2026-12-12 07:59:20+00	C	0.2700	177.17	47.83	225.00	2026-12-12 20:28:13.004158+00	0
+144314	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00009	2026-12-12 07:59:20+00	C	0.2700	236.22	63.78	300.00	2026-12-12 20:28:13.004158+00	1
+144315	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00009	2026-12-12 07:59:20+00	C	0.2700	354.33	95.67	450.00	2026-12-12 20:28:13.004158+00	2
+144316	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00009	2026-12-12 07:59:20+00	E	0.0000	150.00	0.00	150.00	2026-12-12 20:28:13.004158+00	3
+144317	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00010	2026-12-12 08:00:08+00	C	0.2700	619.69	167.31	787.00	2026-12-12 20:28:13.004158+00	0
 85707	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00002	2026-10-28 06:43:07+00	C	0.2700	667.72	180.28	848.00	2026-10-28 11:03:46.456424+00	1
 85708	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00002	2026-10-28 06:43:07+00	C	0.2700	523.62	141.38	665.00	2026-10-28 11:03:46.456424+00	2
 85709	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00002	2026-10-28 06:43:07+00	C	0.2700	838.58	226.42	1065.00	2026-10-28 11:03:46.456424+00	3
@@ -16716,19 +16920,26 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 86784	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00018	2026-10-28 10:15:16+00	C	0.2700	295.28	79.72	375.00	2026-10-29 11:20:35.793511+00	1
 86785	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00018	2026-10-28 10:15:16+00	C	0.2700	177.17	47.83	225.00	2026-10-29 11:20:35.793511+00	2
 123178	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00020	2026-11-24 13:11:20+00	A	0.0500	5908.57	295.43	6204.00	2026-11-25 15:20:35.770873+00	0
-133461	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00005	2026-12-02 08:49:53+00	A	0.0500	1428.57	71.43	1500.00	2026-12-03 04:40:52.172247+00	0
 117110	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00027	2026-11-21 10:28:46+00	C	0.2700	314.96	85.04	400.00	2026-11-21 13:16:15.684319+00	3
-133462	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00006	2026-12-02 09:26:06+00	C	0.2700	1417.32	382.68	1800.00	2026-12-03 04:40:52.172247+00	0
-139509	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00025	2026-12-07 10:56:18+00	C	0.2700	795.28	214.72	1010.00	2026-12-08 16:18:16.269278+00	4
 123242	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00016	2026-11-25 10:14:30+00	C	0.2700	1350.39	364.61	1715.00	2026-11-25 15:20:36.188097+00	0
-139510	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00026	2026-12-07 11:01:45+00	C	0.2700	2098.43	566.57	2665.00	2026-12-08 16:18:16.269278+00	0
 76858	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4069/00011	2026-10-20 08:14:18+00	B	0.1800	676.27	121.73	798.00	2026-10-20 09:50:24.403137+00	0
 76859	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4069/00011	2026-10-20 08:14:18+00	C	0.2700	340.16	91.84	432.00	2026-10-20 09:50:24.403137+00	1
 83265	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4074/00005	2026-10-25 09:17:18+00	C	0.2700	354.33	95.67	450.00	2026-10-26 10:48:51.602341+00	0
 83266	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4074/00005	2026-10-25 09:17:18+00	E	0.0000	50.00	0.00	50.00	2026-10-26 10:48:51.602341+00	1
+144318	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00010	2026-12-12 08:00:08+00	C	0.2700	590.55	159.45	750.00	2026-12-12 20:28:13.004158+00	1
+144319	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00011	2026-12-12 08:01:59+00	C	0.2700	791.34	213.66	1005.00	2026-12-12 20:28:13.004158+00	0
+144320	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00011	2026-12-12 08:01:59+00	C	0.2700	1573.23	424.77	1998.00	2026-12-12 20:28:13.004158+00	1
+144321	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00012	2026-12-12 08:04:11+00	C	0.2700	645.67	174.33	820.00	2026-12-12 20:28:13.004158+00	0
+144322	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00012	2026-12-12 08:04:11+00	C	0.2700	639.37	172.63	812.00	2026-12-12 20:28:13.004158+00	1
+144323	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00013	2026-12-12 08:29:08+00	C	0.2700	251.97	68.03	320.00	2026-12-12 20:28:13.004158+00	0
 84439	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00001	2026-10-26 06:16:39+00	C	0.2700	440.94	119.06	560.00	2026-10-27 10:15:05.130895+00	0
 84440	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00001	2026-10-26 06:16:39+00	C	0.2700	633.86	171.14	805.00	2026-10-27 10:15:05.130895+00	1
 84441	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00001	2026-10-26 06:16:39+00	C	0.2700	487.40	131.60	619.00	2026-10-27 10:15:05.130895+00	2
+144324	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00013	2026-12-12 08:29:08+00	C	0.2700	944.88	255.12	1200.00	2026-12-12 20:28:13.004158+00	1
+144325	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00013	2026-12-12 08:29:08+00	A	0.0500	319.05	15.95	335.00	2026-12-12 20:28:13.004158+00	2
+144326	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	C	0.2700	1495.28	403.72	1899.00	2026-12-12 20:28:13.004158+00	0
+144327	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	C	0.2700	1495.28	403.72	1899.00	2026-12-12 20:28:13.004158+00	1
+144328	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	A	0.0500	876.19	43.81	920.00	2026-12-12 20:28:13.004158+00	2
 84442	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00002	2026-10-26 06:52:55+00	C	0.2700	1299.21	350.79	1650.00	2026-10-27 10:15:05.130895+00	0
 84443	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00002	2026-10-26 06:52:55+00	C	0.2700	1086.61	293.39	1380.00	2026-10-27 10:15:05.130895+00	1
 84444	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00002	2026-10-26 06:52:55+00	C	0.2700	370.08	99.92	470.00	2026-10-27 10:15:05.130895+00	2
@@ -16765,6 +16976,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 86832	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00030	2026-10-28 11:52:56+00	A	0.0500	3423.81	171.19	3595.00	2026-10-29 11:20:35.793511+00	1
 86833	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00030	2026-10-28 11:52:56+00	C	0.2700	1003.94	271.06	1275.00	2026-10-29 11:20:35.793511+00	2
 86834	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00030	2026-10-28 11:52:56+00	C	0.2700	1322.83	357.17	1680.00	2026-10-29 11:20:35.793511+00	3
+144329	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	A	0.0500	876.19	43.81	920.00	2026-12-12 20:28:13.004158+00	3
 86835	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00030	2026-10-28 11:52:56+00	C	0.2700	2196.85	593.15	2790.00	2026-10-29 11:20:35.793511+00	4
 86836	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00030	2026-10-28 11:52:56+00	C	0.2700	866.14	233.86	1100.00	2026-10-29 11:20:35.793511+00	5
 86837	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00030	2026-10-28 11:52:56+00	A	0.0500	747.62	37.38	785.00	2026-10-29 11:20:35.793511+00	6
@@ -16774,6 +16986,25 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 79421	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4070/00008	2026-10-21 08:11:22+00	B	0.1800	4432.20	797.80	5230.00	2026-10-22 09:52:44.550433+00	0
 79422	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4070/00009	2026-10-21 08:35:52+00	C	0.2700	118.11	31.89	150.00	2026-10-22 09:52:44.550433+00	0
 79423	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4070/00009	2026-10-21 08:35:52+00	B	0.1800	338.98	61.02	400.00	2026-10-22 09:52:44.550433+00	1
+144330	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	E	0.0000	100.00	0.00	100.00	2026-12-12 20:28:13.004158+00	4
+144331	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	C	0.2700	1759.84	475.16	2235.00	2026-12-12 20:28:13.004158+00	5
+144332	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00015	2026-12-12 08:39:06+00	C	0.2700	1964.57	530.43	2495.00	2026-12-12 20:28:13.004158+00	0
+145474	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00006	2026-12-13 09:06:11+00	C	0.2700	1181.10	318.90	1500.00	2026-12-13 19:45:34.578824+00	0
+145475	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00006	2026-12-13 09:06:11+00	E	0.0000	250.00	0.00	250.00	2026-12-13 19:45:34.578824+00	1
+145476	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00007	2026-12-13 09:08:08+00	C	0.2700	1716.54	463.46	2180.00	2026-12-13 19:45:34.578824+00	0
+145477	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	C	0.2700	944.88	255.12	1200.00	2026-12-13 19:45:34.578824+00	0
+145478	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	A	0.0500	2628.57	131.43	2760.00	2026-12-13 19:45:34.578824+00	1
+145479	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	A	0.0500	304.76	15.24	320.00	2026-12-13 19:45:34.578824+00	2
+145480	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	A	0.0500	547.62	27.38	575.00	2026-12-13 19:45:34.578824+00	3
+145481	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	C	0.2700	1492.13	402.87	1895.00	2026-12-13 19:45:34.578824+00	4
+145482	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	A	0.0500	1460.00	73.00	1533.00	2026-12-13 19:45:34.578824+00	5
+145483	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	C	0.2700	786.61	212.39	999.00	2026-12-13 19:45:34.578824+00	6
+145484	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00009	2026-12-13 09:30:03+00	C	0.2700	3110.24	839.76	3950.00	2026-12-13 19:45:34.578824+00	0
+145485	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00009	2026-12-13 09:30:03+00	C	0.2700	5909.45	1595.55	7505.00	2026-12-13 19:45:34.578824+00	1
+145486	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00009	2026-12-13 09:30:03+00	C	0.2700	1220.47	329.53	1550.00	2026-12-13 19:45:34.578824+00	2
+145487	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00009	2026-12-13 09:30:03+00	C	0.2700	901.57	243.43	1145.00	2026-12-13 19:45:34.578824+00	3
+145488	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	C	0.2700	145.67	39.33	185.00	2026-12-13 19:45:34.578824+00	0
+145489	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	C	0.2700	145.67	39.33	185.00	2026-12-13 19:45:34.578824+00	1
 84453	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00005	2026-10-26 07:13:18+00	C	0.2700	708.66	191.34	900.00	2026-10-27 10:15:05.130895+00	0
 84454	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00006	2026-10-26 07:16:22+00	C	0.2700	944.88	255.12	1200.00	2026-10-27 10:15:05.130895+00	0
 84457	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00007	2026-10-26 07:24:03+00	C	0.2700	-1732.28	-467.72	-2200.00	2026-10-27 10:15:05.130895+00	1
@@ -16852,6 +17083,29 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 86868	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00040	2026-10-28 13:37:47+00	C	0.2700	440.94	119.06	560.00	2026-10-29 11:20:35.793511+00	1
 86869	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00040	2026-10-28 13:37:47+00	C	0.2700	291.34	78.66	370.00	2026-10-29 11:20:35.793511+00	2
 86870	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00041	2026-10-28 13:41:12+00	C	0.2700	1830.71	494.29	2325.00	2026-10-29 11:20:35.793511+00	0
+145490	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	E	0.0000	100.00	0.00	100.00	2026-12-13 19:45:34.578824+00	2
+145491	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	C	0.2700	618.11	166.89	785.00	2026-12-13 19:45:34.578824+00	3
+145492	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	C	0.2700	1495.28	403.72	1899.00	2026-12-13 19:45:34.578824+00	4
+145493	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	E	0.0000	50.00	0.00	50.00	2026-12-13 19:45:34.578824+00	5
+146568	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00001	2026-12-14 06:30:43+00	C	0.2700	2523.62	681.38	3205.00	2026-12-14 22:01:33.430618+00	0
+146569	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00001	2026-12-14 06:30:43+00	C	0.2700	141.73	38.27	180.00	2026-12-14 22:01:33.430618+00	1
+146570	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00001	2026-12-14 06:30:43+00	C	0.2700	141.73	38.27	180.00	2026-12-14 22:01:33.430618+00	2
+146571	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00001	2026-12-14 06:30:43+00	E	0.0000	100.00	0.00	100.00	2026-12-14 22:01:33.430618+00	3
+146572	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00001	2026-12-14 06:30:43+00	E	0.0000	1899.00	0.00	1899.00	2026-12-14 22:01:33.430618+00	4
+146578	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00003	2026-12-14 06:41:40+00	E	0.0000	50.00	0.00	50.00	2026-12-14 22:01:33.430618+00	1
+146579	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00004	2026-12-14 06:45:52+00	C	0.2700	1228.35	331.65	1560.00	2026-12-14 22:01:33.430618+00	0
+146580	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00004	2026-12-14 06:45:52+00	A	0.0500	1780.95	89.05	1870.00	2026-12-14 22:01:33.430618+00	1
+146581	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00004	2026-12-14 06:45:52+00	A	0.0500	1747.62	87.38	1835.00	2026-12-14 22:01:33.430618+00	2
+146582	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00005	2026-12-14 06:55:50+00	A	0.0500	833.33	41.67	875.00	2026-12-14 22:01:33.430618+00	0
+146583	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00006	2026-12-14 06:57:46+00	C	0.2700	236.22	63.78	300.00	2026-12-14 22:01:33.430618+00	0
+146584	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00006	2026-12-14 06:57:46+00	E	0.0000	50.00	0.00	50.00	2026-12-14 22:01:33.430618+00	1
+146585	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00006	2026-12-14 06:57:46+00	C	0.2700	203.94	55.06	259.00	2026-12-14 22:01:33.430618+00	2
+146586	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00007	2026-12-14 07:07:57+00	C	0.2700	3354.33	905.67	4260.00	2026-12-14 22:01:33.430618+00	0
+146587	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00007	2026-12-14 07:07:57+00	C	0.2700	1669.29	450.71	2120.00	2026-12-14 22:01:33.430618+00	1
+146588	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00007	2026-12-14 07:07:57+00	C	0.2700	2282.68	616.32	2899.00	2026-12-14 22:01:33.430618+00	2
+146589	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00008	2026-12-14 07:10:52+00	C	0.2700	614.17	165.83	780.00	2026-12-14 22:01:33.430618+00	0
+146590	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00008	2026-12-14 07:10:52+00	C	0.2700	442.52	119.48	562.00	2026-12-14 22:01:33.430618+00	1
+146591	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00008	2026-12-14 07:10:52+00	C	0.2700	854.33	230.67	1085.00	2026-12-14 22:01:33.430618+00	2
 105100	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00004	2026-11-14 08:18:46+00	C	0.2700	787.40	212.60	1000.00	2026-11-14 11:57:48.335133+00	1
 105101	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00004	2026-11-14 08:18:46+00	C	0.2700	866.14	233.86	1100.00	2026-11-14 11:57:48.335133+00	2
 105102	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00005	2026-11-14 08:24:00+00	C	0.2700	1822.83	492.17	2315.00	2026-11-14 11:57:48.335133+00	0
@@ -16879,6 +17133,13 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 124675	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00003	2026-11-26 07:00:21+00	C	0.2700	1791.34	483.66	2275.00	2026-11-26 14:47:25.081391+00	1
 124676	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00004	2026-11-26 07:12:34+00	C	0.2700	2220.47	599.53	2820.00	2026-11-26 14:47:25.081391+00	0
 140723	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00042	2026-12-08 15:36:08+00	C	0.2700	354.33	95.67	450.00	2026-12-09 18:43:52.610239+00	0
+140724	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00042	2026-12-08 15:36:08+00	E	0.0000	50.00	0.00	50.00	2026-12-09 18:43:52.610239+00	1
+140725	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00042	2026-12-08 15:36:08+00	C	0.2700	677.17	182.83	860.00	2026-12-09 18:43:52.610239+00	2
+140726	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00042	2026-12-08 15:36:08+00	C	0.2700	816.54	220.46	1037.00	2026-12-09 18:43:52.610239+00	3
+140727	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00042	2026-12-08 15:36:08+00	C	0.2700	791.34	213.66	1005.00	2026-12-09 18:43:52.610239+00	4
+140728	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00043	2026-12-08 15:38:29+00	C	0.2700	629.92	170.08	800.00	2026-12-09 18:43:52.610239+00	0
+140729	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00043	2026-12-08 15:38:29+00	C	0.2700	275.59	74.41	350.00	2026-12-09 18:43:52.610239+00	1
+140730	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00043	2026-12-08 15:38:29+00	E	0.0000	100.00	0.00	100.00	2026-12-09 18:43:52.610239+00	2
 105107	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00006	2026-11-14 08:36:10+00	C	0.2700	795.28	214.72	1010.00	2026-11-14 11:57:48.335133+00	2
 105108	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00007	2026-11-14 08:38:15+00	C	0.2700	1681.10	453.90	2135.00	2026-11-14 11:57:48.335133+00	0
 105109	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00007	2026-11-14 08:38:15+00	C	0.2700	1181.10	318.90	1500.00	2026-11-14 11:57:48.335133+00	1
@@ -16888,7 +17149,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 105113	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00008	2026-11-14 08:48:29+00	C	0.2700	496.06	133.94	630.00	2026-11-14 11:57:48.335133+00	3
 105114	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00008	2026-11-14 08:48:29+00	A	0.0500	761.90	38.10	800.00	2026-11-14 11:57:48.335133+00	4
 105115	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00008	2026-11-14 08:48:29+00	A	0.0500	6866.67	343.33	7210.00	2026-11-14 11:57:48.335133+00	5
-140724	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00042	2026-12-08 15:36:08+00	E	0.0000	50.00	0.00	50.00	2026-12-09 18:43:52.610239+00	1
 126143	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00014	2026-11-27 09:56:40+00	C	0.2700	826.77	223.23	1050.00	2026-11-27 14:45:57.802104+00	4
 115530	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00015	2026-11-20 10:35:46+00	C	0.2700	629.13	169.87	799.00	2026-11-20 13:52:27.408657+00	1
 115531	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00015	2026-11-20 10:35:46+00	E	0.0000	50.00	0.00	50.00	2026-11-20 13:52:27.408657+00	2
@@ -16896,12 +17156,8 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 115533	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00017	2026-11-20 11:12:31+00	C	0.2700	811.81	219.19	1031.00	2026-11-20 13:52:27.408657+00	0
 115534	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00018	2026-11-20 11:42:33+00	C	0.2700	2797.64	755.36	3553.00	2026-11-20 13:52:27.408657+00	0
 115535	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00019	2026-11-20 11:57:27+00	E	0.0000	1750.00	0.00	1750.00	2026-11-20 13:52:27.408657+00	0
-140725	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00042	2026-12-08 15:36:08+00	C	0.2700	677.17	182.83	860.00	2026-12-09 18:43:52.610239+00	2
-140726	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00042	2026-12-08 15:36:08+00	C	0.2700	816.54	220.46	1037.00	2026-12-09 18:43:52.610239+00	3
-140727	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00042	2026-12-08 15:36:08+00	C	0.2700	791.34	213.66	1005.00	2026-12-09 18:43:52.610239+00	4
-140728	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00043	2026-12-08 15:38:29+00	C	0.2700	629.92	170.08	800.00	2026-12-09 18:43:52.610239+00	0
-140729	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00043	2026-12-08 15:38:29+00	C	0.2700	275.59	74.41	350.00	2026-12-09 18:43:52.610239+00	1
-140730	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00043	2026-12-08 15:38:29+00	E	0.0000	100.00	0.00	100.00	2026-12-09 18:43:52.610239+00	2
+146592	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00009	2026-12-14 07:12:03+00	C	0.2700	551.18	148.82	700.00	2026-12-14 22:01:33.430618+00	0
+146593	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00009	2026-12-14 07:12:03+00	E	0.0000	100.00	0.00	100.00	2026-12-14 22:01:33.430618+00	1
 95642	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00004	2026-11-05 08:13:39+00	A	0.0500	3580.95	179.05	3760.00	2026-11-05 12:57:47.367626+00	0
 95664	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00012	2026-11-05 10:23:41+00	B	0.1800	889.83	160.17	1050.00	2026-11-05 12:57:47.367626+00	2
 95665	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00012	2026-11-05 10:23:41+00	B	0.1800	889.83	160.17	1050.00	2026-11-05 12:57:47.367626+00	3
@@ -16914,7 +17170,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 95603	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00025	2026-11-04 13:40:53+00	C	0.2700	913.39	246.61	1160.00	2026-11-05 12:57:47.367626+00	0
 110909	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00002	2026-11-18 07:24:16+00	C	0.2700	988.19	266.81	1255.00	2026-11-18 13:42:02.002963+00	1
 110910	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00003	2026-11-18 08:09:16+00	C	0.2700	137.80	37.20	175.00	2026-11-18 13:42:02.002963+00	0
-134788	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00031	2026-12-03 14:57:28+00	C	0.2700	2133.86	576.14	2710.00	2026-12-04 05:46:34.840074+00	0
+140731	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00044	2026-12-08 16:08:46+00	C	0.2700	1712.60	462.40	2175.00	2026-12-09 18:43:52.610239+00	0
 126146	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00015	2026-11-27 10:03:33+00	C	0.2700	333.86	90.14	424.00	2026-11-27 14:45:57.802104+00	2
 120095	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00006	2026-11-23 07:58:52+00	A	0.0500	2152.38	107.62	2260.00	2026-11-23 15:44:09.981832+00	3
 120096	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00007	2026-11-23 08:04:01+00	A	0.0500	1038.10	51.90	1090.00	2026-11-23 15:44:09.981832+00	0
@@ -16948,7 +17204,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 86918	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00055	2026-10-28 16:25:58+00	E	0.0000	300.00	0.00	300.00	2026-10-29 11:20:35.793511+00	6
 86919	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00056	2026-10-28 16:29:16+00	C	0.2700	2011.81	543.19	2555.00	2026-10-29 11:20:35.793511+00	0
 124678	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00004	2026-11-26 07:12:34+00	C	0.2700	153.54	41.46	195.00	2026-11-26 14:47:25.081391+00	2
-140731	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00044	2026-12-08 16:08:46+00	C	0.2700	1712.60	462.40	2175.00	2026-12-09 18:43:52.610239+00	0
 126147	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00015	2026-11-27 10:03:33+00	A	0.0500	490.48	24.52	515.00	2026-11-27 14:45:57.802104+00	3
 95668	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00012	2026-11-05 10:23:41+00	E	0.0000	50.00	0.00	50.00	2026-11-05 12:57:47.367626+00	6
 91759	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00024	2026-10-31 09:45:40+00	C	0.2700	1440.94	389.06	1830.00	2026-11-02 13:13:06.156375+00	0
@@ -16956,10 +17211,18 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 91761	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00025	2026-10-31 09:57:54+00	C	0.2700	732.28	197.72	930.00	2026-11-02 13:13:06.156375+00	1
 91762	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00025	2026-10-31 09:57:54+00	C	0.2700	1011.81	273.19	1285.00	2026-11-02 13:13:06.156375+00	2
 91763	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00026	2026-10-31 10:38:14+00	C	0.2700	779.53	210.47	990.00	2026-11-02 13:13:06.156375+00	0
+134788	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00031	2026-12-03 14:57:28+00	C	0.2700	2133.86	576.14	2710.00	2026-12-04 05:46:34.840074+00	0
+146594	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00009	2026-12-14 07:12:03+00	C	0.2700	1789.76	483.24	2273.00	2026-12-14 22:01:33.430618+00	2
+146595	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00010	2026-12-14 07:26:23+00	C	0.2700	1984.25	535.75	2520.00	2026-12-14 22:01:33.430618+00	0
+146596	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00011	2026-12-14 07:32:49+00	C	0.2700	1685.04	454.96	2140.00	2026-12-14 22:01:33.430618+00	0
 105051	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00031	2026-11-13 13:37:09+00	C	0.2700	799.21	215.79	1015.00	2026-11-14 11:57:48.335133+00	2
+146597	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00012	2026-12-14 08:32:05+00	C	0.2700	3090.55	834.45	3925.00	2026-12-14 22:01:33.430618+00	0
 95689	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00020	2026-11-05 11:49:42+00	C	0.2700	888.19	239.81	1128.00	2026-11-05 12:57:47.367626+00	2
 95690	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00020	2026-11-05 11:49:42+00	A	0.0500	809.52	40.48	850.00	2026-11-05 12:57:47.367626+00	3
 95691	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00021	2026-11-05 11:55:33+00	C	0.2700	2637.80	712.20	3350.00	2026-11-05 12:57:47.367626+00	0
+146598	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00013	2026-12-14 08:34:41+00	C	0.2700	1889.76	510.24	2400.00	2026-12-14 22:01:33.430618+00	0
+146599	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00013	2026-12-14 08:34:41+00	C	0.2700	866.14	233.86	1100.00	2026-12-14 22:01:33.430618+00	1
+146620	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00021	2026-12-14 10:20:00+00	A	0.0500	944.76	47.24	992.00	2026-12-14 22:01:33.430618+00	4
 81973	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00022	2026-10-24 08:41:36+00	C	0.2700	330.71	89.29	420.00	2026-10-25 09:37:09.066064+00	1
 81974	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00022	2026-10-24 08:41:36+00	C	0.2700	236.22	63.78	300.00	2026-10-25 09:37:09.066064+00	2
 81975	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00022	2026-10-24 08:41:36+00	E	0.0000	50.00	0.00	50.00	2026-10-25 09:37:09.066064+00	3
@@ -17005,10 +17268,14 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 73093	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4064/00039	2026-10-16 13:37:40+00	B	0.1800	4367.80	786.20	5154.00	2026-10-17 09:03:32.144325+00	0
 73094	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4064/00040	2026-10-16 13:52:43+00	C	0.2700	1386.61	374.39	1761.00	2026-10-17 09:03:32.144325+00	0
 73095	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4064/00040	2026-10-16 13:52:43+00	B	0.1800	1228.81	221.19	1450.00	2026-10-17 09:03:32.144325+00	1
+146621	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00022	2026-12-14 11:00:38+00	C	0.2700	1535.43	414.57	1950.00	2026-12-14 22:01:33.430618+00	0
 91773	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00030	2026-10-31 11:31:07+00	B	0.1800	338.98	61.02	400.00	2026-11-02 13:13:06.156375+00	1
 92934	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00002	2026-11-02 06:59:51+00	C	0.2700	629.92	170.08	800.00	2026-11-03 12:39:30.972728+00	3
 92935	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00002	2026-11-02 06:59:51+00	E	0.0000	50.00	0.00	50.00	2026-11-03 12:39:30.972728+00	4
 92936	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00002	2026-11-02 06:59:51+00	A	0.0500	600.00	30.00	630.00	2026-11-03 12:39:30.972728+00	5
+146622	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00022	2026-12-14 11:00:38+00	C	0.2700	933.07	251.93	1185.00	2026-12-14 22:01:33.430618+00	1
+146623	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00022	2026-12-14 11:00:38+00	C	0.2700	1101.57	297.43	1399.00	2026-12-14 22:01:33.430618+00	2
+146624	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00022	2026-12-14 11:00:38+00	A	0.0500	333.33	16.67	350.00	2026-12-14 22:01:33.430618+00	3
 92937	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00002	2026-11-02 06:59:51+00	C	0.2700	244.09	65.91	310.00	2026-11-03 12:39:30.972728+00	6
 85674	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4076/00006	2026-10-27 09:44:33+00	C	0.2700	566.93	153.07	720.00	2026-10-28 11:03:46.456424+00	0
 96909	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00025	2026-11-05 13:24:58+00	B	0.1800	338.98	61.02	400.00	2026-11-06 12:45:21.608821+00	2
@@ -17045,6 +17312,10 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 81985	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00024	2026-10-24 08:50:11+00	C	0.2700	1584.25	427.75	2012.00	2026-10-25 09:37:09.066064+00	2
 81986	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00025	2026-10-24 08:54:33+00	C	0.2700	726.77	196.23	923.00	2026-10-25 09:37:09.066064+00	0
 96920	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00029	2026-11-05 14:42:47+00	E	0.0000	50.00	0.00	50.00	2026-11-06 12:45:21.608821+00	6
+146625	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00023	2026-12-14 11:05:13+00	C	0.2700	287.40	77.60	365.00	2026-12-14 22:01:33.430618+00	0
+146626	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00023	2026-12-14 11:05:13+00	E	0.0000	50.00	0.00	50.00	2026-12-14 22:01:33.430618+00	1
+146627	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00023	2026-12-14 11:05:13+00	C	0.2700	4408.66	1190.34	5599.00	2026-12-14 22:01:33.430618+00	2
+146628	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00024	2026-12-14 11:09:09+00	A	0.0500	719.05	35.95	755.00	2026-12-14 22:01:33.430618+00	0
 92940	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00005	2026-11-02 07:58:56+00	C	0.2700	405.51	109.49	515.00	2026-11-03 12:39:30.972728+00	0
 92941	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00005	2026-11-02 07:58:56+00	A	0.0500	357.14	17.86	375.00	2026-11-03 12:39:30.972728+00	1
 92942	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00005	2026-11-02 07:58:56+00	C	0.2700	1055.12	284.88	1340.00	2026-11-03 12:39:30.972728+00	2
@@ -17056,6 +17327,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 92995	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00009	2026-11-02 11:12:36+00	C	0.2700	643.31	173.69	817.00	2026-11-03 12:39:30.972728+00	0
 92996	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00009	2026-11-02 11:12:36+00	C	0.2700	1169.29	315.71	1485.00	2026-11-03 12:39:30.972728+00	1
 92997	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00009	2026-11-02 11:12:36+00	C	0.2700	944.88	255.12	1200.00	2026-11-03 12:39:30.972728+00	2
+146629	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00025	2026-12-14 11:15:41+00	B	0.1800	1211.86	218.14	1430.00	2026-12-14 22:01:33.430618+00	0
+146630	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00026	2026-12-14 11:28:09+00	A	0.0500	8404.76	420.24	8825.00	2026-12-14 22:01:33.430618+00	0
+146631	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00027	2026-12-14 11:29:49+00	C	0.2700	1149.61	310.39	1460.00	2026-12-14 22:01:33.430618+00	0
 105077	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00041	2026-11-13 15:06:21+00	C	0.2700	1259.84	340.16	1600.00	2026-11-14 11:57:48.335133+00	1
 105078	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00041	2026-11-13 15:06:21+00	E	0.0000	250.00	0.00	250.00	2026-11-14 11:57:48.335133+00	2
 105079	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00042	2026-11-13 15:29:40+00	C	0.2700	2480.31	669.69	3150.00	2026-11-14 11:57:48.335133+00	0
@@ -17096,8 +17370,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 110930	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00008	2026-11-18 08:27:03+00	C	0.2700	978.74	264.26	1243.00	2026-11-18 13:42:02.731782+00	4
 120104	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00009	2026-11-23 08:57:20+00	C	0.2700	-1515.75	-409.25	-1925.00	2026-11-23 15:44:09.981832+00	5
 120105	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00010	2026-11-23 09:19:33+00	C	0.2700	935.43	252.57	1188.00	2026-11-23 15:44:09.981832+00	0
-135957	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00005	2026-12-04 07:52:37+00	C	0.2700	477.17	128.83	606.00	2026-12-05 14:03:26.335696+00	3
-135958	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00005	2026-12-04 07:52:37+00	C	0.2700	769.29	207.71	977.00	2026-12-05 14:03:26.335696+00	4
 140750	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00004	2026-12-09 06:42:02+00	C	0.2700	429.13	115.87	545.00	2026-12-09 18:43:52.610239+00	1
 140751	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00005	2026-12-09 07:07:12+00	C	0.2700	892.91	241.09	1134.00	2026-12-09 18:43:52.610239+00	0
 92998	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00010	2026-11-02 11:19:07+00	C	0.2700	255.91	69.09	325.00	2026-11-03 12:39:30.972728+00	0
@@ -17117,8 +17389,12 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 93028	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00021	2026-11-02 13:42:00+00	C	0.2700	929.13	250.87	1180.00	2026-11-03 12:39:30.972728+00	0
 126026	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00006	2026-11-26 08:08:30+00	C	0.2700	1622.05	437.95	2060.00	2026-11-27 14:45:57.802104+00	0
 126027	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00006	2026-11-26 08:08:30+00	C	0.2700	798.43	215.57	1014.00	2026-11-27 14:45:57.802104+00	1
+135957	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00005	2026-12-04 07:52:37+00	C	0.2700	477.17	128.83	606.00	2026-12-05 14:03:26.335696+00	3
+135958	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00005	2026-12-04 07:52:37+00	C	0.2700	769.29	207.71	977.00	2026-12-05 14:03:26.335696+00	4
 135959	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00006	2026-12-04 08:07:17+00	C	0.2700	1437.01	387.99	1825.00	2026-12-05 14:03:26.335696+00	0
 135960	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00007	2026-12-04 08:09:52+00	B	0.1800	3094.92	557.08	3652.00	2026-12-05 14:03:26.335696+00	0
+146632	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00028	2026-12-14 11:36:49+00	C	0.2700	5811.02	1568.98	7380.00	2026-12-14 22:01:33.430618+00	0
+146633	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00029	2026-12-14 12:01:49+00	C	0.2700	3047.24	822.76	3870.00	2026-12-14 22:01:33.430618+00	0
 85696	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4076/00022	2026-10-27 14:44:02+00	C	0.2700	2511.81	678.19	3190.00	2026-10-28 11:03:46.456424+00	0
 85697	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4076/00023	2026-10-27 14:51:39+00	B	0.1800	3389.83	610.17	4000.00	2026-10-28 11:03:46.456424+00	0
 85698	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4076/00024	2026-10-27 15:16:25+00	C	0.2700	1503.94	406.06	1910.00	2026-10-28 11:03:46.456424+00	0
@@ -17148,7 +17424,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 94264	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00020	2026-11-03 12:21:02+00	C	0.2700	858.27	231.73	1090.00	2026-11-04 12:48:58.331838+00	0
 94265	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00020	2026-11-03 12:21:02+00	C	0.2700	866.14	233.86	1100.00	2026-11-04 12:48:58.331838+00	1
 120116	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00012	2026-11-23 09:50:07+00	C	0.2700	1015.75	274.25	1290.00	2026-11-23 15:44:10.259768+00	0
-135963	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00010	2026-12-04 08:36:50+00	C	0.2700	2803.15	756.85	3560.00	2026-12-05 14:03:26.335696+00	0
 140752	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00005	2026-12-09 07:07:12+00	C	0.2700	377.95	102.05	480.00	2026-12-09 18:43:52.610239+00	1
 110943	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00012	2026-11-18 09:30:36+00	C	0.2700	1141.73	308.27	1450.00	2026-11-18 13:42:02.731782+00	1
 110944	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00012	2026-11-18 09:30:36+00	A	0.0500	357.14	17.86	375.00	2026-11-18 13:42:02.731782+00	2
@@ -17171,10 +17446,13 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 98165	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00022	2026-11-06 10:26:23+00	C	0.2700	550.39	148.61	699.00	2026-11-07 11:33:31.561325+00	1
 120118	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00012	2026-11-23 09:50:07+00	C	0.2700	1074.80	290.20	1365.00	2026-11-23 15:44:10.259768+00	2
 126034	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00011	2026-11-26 10:30:07+00	B	0.1800	5944.92	1070.08	7015.00	2026-11-27 14:45:57.802104+00	0
-140753	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00005	2026-12-09 07:07:12+00	C	0.2700	236.22	63.78	300.00	2026-12-09 18:43:52.610239+00	2
+135963	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00010	2026-12-04 08:36:50+00	C	0.2700	2803.15	756.85	3560.00	2026-12-05 14:03:26.335696+00	0
 135964	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00011	2026-12-04 08:37:34+00	B	0.1800	2813.56	506.44	3320.00	2026-12-05 14:03:26.335696+00	0
+140753	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00005	2026-12-09 07:07:12+00	C	0.2700	236.22	63.78	300.00	2026-12-09 18:43:52.610239+00	2
 135965	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00012	2026-12-04 08:41:50+00	B	0.1800	8026.27	1444.73	9471.00	2026-12-05 14:03:26.335696+00	0
 135966	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00013	2026-12-04 08:43:37+00	E	0.0000	350.00	0.00	350.00	2026-12-05 14:03:26.335696+00	0
+146634	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00029	2026-12-14 12:01:49+00	C	0.2700	681.10	183.90	865.00	2026-12-14 22:01:33.430618+00	1
+146635	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00029	2026-12-14 12:01:49+00	C	0.2700	407.09	109.91	517.00	2026-12-14 22:01:33.430618+00	2
 88160	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00040	2026-10-29 16:37:24+00	C	0.2700	866.14	233.86	1100.00	2026-10-30 11:13:00.858999+00	1
 88161	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00040	2026-10-29 16:37:24+00	C	0.2700	765.35	206.65	972.00	2026-10-30 11:13:00.858999+00	2
 88162	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00040	2026-10-29 16:37:24+00	C	0.2700	1023.62	276.38	1300.00	2026-10-30 11:13:00.858999+00	3
@@ -17215,12 +17493,10 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 110953	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00013	2026-11-18 09:36:50+00	C	0.2700	1437.01	387.99	1825.00	2026-11-18 13:42:02.731782+00	5
 110954	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00013	2026-11-18 09:36:50+00	C	0.2700	1181.10	318.90	1500.00	2026-11-18 13:42:02.731782+00	6
 110955	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00013	2026-11-18 09:36:50+00	C	0.2700	850.39	229.61	1080.00	2026-11-18 13:42:02.731782+00	7
-140754	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00005	2026-12-09 07:07:12+00	E	0.0000	50.00	0.00	50.00	2026-12-09 18:43:52.610239+00	3
 105129	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00011	2026-11-14 09:16:02+00	A	0.0500	1523.81	76.19	1600.00	2026-11-14 11:57:48.335133+00	5
 105130	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00011	2026-11-14 09:16:02+00	A	0.0500	1523.81	76.19	1600.00	2026-11-14 11:57:48.335133+00	6
 105131	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00012	2026-11-14 09:24:34+00	C	0.2700	1062.99	287.01	1350.00	2026-11-14 11:57:48.335133+00	0
 116979	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00048	2026-11-20 16:29:52+00	C	0.2700	905.51	244.49	1150.00	2026-11-21 13:16:15.371735+00	0
-140755	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00006	2026-12-09 07:25:36+00	C	0.2700	1322.83	357.17	1680.00	2026-12-09 18:43:52.610239+00	0
 120119	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00012	2026-11-23 09:50:07+00	C	0.2700	-1074.80	-290.20	-1365.00	2026-11-23 15:44:10.259768+00	3
 98192	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00037	2026-11-06 13:21:12+00	C	0.2700	444.88	120.12	565.00	2026-11-07 11:33:31.561325+00	1
 98193	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00038	2026-11-06 13:24:58+00	C	0.2700	1007.87	272.13	1280.00	2026-11-07 11:33:31.561325+00	0
@@ -17229,8 +17505,12 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 105132	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00012	2026-11-14 09:24:34+00	A	0.0500	600.00	30.00	630.00	2026-11-14 11:57:48.335133+00	1
 135969	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00016	2026-12-04 09:24:16+00	B	0.1800	5407.63	973.37	6381.00	2026-12-05 14:03:26.335696+00	0
 135970	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00017	2026-12-04 09:36:57+00	C	0.2700	1165.35	314.65	1480.00	2026-12-05 14:03:26.335696+00	0
+140754	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00005	2026-12-09 07:07:12+00	E	0.0000	50.00	0.00	50.00	2026-12-09 18:43:52.610239+00	3
+140755	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00006	2026-12-09 07:25:36+00	C	0.2700	1322.83	357.17	1680.00	2026-12-09 18:43:52.610239+00	0
 135971	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00018	2026-12-04 09:45:21+00	B	0.1800	635.59	114.41	750.00	2026-12-05 14:03:26.335696+00	0
 135972	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00018	2026-12-04 09:45:21+00	B	0.1800	436.44	78.56	515.00	2026-12-05 14:03:26.335696+00	1
+146636	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00029	2026-12-14 12:01:49+00	C	0.2700	422.05	113.95	536.00	2026-12-14 22:01:33.430618+00	3
+146637	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00030	2026-12-14 12:05:11+00	C	0.2700	3267.72	882.28	4150.00	2026-12-14 22:01:33.430618+00	0
 71894	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4063/00044	2026-10-15 15:25:07+00	C	0.2700	1968.50	531.50	2500.00	2026-10-16 09:33:12.272836+00	0
 71895	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4063/00045	2026-10-15 15:25:10+00	C	0.2700	413.39	111.61	525.00	2026-10-16 09:33:12.272836+00	0
 71896	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4063/00045	2026-10-15 15:25:10+00	C	0.2700	413.39	111.61	525.00	2026-10-16 09:33:12.272836+00	1
@@ -17266,9 +17546,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 94299	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00032	2026-11-03 15:40:03+00	C	0.2700	314.96	85.04	400.00	2026-11-04 12:48:58.331838+00	0
 98212	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00044	2026-11-06 14:03:34+00	C	0.2700	718.11	193.89	912.00	2026-11-07 11:33:31.561325+00	4
 98213	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00044	2026-11-06 14:03:34+00	C	0.2700	543.31	146.69	690.00	2026-11-07 11:33:31.561325+00	5
-135975	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00021	2026-12-04 10:28:03+00	B	0.1800	1694.92	305.08	2000.00	2026-12-05 14:03:26.335696+00	0
-135976	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00022	2026-12-04 10:41:22+00	C	0.2700	4422.83	1194.17	5617.00	2026-12-05 14:03:26.335696+00	0
-135977	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00023	2026-12-04 10:42:23+00	C	0.2700	3704.72	1000.28	4705.00	2026-12-05 14:03:26.335696+00	0
+140756	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00006	2026-12-09 07:25:36+00	A	0.0500	697.14	34.86	732.00	2026-12-09 18:43:52.610239+00	1
+140757	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00007	2026-12-09 07:36:37+00	A	0.0500	385.71	19.29	405.00	2026-12-09 18:43:52.610239+00	0
+140758	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00008	2026-12-09 07:58:53+00	C	0.2700	1110.24	299.76	1410.00	2026-12-09 18:43:52.610239+00	0
 126038	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00015	2026-11-26 11:00:38+00	C	0.2700	3229.92	872.08	4102.00	2026-11-27 14:45:57.802104+00	0
 98214	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00044	2026-11-06 14:03:34+00	C	0.2700	921.26	248.74	1170.00	2026-11-07 11:33:31.561325+00	6
 98215	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00045	2026-11-06 14:19:17+00	C	0.2700	2236.22	603.78	2840.00	2026-11-07 11:33:31.561325+00	0
@@ -17285,9 +17565,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 98246	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00054	2026-11-06 16:14:17+00	E	0.0000	100.00	0.00	100.00	2026-11-07 11:33:31.561325+00	2
 126039	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00016	2026-11-26 11:47:11+00	C	0.2700	1749.61	472.39	2222.00	2026-11-27 14:45:57.802104+00	0
 126040	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00016	2026-11-26 11:47:11+00	C	0.2700	2015.75	544.25	2560.00	2026-11-27 14:45:57.802104+00	1
-140756	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00006	2026-12-09 07:25:36+00	A	0.0500	697.14	34.86	732.00	2026-12-09 18:43:52.610239+00	1
-140757	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00007	2026-12-09 07:36:37+00	A	0.0500	385.71	19.29	405.00	2026-12-09 18:43:52.610239+00	0
-140758	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00008	2026-12-09 07:58:53+00	C	0.2700	1110.24	299.76	1410.00	2026-12-09 18:43:52.610239+00	0
+135975	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00021	2026-12-04 10:28:03+00	B	0.1800	1694.92	305.08	2000.00	2026-12-05 14:03:26.335696+00	0
+135976	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00022	2026-12-04 10:41:22+00	C	0.2700	4422.83	1194.17	5617.00	2026-12-05 14:03:26.335696+00	0
+135977	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00023	2026-12-04 10:42:23+00	C	0.2700	3704.72	1000.28	4705.00	2026-12-05 14:03:26.335696+00	0
 75537	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4067/00001	2026-10-18 05:31:21+00	C	0.2700	1393.70	376.30	1770.00	2026-10-19 10:34:03.006192+00	0
 75538	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4067/00002	2026-10-18 06:10:32+00	C	0.2700	1462.20	394.80	1857.00	2026-10-19 10:34:03.006192+00	0
 75539	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4067/00002	2026-10-18 06:10:32+00	C	0.2700	299.21	80.79	380.00	2026-10-19 10:34:03.006192+00	1
@@ -17337,16 +17617,53 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 95680	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00015	2026-11-05 11:15:03+00	C	0.2700	1692.91	457.09	2150.00	2026-11-05 12:57:47.367626+00	0
 95681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00016	2026-11-05 11:16:33+00	C	0.2700	2107.87	569.13	2677.00	2026-11-05 12:57:47.367626+00	0
 95682	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00017	2026-11-05 11:19:01+00	C	0.2700	1832.28	494.72	2327.00	2026-11-05 12:57:47.367626+00	0
+146638	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00030	2026-12-14 12:05:11+00	C	0.2700	2003.94	541.06	2545.00	2026-12-14 22:01:33.430618+00	1
+146639	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00030	2026-12-14 12:05:11+00	A	0.0500	1757.14	87.86	1845.00	2026-12-14 22:01:33.430618+00	2
+146640	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00030	2026-12-14 12:05:11+00	C	0.2700	1846.46	498.54	2345.00	2026-12-14 22:01:33.430618+00	3
+146678	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00038	2026-12-14 15:09:46+00	A	0.0500	593.33	29.67	623.00	2026-12-14 22:01:33.430618+00	4
+146679	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00038	2026-12-14 15:09:46+00	A	0.0500	547.62	27.38	575.00	2026-12-14 22:01:33.430618+00	5
+146680	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00038	2026-12-14 15:09:46+00	A	0.0500	261.90	13.10	275.00	2026-12-14 22:01:33.430618+00	6
+146681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00039	2026-12-14 15:22:19+00	C	0.2700	2417.32	652.68	3070.00	2026-12-14 22:01:33.430618+00	0
+146682	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00040	2026-12-14 15:25:06+00	C	0.2700	133.86	36.14	170.00	2026-12-14 22:01:33.430618+00	0
+146696	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	A	0.0500	1233.33	61.67	1295.00	2026-12-14 22:01:33.430618+00	4
+146697	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	C	0.2700	830.71	224.29	1055.00	2026-12-14 22:01:33.430618+00	5
+146698	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	C	0.2700	2000.00	540.00	2540.00	2026-12-14 22:01:33.430618+00	6
 136018	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00001	2026-12-05 07:18:07+00	C	0.2700	988.19	266.81	1255.00	2026-12-05 14:03:26.335696+00	2
-91715	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00012	2026-10-31 08:33:28+00	E	0.0000	100.00	0.00	100.00	2026-11-02 13:13:06.156375+00	2
 136019	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00002	2026-12-05 07:40:23+00	A	0.0500	1108.57	55.43	1164.00	2026-12-05 14:03:26.335696+00	0
+140786	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00016	2026-12-09 10:44:38+00	C	0.2700	1051.18	283.82	1335.00	2026-12-09 18:43:52.610239+00	3
+91715	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00012	2026-10-31 08:33:28+00	E	0.0000	100.00	0.00	100.00	2026-11-02 13:13:06.156375+00	2
+140787	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00016	2026-12-09 10:44:38+00	C	0.2700	1125.98	304.02	1430.00	2026-12-09 18:43:52.610239+00	4
 91722	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00014	2026-10-31 08:50:53+00	C	0.2700	1850.39	499.61	2350.00	2026-11-02 13:13:06.156375+00	0
 91723	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00014	2026-10-31 08:50:53+00	C	0.2700	1129.92	305.08	1435.00	2026-11-02 13:13:06.156375+00	1
-136020	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00002	2026-12-05 07:40:23+00	A	0.0500	1061.90	53.10	1115.00	2026-12-05 14:03:26.335696+00	1
+146699	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	A	0.0500	1819.05	90.95	1910.00	2026-12-14 22:01:33.430618+00	7
 91724	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00014	2026-10-31 08:50:53+00	C	0.2700	1862.20	502.80	2365.00	2026-11-02 13:13:06.156375+00	2
 91725	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00015	2026-10-31 08:56:15+00	C	0.2700	2009.45	542.55	2552.00	2026-11-02 13:13:06.156375+00	0
 91726	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00015	2026-10-31 08:56:15+00	C	0.2700	866.14	233.86	1100.00	2026-11-02 13:13:06.156375+00	1
 91745	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00021	2026-10-31 09:17:55+00	C	0.2700	763.78	206.22	970.00	2026-11-02 13:13:06.156375+00	0
+146700	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	A	0.0500	523.81	26.19	550.00	2026-12-14 22:01:33.430618+00	8
+146701	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00044	2026-12-14 15:50:22+00	C	0.2700	3661.42	988.58	4650.00	2026-12-14 22:01:33.430618+00	0
+146702	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00045	2026-12-14 15:53:25+00	C	0.2700	641.73	173.27	815.00	2026-12-14 22:01:33.430618+00	0
+146703	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00045	2026-12-14 15:53:25+00	C	0.2700	613.39	165.61	779.00	2026-12-14 22:01:33.430618+00	1
+146704	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00045	2026-12-14 15:53:25+00	C	0.2700	799.21	215.79	1015.00	2026-12-14 22:01:33.430618+00	2
+146705	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00045	2026-12-14 15:53:25+00	C	0.2700	968.50	261.50	1230.00	2026-12-14 22:01:33.430618+00	3
+146706	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	C	0.2700	1181.10	318.90	1500.00	2026-12-14 22:01:33.430618+00	0
+146707	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	C	0.2700	417.32	112.68	530.00	2026-12-14 22:01:33.430618+00	1
+146708	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	E	0.0000	250.00	0.00	250.00	2026-12-14 22:01:33.430618+00	2
+146709	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	A	0.0500	919.05	45.95	965.00	2026-12-14 22:01:33.430618+00	3
+146710	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	C	0.2700	440.16	118.84	559.00	2026-12-14 22:01:33.430618+00	4
+146711	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	A	0.0500	876.19	43.81	920.00	2026-12-14 22:01:33.430618+00	5
+146712	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00047	2026-12-14 16:29:15+00	C	0.2700	1468.50	396.50	1865.00	2026-12-14 22:01:33.430618+00	0
+146713	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00047	2026-12-14 16:29:15+00	C	0.2700	1220.47	329.53	1550.00	2026-12-14 22:01:33.430618+00	1
+146714	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00047	2026-12-14 16:29:15+00	A	0.0500	1949.52	97.48	2047.00	2026-12-14 22:01:33.430618+00	2
+146715	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00047	2026-12-14 16:29:15+00	C	0.2700	354.33	95.67	450.00	2026-12-14 22:01:33.430618+00	3
+146716	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00047	2026-12-14 16:29:15+00	E	0.0000	50.00	0.00	50.00	2026-12-14 22:01:33.430618+00	4
+92953	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00006	2026-11-02 08:27:31+00	A	0.0500	1000.00	50.00	1050.00	2026-11-03 12:39:30.972728+00	4
+147834	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00001	2026-12-15 06:40:25+00	C	0.2700	551.18	148.82	700.00	2026-12-16 00:57:03.253104+00	0
+147835	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00002	2026-12-15 06:45:39+00	C	0.2700	519.69	140.31	660.00	2026-12-16 00:57:03.253104+00	0
+127617	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00003	2026-11-28 07:06:30+00	C	0.2700	1106.30	298.70	1405.00	2026-11-28 13:57:21.848324+00	5
+127618	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00003	2026-11-28 07:06:30+00	C	0.2700	133.86	36.14	170.00	2026-11-28 13:57:21.848324+00	6
+127619	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00004	2026-11-28 07:12:05+00	C	0.2700	1098.43	296.57	1395.00	2026-11-28 13:57:21.848324+00	0
+136020	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00002	2026-12-05 07:40:23+00	A	0.0500	1061.90	53.10	1115.00	2026-12-05 14:03:26.335696+00	1
 136021	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00002	2026-12-05 07:40:23+00	B	0.1800	1544.92	278.08	1823.00	2026-12-05 14:03:26.335696+00	2
 136022	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00003	2026-12-05 07:47:40+00	C	0.2700	960.63	259.37	1220.00	2026-12-05 14:03:26.335696+00	0
 136023	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00003	2026-12-05 07:47:40+00	C	0.2700	1799.21	485.79	2285.00	2026-12-05 14:03:26.335696+00	1
@@ -17364,14 +17681,12 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 136035	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00007	2026-12-05 08:36:36+00	C	0.2700	992.13	267.87	1260.00	2026-12-05 14:03:26.335696+00	0
 136036	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00007	2026-12-05 08:36:36+00	A	0.0500	788.57	39.43	828.00	2026-12-05 14:03:26.335696+00	1
 136037	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00008	2026-12-05 08:40:02+00	C	0.2700	1181.10	318.90	1500.00	2026-12-05 14:03:26.335696+00	0
-92953	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00006	2026-11-02 08:27:31+00	A	0.0500	1000.00	50.00	1050.00	2026-11-03 12:39:30.972728+00	4
 136038	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00008	2026-12-05 08:40:02+00	C	0.2700	3074.80	830.20	3905.00	2026-12-05 14:03:26.335696+00	1
 136039	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00008	2026-12-05 08:40:02+00	C	0.2700	1610.24	434.76	2045.00	2026-12-05 14:03:26.335696+00	2
-140786	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00016	2026-12-09 10:44:38+00	C	0.2700	1051.18	283.82	1335.00	2026-12-09 18:43:52.610239+00	3
-127617	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00003	2026-11-28 07:06:30+00	C	0.2700	1106.30	298.70	1405.00	2026-11-28 13:57:21.848324+00	5
-127618	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00003	2026-11-28 07:06:30+00	C	0.2700	133.86	36.14	170.00	2026-11-28 13:57:21.848324+00	6
-127619	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00004	2026-11-28 07:12:05+00	C	0.2700	1098.43	296.57	1395.00	2026-11-28 13:57:21.848324+00	0
-140787	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00016	2026-12-09 10:44:38+00	C	0.2700	1125.98	304.02	1430.00	2026-12-09 18:43:52.610239+00	4
+147836	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00003	2026-12-15 07:01:33+00	B	0.1800	1993.22	358.78	2352.00	2026-12-16 00:57:03.253104+00	0
+147837	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00004	2026-12-15 07:45:01+00	C	0.2700	4355.12	1175.88	5531.00	2026-12-16 00:57:03.253104+00	0
+147838	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00004	2026-12-15 07:45:01+00	A	0.0500	4761.90	238.10	5000.00	2026-12-16 00:57:03.253104+00	1
+147839	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00005	2026-12-15 07:45:43+00	C	0.2700	1181.10	318.90	1500.00	2026-12-16 00:57:03.253104+00	0
 93038	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00024	2026-11-02 14:53:40+00	C	0.2700	803.15	216.85	1020.00	2026-11-03 12:39:30.972728+00	1
 93039	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00024	2026-11-02 14:53:40+00	C	0.2700	732.28	197.72	930.00	2026-11-03 12:39:30.972728+00	2
 93040	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00025	2026-11-02 15:01:35+00	C	0.2700	523.62	141.38	665.00	2026-11-03 12:39:30.972728+00	0
@@ -17419,13 +17734,26 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 99608	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4088/00014	2026-11-08 09:50:07+00	C	0.2700	1113.39	300.61	1414.00	2026-11-08 11:46:18.249065+00	4
 129089	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00021	2026-11-28 10:12:28+00	C	0.2700	472.44	127.56	600.00	2026-11-29 13:59:17.466294+00	2
 129090	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00021	2026-11-28 10:12:28+00	C	0.2700	148.82	40.18	189.00	2026-11-29 13:59:17.466294+00	3
-140788	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00016	2026-12-09 10:44:38+00	C	0.2700	677.17	182.83	860.00	2026-12-09 18:43:52.610239+00	5
 136046	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00009	2026-12-05 08:41:26+00	C	0.2700	926.77	250.23	1177.00	2026-12-05 14:03:26.335696+00	4
+140788	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00016	2026-12-09 10:44:38+00	C	0.2700	677.17	182.83	860.00	2026-12-09 18:43:52.610239+00	5
+147840	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00006	2026-12-15 08:08:11+00	A	0.0500	4433.33	221.67	4655.00	2026-12-16 00:57:03.253104+00	0
 136047	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00010	2026-12-05 09:07:12+00	A	0.0500	2242.86	112.14	2355.00	2026-12-05 14:03:26.335696+00	0
+147841	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00007	2026-12-15 08:40:00+00	C	0.2700	39.37	10.63	50.00	2026-12-16 00:57:03.253104+00	0
+147842	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00008	2026-12-15 09:06:06+00	C	0.2700	1444.88	390.12	1835.00	2026-12-16 00:57:03.253104+00	0
 112489	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00031	2026-11-18 16:14:12+00	C	0.2700	948.82	256.18	1205.00	2026-11-19 14:10:23.568357+00	0
 112490	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00031	2026-11-18 16:14:12+00	C	0.2700	1468.50	396.50	1865.00	2026-11-19 14:10:23.568357+00	1
+147843	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00009	2026-12-15 09:26:03+00	C	0.2700	1193.70	322.30	1516.00	2026-12-16 00:57:03.253104+00	0
+147844	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00010	2026-12-15 09:30:59+00	B	0.1800	4872.88	877.12	5750.00	2026-12-16 00:57:03.253104+00	0
 123161	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00009	2026-11-24 09:14:58+00	E	0.0000	50.00	0.00	50.00	2026-11-25 15:20:35.770873+00	5
 123162	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00010	2026-11-24 09:25:49+00	C	0.2700	419.69	113.31	533.00	2026-11-25 15:20:35.770873+00	0
+147845	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00010	2026-12-15 09:30:59+00	A	0.0500	4761.90	238.10	5000.00	2026-12-16 00:57:03.253104+00	1
+147846	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00011	2026-12-15 09:33:26+00	C	0.2700	2822.83	762.17	3585.00	2026-12-16 00:57:03.253104+00	0
+147847	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00012	2026-12-15 09:49:57+00	C	0.2700	639.37	172.63	812.00	2026-12-16 00:57:03.253104+00	0
+147848	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00013	2026-12-15 09:53:24+00	A	0.0500	4285.71	214.29	4500.00	2026-12-16 00:57:03.253104+00	0
+147849	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00014	2026-12-15 09:56:10+00	B	0.1800	5016.95	903.05	5920.00	2026-12-16 00:57:03.253104+00	0
+147850	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00014	2026-12-15 09:56:10+00	C	0.2700	3937.01	1062.99	5000.00	2026-12-16 00:57:03.253104+00	1
+147851	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00015	2026-12-15 10:13:13+00	C	0.2700	751.18	202.82	954.00	2026-12-16 00:57:03.253104+00	0
+147852	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00015	2026-12-15 10:13:13+00	C	0.2700	2318.90	626.10	2945.00	2026-12-16 00:57:03.253104+00	1
 88115	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00025	2026-10-29 12:37:38+00	C	0.2700	1720.47	464.53	2185.00	2026-10-30 11:13:00.858999+00	0
 88116	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00025	2026-10-29 12:37:38+00	C	0.2700	2361.42	637.58	2999.00	2026-10-30 11:13:00.858999+00	1
 94256	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00016	2026-11-03 11:51:11+00	A	0.0500	304.76	15.24	320.00	2026-11-04 12:48:58.331838+00	1
@@ -17462,6 +17790,10 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 80602	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4071/00024	2026-10-22 10:57:03+00	C	0.2700	411.02	110.98	522.00	2026-10-24 09:20:07.846146+00	1
 94280	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00023	2026-11-03 13:01:38+00	C	0.2700	674.80	182.20	857.00	2026-11-04 12:48:58.331838+00	4
 94281	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00024	2026-11-03 13:44:01+00	C	0.2700	1417.32	382.68	1800.00	2026-11-04 12:48:58.331838+00	0
+147853	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00015	2026-12-15 10:13:13+00	C	0.2700	2785.83	752.17	3538.00	2026-12-16 00:57:03.253104+00	2
+147854	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00015	2026-12-15 10:13:13+00	C	0.2700	766.14	206.86	973.00	2026-12-16 00:57:03.253104+00	3
+147855	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00016	2026-12-15 10:16:59+00	C	0.2700	6009.45	1622.55	7632.00	2026-12-16 00:57:03.253104+00	0
+147856	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00016	2026-12-15 10:16:59+00	B	0.1800	5932.20	1067.80	7000.00	2026-12-16 00:57:03.253104+00	1
 102159	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00002	2026-11-09 06:51:07+00	C	0.2700	3267.72	882.28	4150.00	2026-11-11 12:29:37.623633+00	0
 102160	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00003	2026-11-09 06:54:44+00	C	0.2700	629.92	170.08	800.00	2026-11-11 12:29:37.623633+00	0
 102161	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00004	2026-11-09 07:37:18+00	C	0.2700	2370.08	639.92	3010.00	2026-11-11 12:29:37.623633+00	0
@@ -17492,15 +17824,19 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 129118	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00028	2026-11-28 10:47:15+00	C	0.2700	901.57	243.43	1145.00	2026-11-29 13:59:17.466294+00	4
 127522	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00018	2026-11-27 10:19:36+00	C	0.2700	908.66	245.34	1154.00	2026-11-28 13:57:21.848324+00	2
 127523	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00019	2026-11-27 10:47:27+00	C	0.2700	2031.50	548.50	2580.00	2026-11-28 13:57:21.848324+00	0
-140801	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	C	0.2700	1968.50	531.50	2500.00	2026-12-09 18:43:52.610239+00	0
+136063	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00017	2026-12-05 09:51:07+00	C	0.2700	846.46	228.54	1075.00	2026-12-05 14:03:26.335696+00	0
 127524	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00019	2026-11-27 10:47:27+00	C	0.2700	944.88	255.12	1200.00	2026-11-28 13:57:21.848324+00	1
 127525	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00019	2026-11-27 10:47:27+00	C	0.2700	755.91	204.09	960.00	2026-11-28 13:57:21.848324+00	2
+136064	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00017	2026-12-05 09:51:07+00	C	0.2700	1074.80	290.20	1365.00	2026-12-05 14:03:26.335696+00	1
+136065	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00017	2026-12-05 09:51:07+00	C	0.2700	905.51	244.49	1150.00	2026-12-05 14:03:26.335696+00	2
 123184	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00024	2026-11-24 13:49:22+00	C	0.2700	2244.09	605.91	2850.00	2026-11-25 15:20:35.770873+00	0
 123185	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00025	2026-11-24 14:05:53+00	B	0.1800	8472.03	1524.97	9997.00	2026-11-25 15:20:35.770873+00	0
 94285	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00027	2026-11-03 14:12:27+00	C	0.2700	874.02	235.98	1110.00	2026-11-04 12:48:58.331838+00	0
 94300	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00032	2026-11-03 15:40:03+00	E	0.0000	100.00	0.00	100.00	2026-11-04 12:48:58.331838+00	1
-136063	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00017	2026-12-05 09:51:07+00	C	0.2700	846.46	228.54	1075.00	2026-12-05 14:03:26.335696+00	0
-136064	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00017	2026-12-05 09:51:07+00	C	0.2700	1074.80	290.20	1365.00	2026-12-05 14:03:26.335696+00	1
+136066	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00018	2026-12-05 09:51:51+00	A	0.0500	1261.90	63.10	1325.00	2026-12-05 14:03:26.335696+00	0
+136067	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00019	2026-12-05 09:53:01+00	A	0.0500	561.90	28.10	590.00	2026-12-05 14:03:26.335696+00	0
+140801	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	C	0.2700	1968.50	531.50	2500.00	2026-12-09 18:43:52.610239+00	0
+147857	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00017	2026-12-15 10:48:12+00	C	0.2700	1641.73	443.27	2085.00	2026-12-16 00:57:03.253104+00	0
 102184	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00010	2026-11-09 09:42:34+00	A	0.0500	357.14	17.86	375.00	2026-11-11 12:29:37.623633+00	3
 94301	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00033	2026-11-03 16:23:48+00	C	0.2700	897.64	242.36	1140.00	2026-11-04 12:48:58.331838+00	0
 94302	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00033	2026-11-03 16:23:48+00	C	0.2700	419.69	113.31	533.00	2026-11-04 12:48:58.331838+00	1
@@ -17519,13 +17855,16 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 102210	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00022	2026-11-09 14:05:19+00	C	0.2700	203.94	55.06	259.00	2026-11-11 12:29:37.623633+00	1
 102211	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00022	2026-11-09 14:05:19+00	C	0.2700	203.94	55.06	259.00	2026-11-11 12:29:37.623633+00	2
 102212	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00023	2026-11-09 14:11:39+00	C	0.2700	1173.23	316.77	1490.00	2026-11-11 12:29:37.623633+00	0
-136065	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00017	2026-12-05 09:51:07+00	C	0.2700	905.51	244.49	1150.00	2026-12-05 14:03:26.335696+00	2
-136066	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00018	2026-12-05 09:51:51+00	A	0.0500	1261.90	63.10	1325.00	2026-12-05 14:03:26.335696+00	0
+147858	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00018	2026-12-15 10:54:41+00	C	0.2700	2347.24	633.76	2981.00	2026-12-16 00:57:03.253104+00	0
+147859	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00019	2026-12-15 11:01:47+00	A	0.0500	1042.86	52.14	1095.00	2026-12-16 00:57:03.253104+00	0
 123186	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00026	2026-11-24 14:40:01+00	C	0.2700	2629.13	709.87	3339.00	2026-11-25 15:20:35.770873+00	0
+147860	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00020	2026-12-15 11:53:12+00	C	0.2700	3897.64	1052.36	4950.00	2026-12-16 00:57:03.253104+00	0
+147861	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00020	2026-12-15 11:53:12+00	C	0.2700	2292.91	619.09	2912.00	2026-12-16 00:57:03.253104+00	1
 112491	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00032	2026-11-18 16:18:51+00	C	0.2700	1427.56	385.44	1813.00	2026-11-19 14:10:23.568357+00	0
 112492	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00032	2026-11-18 16:18:51+00	C	0.2700	850.39	229.61	1080.00	2026-11-19 14:10:23.568357+00	1
 112493	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00032	2026-11-18 16:18:51+00	C	0.2700	657.48	177.52	835.00	2026-11-19 14:10:24.019753+00	2
-136067	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00019	2026-12-05 09:53:01+00	A	0.0500	561.90	28.10	590.00	2026-12-05 14:03:26.335696+00	0
+147862	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00020	2026-12-15 11:53:12+00	C	0.2700	818.90	221.10	1040.00	2026-12-16 00:57:03.253104+00	2
+147863	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00021	2026-12-15 12:21:23+00	C	0.2700	488.19	131.81	620.00	2026-12-16 00:57:03.253104+00	0
 76798	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4068/00017	2026-10-19 12:05:35+00	C	0.2700	1574.80	425.20	2000.00	2026-10-20 09:50:24.403137+00	1
 76799	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4068/00017	2026-10-19 12:05:35+00	C	0.2700	157.48	42.52	200.00	2026-10-20 09:50:24.403137+00	2
 76800	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4068/00017	2026-10-19 12:05:35+00	C	0.2700	1913.39	516.61	2430.00	2026-10-20 09:50:24.403137+00	3
@@ -17575,6 +17914,18 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 95598	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00023	2026-11-04 13:19:49+00	C	0.2700	661.42	178.58	840.00	2026-11-05 12:57:47.367626+00	0
 95614	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00028	2026-11-04 14:03:09+00	C	0.2700	2153.54	581.46	2735.00	2026-11-05 12:57:47.367626+00	0
 95615	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00028	2026-11-04 14:03:09+00	C	0.2700	1570.87	424.13	1995.00	2026-11-05 12:57:47.367626+00	1
+147864	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00021	2026-12-15 12:21:23+00	C	0.2700	1771.65	478.35	2250.00	2026-12-16 00:57:03.253104+00	1
+147865	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00022	2026-12-15 12:25:09+00	C	0.2700	933.07	251.93	1185.00	2026-12-16 00:57:03.253104+00	0
+147866	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00022	2026-12-15 12:25:09+00	C	0.2700	4228.35	1141.65	5370.00	2026-12-16 00:57:03.253104+00	1
+147867	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	C	0.2700	1033.07	278.93	1312.00	2026-12-16 00:57:03.253104+00	0
+147868	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	A	0.0500	914.29	45.71	960.00	2026-12-16 00:57:03.253104+00	1
+147869	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	A	0.0500	3504.76	175.24	3680.00	2026-12-16 00:57:03.253104+00	2
+147876	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00024	2026-12-15 13:11:03+00	C	0.2700	818.90	221.10	1040.00	2026-12-16 00:57:03.253104+00	0
+147877	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00024	2026-12-15 13:11:03+00	C	0.2700	1456.69	393.31	1850.00	2026-12-16 00:57:03.253104+00	1
+147878	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00025	2026-12-15 13:14:24+00	C	0.2700	834.65	225.35	1060.00	2026-12-16 00:57:03.253104+00	0
+147879	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00025	2026-12-15 13:14:24+00	C	0.2700	879.53	237.47	1117.00	2026-12-16 00:57:03.253104+00	1
+147880	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00026	2026-12-15 13:15:25+00	C	0.2700	511.81	138.19	650.00	2026-12-16 00:57:03.253104+00	0
+147881	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00026	2026-12-15 13:15:25+00	E	0.0000	100.00	0.00	100.00	2026-12-16 00:57:03.253104+00	1
 95643	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00005	2026-11-05 08:22:44+00	C	0.2700	736.22	198.78	935.00	2026-11-05 12:57:47.367626+00	0
 95644	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00005	2026-11-05 08:22:44+00	C	0.2700	1165.35	314.65	1480.00	2026-11-05 12:57:47.367626+00	1
 95645	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00006	2026-11-05 09:14:28+00	C	0.2700	6306.30	1702.70	8009.00	2026-11-05 12:57:47.367626+00	0
@@ -17626,6 +17977,8 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 130581	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00001	2026-11-29 07:22:50+00	C	0.2700	3039.37	820.63	3860.00	2026-11-30 16:38:38.989648+00	2
 141941	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00025	2026-12-09 13:32:32+00	C	0.2700	4724.41	1275.59	6000.00	2026-12-10 20:38:14.783995+00	0
 141942	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00026	2026-12-09 13:37:52+00	C	0.2700	1263.78	341.22	1605.00	2026-12-10 20:38:14.783995+00	0
+147882	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00027	2026-12-15 13:37:21+00	C	0.2700	1181.10	318.90	1500.00	2026-12-16 00:57:03.253104+00	0
+147883	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00028	2026-12-15 13:43:52+00	C	0.2700	716.54	193.46	910.00	2026-12-16 00:57:03.253104+00	0
 98129	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00002	2026-11-06 06:59:17+00	C	0.2700	1858.27	501.73	2360.00	2026-11-07 11:33:31.561325+00	7
 98130	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00002	2026-11-06 06:59:17+00	C	0.2700	705.51	190.49	896.00	2026-11-07 11:33:31.561325+00	8
 98131	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00003	2026-11-06 07:12:18+00	C	0.2700	1110.24	299.76	1410.00	2026-11-07 11:33:31.561325+00	0
@@ -17647,6 +18000,32 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 98155	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00017	2026-11-06 09:36:13+00	E	0.0000	2222.00	0.00	2222.00	2026-11-07 11:33:31.561325+00	0
 98156	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00018	2026-11-06 09:37:39+00	C	0.2700	3279.53	885.47	4165.00	2026-11-07 11:33:31.561325+00	0
 98157	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00019	2026-11-06 10:13:22+00	C	0.2700	1122.05	302.95	1425.00	2026-11-07 11:33:31.561325+00	0
+147884	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00028	2026-12-15 13:43:52+00	C	0.2700	460.63	124.37	585.00	2026-12-16 00:57:03.253104+00	1
+147885	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00029	2026-12-15 13:57:22+00	C	0.2700	629.92	170.08	800.00	2026-12-16 00:57:03.253104+00	0
+147886	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00029	2026-12-15 13:57:22+00	E	0.0000	50.00	0.00	50.00	2026-12-16 00:57:03.253104+00	1
+147887	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00030	2026-12-15 14:00:16+00	A	0.0500	2628.57	131.43	2760.00	2026-12-16 00:57:03.253104+00	0
+147888	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00030	2026-12-15 14:00:16+00	A	0.0500	856.19	42.81	899.00	2026-12-16 00:57:03.253104+00	1
+147889	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00030	2026-12-15 14:00:16+00	A	0.0500	3267.62	163.38	3431.00	2026-12-16 00:57:03.253104+00	2
+147890	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	C	0.2700	2716.54	733.46	3450.00	2026-12-16 00:57:03.253104+00	0
+147891	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	C	0.2700	287.40	77.60	365.00	2026-12-16 00:57:03.253104+00	1
+147892	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	C	0.2700	287.40	77.60	365.00	2026-12-16 00:57:03.253104+00	2
+147893	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	E	0.0000	100.00	0.00	100.00	2026-12-16 00:57:03.253104+00	3
+147894	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	C	0.2700	1385.83	374.17	1760.00	2026-12-16 00:57:03.253104+00	4
+147895	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	C	0.2700	2606.30	703.70	3310.00	2026-12-16 00:57:03.253104+00	5
+147896	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	A	0.0500	1752.38	87.62	1840.00	2026-12-16 00:57:03.253104+00	6
+147897	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	A	0.0500	161.90	8.10	170.00	2026-12-16 00:57:03.253104+00	7
+147898	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00032	2026-12-15 14:35:28+00	C	0.2700	1181.10	318.90	1500.00	2026-12-16 00:57:03.253104+00	0
+147899	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00032	2026-12-15 14:35:28+00	A	0.0500	2952.38	147.62	3100.00	2026-12-16 00:57:03.253104+00	1
+147900	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00032	2026-12-15 14:35:28+00	C	0.2700	212.60	57.40	270.00	2026-12-16 00:57:03.253104+00	2
+147901	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00032	2026-12-15 14:35:28+00	A	0.0500	500.00	25.00	525.00	2026-12-16 00:57:03.253104+00	3
+147902	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00033	2026-12-15 14:43:36+00	C	0.2700	456.69	123.31	580.00	2026-12-16 00:57:03.253104+00	0
+147903	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00033	2026-12-15 14:43:36+00	C	0.2700	740.16	199.84	940.00	2026-12-16 00:57:03.253104+00	1
+147904	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00033	2026-12-15 14:43:36+00	C	0.2700	1220.47	329.53	1550.00	2026-12-16 00:57:03.253104+00	2
+147905	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00033	2026-12-15 14:43:36+00	A	0.0500	633.33	31.67	665.00	2026-12-16 00:57:03.253104+00	3
+147906	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00034	2026-12-15 15:18:25+00	C	0.2700	740.16	199.84	940.00	2026-12-16 00:57:03.253104+00	0
+147907	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00034	2026-12-15 15:18:25+00	A	0.0500	490.48	24.52	515.00	2026-12-16 00:57:03.253104+00	1
+147908	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00035	2026-12-15 15:19:52+00	C	0.2700	275.59	74.41	350.00	2026-12-16 00:57:03.253104+00	0
+147909	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00035	2026-12-15 15:19:52+00	C	0.2700	1944.88	525.12	2470.00	2026-12-16 00:57:03.253104+00	1
 98158	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00019	2026-11-06 10:13:22+00	C	0.2700	-1122.05	-302.95	-1425.00	2026-11-07 11:33:31.561325+00	1
 98160	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00020	2026-11-06 10:20:22+00	B	0.1800	63.56	11.44	75.00	2026-11-07 11:33:31.561325+00	0
 98166	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00022	2026-11-06 10:26:23+00	B	0.1800	190.68	34.32	225.00	2026-11-07 11:33:31.561325+00	2
@@ -17658,6 +18037,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 98172	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00024	2026-11-06 10:39:01+00	C	0.2700	1889.76	510.24	2400.00	2026-11-07 11:33:31.561325+00	0
 98173	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00025	2026-11-06 10:40:29+00	C	0.2700	1218.11	328.89	1547.00	2026-11-07 11:33:31.561325+00	0
 98185	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00031	2026-11-06 11:26:51+00	C	0.2700	2496.06	673.94	3170.00	2026-11-07 11:33:31.561325+00	0
+147910	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00035	2026-12-15 15:19:52+00	A	0.0500	714.29	35.71	750.00	2026-12-16 00:57:03.253104+00	2
+147911	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00035	2026-12-15 15:19:52+00	C	0.2700	1259.84	340.16	1600.00	2026-12-16 00:57:03.253104+00	3
+147912	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00036	2026-12-15 15:24:23+00	C	0.2700	666.93	180.07	847.00	2026-12-16 00:57:03.253104+00	0
 86799	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00021	2026-10-28 10:58:19+00	C	0.2700	535.43	144.57	680.00	2026-10-29 11:20:35.793511+00	0
 86800	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00021	2026-10-28 10:58:19+00	C	0.2700	137.80	37.20	175.00	2026-10-29 11:20:35.793511+00	1
 86801	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00021	2026-10-28 10:58:19+00	E	0.0000	50.00	0.00	50.00	2026-10-29 11:20:35.793511+00	2
@@ -17673,6 +18055,10 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 98175	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00025	2026-11-06 10:40:29+00	C	0.2700	1181.10	318.90	1500.00	2026-11-07 11:33:31.561325+00	2
 86804	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00022	2026-10-28 11:00:14+00	C	0.2700	804.72	217.28	1022.00	2026-10-29 11:20:35.793511+00	2
 98176	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00026	2026-11-06 10:41:53+00	C	0.2700	1259.84	340.16	1600.00	2026-11-07 11:33:31.561325+00	0
+147913	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00036	2026-12-15 15:24:23+00	C	0.2700	533.07	143.93	677.00	2026-12-16 00:57:03.253104+00	1
+147914	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00037	2026-12-15 15:33:07+00	C	0.2700	6771.65	1828.35	8600.00	2026-12-16 00:57:03.253104+00	0
+147915	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00038	2026-12-15 15:46:12+00	C	0.2700	611.81	165.19	777.00	2026-12-16 00:57:03.253104+00	0
+147916	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00038	2026-12-15 15:46:12+00	C	0.2700	755.91	204.09	960.00	2026-12-16 00:57:03.253104+00	1
 80755	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00011	2026-10-24 07:44:35+00	C	0.2700	2979.53	804.47	3784.00	2026-10-24 09:20:07.846146+00	4
 80756	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00012	2026-10-24 07:48:43+00	C	0.2700	2137.80	577.20	2715.00	2026-10-24 09:20:07.846146+00	0
 80757	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00013	2026-10-24 07:50:10+00	C	0.2700	889.76	240.24	1130.00	2026-10-24 09:20:07.846146+00	0
@@ -17686,6 +18072,18 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 80765	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00014	2026-10-24 07:53:18+00	C	0.2700	1047.24	282.76	1330.00	2026-10-24 09:20:07.846146+00	6
 80775	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00016	2026-10-24 08:08:59+00	C	0.2700	785.83	212.17	998.00	2026-10-24 09:20:07.846146+00	2
 80781	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00018	2026-10-24 08:11:35+00	E	0.0000	50.00	0.00	50.00	2026-10-24 09:20:07.846146+00	2
+147917	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00038	2026-12-15 15:46:12+00	C	0.2700	870.08	234.92	1105.00	2026-12-16 00:57:03.253104+00	2
+147918	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00039	2026-12-15 15:50:08+00	C	0.2700	7874.02	2125.98	10000.00	2026-12-16 00:57:03.253104+00	0
+147919	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00039	2026-12-15 15:50:08+00	C	0.2700	2334.65	630.35	2965.00	2026-12-16 00:57:03.253104+00	1
+147920	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00040	2026-12-15 16:38:08+00	C	0.2700	716.54	193.46	910.00	2026-12-16 00:57:03.253104+00	0
+147921	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00040	2026-12-15 16:38:08+00	C	0.2700	1023.62	276.38	1300.00	2026-12-16 00:57:03.253104+00	1
+147922	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00040	2026-12-15 16:38:08+00	E	0.0000	50.00	0.00	50.00	2026-12-16 00:57:03.253104+00	2
+147923	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00040	2026-12-15 16:38:08+00	A	0.0500	714.29	35.71	750.00	2026-12-16 00:57:03.253104+00	3
+147924	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00041	2026-12-15 16:41:48+00	C	0.2700	1039.37	280.63	1320.00	2026-12-16 00:57:03.253104+00	0
+147925	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00041	2026-12-15 16:41:48+00	C	0.2700	366.14	98.86	465.00	2026-12-16 00:57:03.253104+00	1
+149082	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00001	2026-12-16 06:26:10+00	C	0.2700	440.94	119.06	560.00	2026-12-16 15:50:49.72267+00	0
+149083	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00001	2026-12-16 06:26:10+00	E	0.0000	100.00	0.00	100.00	2026-12-16 15:50:49.72267+00	1
+149084	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00002	2026-12-16 06:26:28+00	C	0.2700	440.94	119.06	560.00	2026-12-16 15:50:49.72267+00	0
 98177	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00026	2026-11-06 10:41:53+00	C	0.2700	1259.84	340.16	1600.00	2026-11-07 11:33:31.561325+00	1
 98178	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00026	2026-11-06 10:41:53+00	C	0.2700	636.22	171.78	808.00	2026-11-07 11:33:31.561325+00	2
 98179	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00026	2026-11-06 10:41:53+00	C	0.2700	658.27	177.73	836.00	2026-11-07 11:33:31.561325+00	3
@@ -17695,6 +18093,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 98183	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00029	2026-11-06 11:14:37+00	B	0.1800	1355.93	244.07	1600.00	2026-11-07 11:33:31.561325+00	0
 98184	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00030	2026-11-06 11:24:44+00	B	0.1800	7830.51	1409.49	9240.00	2026-11-07 11:33:31.561325+00	0
 98187	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00033	2026-11-06 12:07:08+00	C	0.2700	3779.53	1020.47	4800.00	2026-11-07 11:33:31.561325+00	0
+149085	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00002	2026-12-16 06:26:28+00	E	0.0000	100.00	0.00	100.00	2026-12-16 15:50:49.72267+00	1
 98196	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00041	2026-11-06 13:43:42+00	C	0.2700	1704.72	460.28	2165.00	2026-11-07 11:33:31.561325+00	0
 98197	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00041	2026-11-06 13:43:42+00	C	0.2700	1629.92	440.08	2070.00	2026-11-07 11:33:31.561325+00	1
 98206	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00043	2026-11-06 13:56:44+00	C	0.2700	1763.78	476.22	2240.00	2026-11-07 11:33:31.561325+00	0
@@ -17723,19 +18122,22 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 85687	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4076/00015	2026-10-27 12:54:10+00	C	0.2700	529.13	142.87	672.00	2026-10-28 11:03:46.456424+00	1
 102183	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00010	2026-11-09 09:42:34+00	C	0.2700	1181.10	318.90	1500.00	2026-11-11 12:29:37.623633+00	2
 137283	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4116/00007	2026-12-06 09:37:50+00	E	0.0000	50.00	0.00	50.00	2026-12-06 14:13:07.625289+00	1
-99437	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00001	2026-11-07 06:19:46+00	C	0.2700	1397.64	377.36	1775.00	2026-11-08 11:46:18.249065+00	0
-99438	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00001	2026-11-07 06:19:46+00	C	0.2700	1141.73	308.27	1450.00	2026-11-08 11:46:18.249065+00	1
-99448	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00005	2026-11-07 06:49:15+00	C	0.2700	724.41	195.59	920.00	2026-11-08 11:46:18.249065+00	0
 137284	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4116/00007	2026-12-06 09:37:50+00	C	0.2700	377.95	102.05	480.00	2026-12-06 14:13:07.625289+00	2
 137285	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4116/00007	2026-12-06 09:37:50+00	E	0.0000	50.00	0.00	50.00	2026-12-06 14:13:07.625289+00	3
 139537	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00033	2026-12-07 13:44:05+00	C	0.2700	145.67	39.33	185.00	2026-12-08 16:18:16.269278+00	1
+139538	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00033	2026-12-07 13:44:05+00	E	0.0000	50.00	0.00	50.00	2026-12-08 16:18:16.269278+00	2
+139539	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00034	2026-12-07 13:48:12+00	C	0.2700	2295.28	619.72	2915.00	2026-12-08 16:18:16.269278+00	0
+99437	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00001	2026-11-07 06:19:46+00	C	0.2700	1397.64	377.36	1775.00	2026-11-08 11:46:18.249065+00	0
+99438	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00001	2026-11-07 06:19:46+00	C	0.2700	1141.73	308.27	1450.00	2026-11-08 11:46:18.249065+00	1
+99448	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00005	2026-11-07 06:49:15+00	C	0.2700	724.41	195.59	920.00	2026-11-08 11:46:18.249065+00	0
 99449	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00005	2026-11-07 06:49:15+00	C	0.2700	1086.61	293.39	1380.00	2026-11-08 11:46:18.249065+00	1
 99450	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00006	2026-11-07 07:33:39+00	C	0.2700	858.27	231.73	1090.00	2026-11-08 11:46:18.249065+00	0
 99451	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00006	2026-11-07 07:33:39+00	C	0.2700	984.25	265.75	1250.00	2026-11-08 11:46:18.249065+00	1
 99452	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00006	2026-11-07 07:33:39+00	C	0.2700	2009.45	542.55	2552.00	2026-11-08 11:46:18.249065+00	2
 99453	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00006	2026-11-07 07:33:39+00	C	0.2700	1448.82	391.18	1840.00	2026-11-08 11:46:18.249065+00	3
-139538	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00033	2026-12-07 13:44:05+00	E	0.0000	50.00	0.00	50.00	2026-12-08 16:18:16.269278+00	2
-139539	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00034	2026-12-07 13:48:12+00	C	0.2700	2295.28	619.72	2915.00	2026-12-08 16:18:16.269278+00	0
+139540	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00034	2026-12-07 13:48:12+00	C	0.2700	1346.46	363.54	1710.00	2026-12-08 16:18:16.269278+00	1
+139541	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00035	2026-12-07 13:49:41+00	C	0.2700	629.92	170.08	800.00	2026-12-08 16:18:16.269278+00	0
+139542	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00035	2026-12-07 13:49:41+00	E	0.0000	100.00	0.00	100.00	2026-12-08 16:18:16.269278+00	1
 99454	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00007	2026-11-07 07:42:03+00	C	0.2700	527.56	142.44	670.00	2026-11-08 11:46:18.249065+00	0
 99455	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00007	2026-11-07 07:42:03+00	C	0.2700	1255.91	339.09	1595.00	2026-11-08 11:46:18.249065+00	1
 99456	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00007	2026-11-07 07:42:03+00	C	0.2700	370.08	99.92	470.00	2026-11-08 11:46:18.249065+00	2
@@ -17747,9 +18149,8 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 99462	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00008	2026-11-07 08:07:34+00	C	0.2700	496.06	133.94	630.00	2026-11-08 11:46:18.249065+00	4
 99463	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00009	2026-11-07 08:23:55+00	C	0.2700	2271.65	613.35	2885.00	2026-11-08 11:46:18.249065+00	0
 99464	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00010	2026-11-07 08:25:17+00	C	0.2700	984.25	265.75	1250.00	2026-11-08 11:46:18.249065+00	0
-139540	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00034	2026-12-07 13:48:12+00	C	0.2700	1346.46	363.54	1710.00	2026-12-08 16:18:16.269278+00	1
-139541	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00035	2026-12-07 13:49:41+00	C	0.2700	629.92	170.08	800.00	2026-12-08 16:18:16.269278+00	0
-139542	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00035	2026-12-07 13:49:41+00	E	0.0000	100.00	0.00	100.00	2026-12-08 16:18:16.269278+00	1
+149086	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00003	2026-12-16 06:40:53+00	C	0.2700	716.54	193.46	910.00	2026-12-16 15:50:49.72267+00	0
+149087	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00003	2026-12-16 06:40:53+00	C	0.2700	984.25	265.75	1250.00	2026-12-16 15:50:49.72267+00	1
 94347	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00015	2026-11-04 10:19:25+00	C	0.2700	141.73	38.27	180.00	2026-11-04 12:48:58.331838+00	1
 94348	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00015	2026-11-04 10:19:25+00	C	0.2700	1725.98	466.02	2192.00	2026-11-04 12:48:58.331838+00	2
 102275	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00020	2026-11-10 13:30:34+00	A	0.0500	304.76	15.24	320.00	2026-11-11 12:29:37.623633+00	4
@@ -17793,6 +18194,12 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 120134	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00016	2026-11-23 11:06:17+00	C	0.2700	314.96	85.04	400.00	2026-11-23 15:44:10.259768+00	11
 120135	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00016	2026-11-23 11:06:17+00	E	0.0000	50.00	0.00	50.00	2026-11-23 15:44:10.259768+00	12
 120140	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00016	2026-11-23 11:06:17+00	C	0.2700	-354.33	-95.67	-450.00	2026-11-23 15:44:10.259768+00	17
+149088	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00004	2026-12-16 06:45:44+00	C	0.2700	1641.73	443.27	2085.00	2026-12-16 15:50:49.72267+00	0
+149089	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00004	2026-12-16 06:45:44+00	C	0.2700	1181.10	318.90	1500.00	2026-12-16 15:50:49.72267+00	1
+149090	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00004	2026-12-16 06:45:44+00	C	0.2700	354.33	95.67	450.00	2026-12-16 15:50:49.72267+00	2
+149091	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00004	2026-12-16 06:45:44+00	E	0.0000	50.00	0.00	50.00	2026-12-16 15:50:49.72267+00	3
+149092	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00004	2026-12-16 06:45:44+00	C	0.2700	858.27	231.73	1090.00	2026-12-16 15:50:49.72267+00	4
+149093	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00004	2026-12-16 06:45:44+00	C	0.2700	1263.78	341.22	1605.00	2026-12-16 15:50:49.72267+00	5
 98229	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00047	2026-11-06 14:42:10+00	C	0.2700	362.20	97.80	460.00	2026-11-07 11:33:31.561325+00	4
 98230	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00048	2026-11-06 14:56:17+00	C	0.2700	826.77	223.23	1050.00	2026-11-07 11:33:31.561325+00	0
 98231	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00048	2026-11-06 14:56:17+00	C	0.2700	251.97	68.03	320.00	2026-11-07 11:33:31.561325+00	1
@@ -17803,14 +18210,33 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 98236	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00050	2026-11-06 15:22:16+00	C	0.2700	614.17	165.83	780.00	2026-11-07 11:33:31.561325+00	1
 98237	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00050	2026-11-06 15:22:16+00	C	0.2700	2228.35	601.65	2830.00	2026-11-07 11:33:31.561325+00	2
 98238	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00050	2026-11-06 15:22:16+00	C	0.2700	877.95	237.05	1115.00	2026-11-07 11:33:31.561325+00	3
+149094	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00004	2026-12-16 06:45:44+00	C	0.2700	850.39	229.61	1080.00	2026-12-16 15:50:49.72267+00	6
 99468	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00011	2026-11-07 08:29:30+00	C	0.2700	496.06	133.94	630.00	2026-11-08 11:46:18.249065+00	1
 98239	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00051	2026-11-06 15:27:20+00	C	0.2700	1637.80	442.20	2080.00	2026-11-07 11:33:31.561325+00	0
+149095	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00004	2026-12-16 06:45:44+00	C	0.2700	653.54	176.46	830.00	2026-12-16 15:50:49.72267+00	7
+149096	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00005	2026-12-16 06:53:42+00	C	0.2700	1889.76	510.24	2400.00	2026-12-16 15:50:49.72267+00	0
+149097	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00005	2026-12-16 06:53:42+00	C	0.2700	2173.23	586.77	2760.00	2026-12-16 15:50:49.72267+00	1
+149098	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00005	2026-12-16 06:53:42+00	C	0.2700	2015.75	544.25	2560.00	2026-12-16 15:50:49.72267+00	2
+149099	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00005	2026-12-16 06:53:42+00	C	0.2700	2874.02	775.98	3650.00	2026-12-16 15:50:49.72267+00	3
+149100	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00005	2026-12-16 06:53:42+00	C	0.2700	1968.50	531.50	2500.00	2026-12-16 15:50:49.72267+00	4
+149101	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00005	2026-12-16 06:53:42+00	A	0.0500	161.90	8.10	170.00	2026-12-16 15:50:49.72267+00	5
+149102	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00006	2026-12-16 07:03:07+00	C	0.2700	4570.87	1234.13	5805.00	2026-12-16 15:50:49.72267+00	0
+149103	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00006	2026-12-16 07:03:07+00	C	0.2700	220.47	59.53	280.00	2026-12-16 15:50:49.72267+00	1
+149104	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00007	2026-12-16 07:03:16+00	C	0.2700	787.40	212.60	1000.00	2026-12-16 15:50:49.72267+00	0
+149105	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00008	2026-12-16 07:07:16+00	C	0.2700	1055.12	284.88	1340.00	2026-12-16 15:50:49.72267+00	0
+149106	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00008	2026-12-16 07:07:16+00	C	0.2700	1381.89	373.11	1755.00	2026-12-16 15:50:49.72267+00	1
+149107	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00008	2026-12-16 07:07:16+00	C	0.2700	1047.24	282.76	1330.00	2026-12-16 15:50:49.72267+00	2
+149108	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00009	2026-12-16 07:10:05+00	C	0.2700	763.78	206.22	970.00	2026-12-16 15:50:49.72267+00	0
+149109	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00009	2026-12-16 07:10:05+00	A	0.0500	2395.24	119.76	2515.00	2026-12-16 15:50:49.72267+00	1
+149110	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00010	2026-12-16 07:52:20+00	C	0.2700	964.57	260.43	1225.00	2026-12-16 15:50:49.72267+00	0
 98240	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00052	2026-11-06 15:42:20+00	C	0.2700	996.06	268.94	1265.00	2026-11-07 11:33:31.561325+00	0
 98241	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00052	2026-11-06 15:42:20+00	C	0.2700	996.85	269.15	1266.00	2026-11-07 11:33:31.561325+00	1
 98242	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00052	2026-11-06 15:42:20+00	C	0.2700	1176.38	317.62	1494.00	2026-11-07 11:33:31.561325+00	2
 98243	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00053	2026-11-06 16:12:41+00	C	0.2700	4188.98	1131.02	5320.00	2026-11-07 11:33:31.561325+00	0
 98244	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00054	2026-11-06 16:14:17+00	C	0.2700	2204.72	595.28	2800.00	2026-11-07 11:33:31.561325+00	0
 98245	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00054	2026-11-06 16:14:17+00	C	0.2700	2314.96	625.04	2940.00	2026-11-07 11:33:31.561325+00	1
+149111	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00010	2026-12-16 07:52:20+00	C	0.2700	1488.19	401.81	1890.00	2026-12-16 15:50:49.72267+00	1
+149112	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00011	2026-12-16 08:07:47+00	A	0.0500	647.62	32.38	680.00	2026-12-16 15:50:49.72267+00	0
 95616	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00028	2026-11-04 14:03:09+00	C	0.2700	3594.49	970.51	4565.00	2026-11-05 12:57:47.367626+00	2
 95617	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00028	2026-11-04 14:03:09+00	C	0.2700	1452.76	392.24	1845.00	2026-11-05 12:57:47.367626+00	3
 95618	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00028	2026-11-04 14:03:09+00	C	0.2700	2909.45	785.55	3695.00	2026-11-05 12:57:47.367626+00	4
@@ -17873,14 +18299,8 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 99496	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00017	2026-11-07 09:22:29+00	C	0.2700	1299.21	350.79	1650.00	2026-11-08 11:46:18.249065+00	11
 99497	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00017	2026-11-07 09:22:29+00	E	0.0000	50.00	0.00	50.00	2026-11-08 11:46:18.249065+00	12
 99498	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00017	2026-11-07 09:22:29+00	C	0.2700	2201.57	594.43	2796.00	2026-11-08 11:46:18.249065+00	13
+142017	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00027	2026-12-10 14:26:28+00	B	0.1800	635.59	114.41	750.00	2026-12-10 20:38:14.783995+00	1
 84452	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00004	2026-10-26 07:00:14+00	C	0.2700	775.59	209.41	985.00	2026-10-27 10:15:05.130895+00	3
-99499	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00018	2026-11-07 09:28:34+00	C	0.2700	921.26	248.74	1170.00	2026-11-08 11:46:18.249065+00	0
-102318	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00033	2026-11-10 15:23:09+00	C	0.2700	1482.68	400.32	1883.00	2026-11-11 12:29:37.623633+00	1
-99500	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00018	2026-11-07 09:28:34+00	C	0.2700	921.26	248.74	1170.00	2026-11-08 11:46:18.249065+00	1
-99501	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00018	2026-11-07 09:28:34+00	C	0.2700	1259.06	339.94	1599.00	2026-11-08 11:46:18.249065+00	2
-123223	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00010	2026-11-25 09:17:56+00	C	0.2700	-448.82	-121.18	-570.00	2026-11-25 15:20:35.770873+00	1
-123224	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00011	2026-11-25 09:30:34+00	C	0.2700	1783.46	481.54	2265.00	2026-11-25 15:20:35.770873+00	0
-123244	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00017	2026-11-25 10:16:51+00	C	0.2700	3425.20	924.80	4350.00	2026-11-25 15:20:36.188097+00	1
 143187	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00003	2026-12-11 06:43:40+00	B	0.1800	5932.20	1067.80	7000.00	2026-12-11 21:44:42.819712+00	1
 143188	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00004	2026-12-11 06:49:19+00	C	0.2700	503.94	136.06	640.00	2026-12-11 21:44:42.819712+00	0
 143189	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00005	2026-12-11 07:08:56+00	C	0.2700	6092.13	1644.87	7737.00	2026-12-11 21:44:42.819712+00	0
@@ -17888,7 +18308,21 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 143191	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00007	2026-12-11 07:26:37+00	B	0.1800	4127.12	742.88	4870.00	2026-12-11 21:44:42.819712+00	0
 143192	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00008	2026-12-11 08:15:08+00	C	0.2700	3577.95	966.05	4544.00	2026-12-11 21:44:42.819712+00	0
 143193	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00009	2026-12-11 08:36:55+00	C	0.2700	1519.69	410.31	1930.00	2026-12-11 21:44:42.819712+00	0
-142017	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00027	2026-12-10 14:26:28+00	B	0.1800	635.59	114.41	750.00	2026-12-10 20:38:14.783995+00	1
+149113	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00011	2026-12-16 08:07:47+00	C	0.2700	944.88	255.12	1200.00	2026-12-16 15:50:49.72267+00	1
+149114	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00011	2026-12-16 08:07:47+00	A	0.0500	357.14	17.86	375.00	2026-12-16 15:50:49.72267+00	2
+149115	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00011	2026-12-16 08:07:47+00	C	0.2700	417.32	112.68	530.00	2026-12-16 15:50:49.72267+00	3
+149116	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00011	2026-12-16 08:07:47+00	A	0.0500	476.19	23.81	500.00	2026-12-16 15:50:49.72267+00	4
+149117	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00012	2026-12-16 08:28:35+00	C	0.2700	472.44	127.56	600.00	2026-12-16 15:50:49.72267+00	0
+149118	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00012	2026-12-16 08:28:35+00	E	0.0000	100.00	0.00	100.00	2026-12-16 15:50:49.72267+00	1
+149119	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00013	2026-12-16 08:30:42+00	C	0.2700	629.92	170.08	800.00	2026-12-16 15:50:49.72267+00	0
+99499	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00018	2026-11-07 09:28:34+00	C	0.2700	921.26	248.74	1170.00	2026-11-08 11:46:18.249065+00	0
+102318	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00033	2026-11-10 15:23:09+00	C	0.2700	1482.68	400.32	1883.00	2026-11-11 12:29:37.623633+00	1
+149120	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00014	2026-12-16 08:36:45+00	C	0.2700	3543.31	956.69	4500.00	2026-12-16 15:50:49.72267+00	0
+99500	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00018	2026-11-07 09:28:34+00	C	0.2700	921.26	248.74	1170.00	2026-11-08 11:46:18.249065+00	1
+99501	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00018	2026-11-07 09:28:34+00	C	0.2700	1259.06	339.94	1599.00	2026-11-08 11:46:18.249065+00	2
+123223	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00010	2026-11-25 09:17:56+00	C	0.2700	-448.82	-121.18	-570.00	2026-11-25 15:20:35.770873+00	1
+123224	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00011	2026-11-25 09:30:34+00	C	0.2700	1783.46	481.54	2265.00	2026-11-25 15:20:35.770873+00	0
+123244	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00017	2026-11-25 10:16:51+00	C	0.2700	3425.20	924.80	4350.00	2026-11-25 15:20:36.188097+00	1
 85715	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00004	2026-10-28 07:26:40+00	C	0.2700	2110.24	569.76	2680.00	2026-10-28 11:03:46.456424+00	0
 85716	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00004	2026-10-28 07:26:40+00	C	0.2700	1467.72	396.28	1864.00	2026-10-28 11:03:46.456424+00	1
 85717	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00005	2026-10-28 07:48:57+00	C	0.2700	275.59	74.41	350.00	2026-10-28 11:03:46.456424+00	0
@@ -17926,10 +18360,13 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 99507	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00018	2026-11-07 09:28:34+00	A	0.0500	761.90	38.10	800.00	2026-11-08 11:46:18.249065+00	8
 99511	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00018	2026-11-07 09:28:34+00	C	0.2700	287.40	77.60	365.00	2026-11-08 11:46:18.249065+00	12
 99512	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00018	2026-11-07 09:28:34+00	E	0.0000	50.00	0.00	50.00	2026-11-08 11:46:18.249065+00	13
+149121	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00015	2026-12-16 08:39:35+00	C	0.2700	2716.54	733.46	3450.00	2026-12-16 15:50:49.72267+00	0
+149122	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00015	2026-12-16 08:39:35+00	C	0.2700	1543.31	416.69	1960.00	2026-12-16 15:50:49.72267+00	1
 99570	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4088/00002	2026-11-08 07:41:56+00	C	0.2700	39.37	10.63	50.00	2026-11-08 11:46:18.249065+00	2
 99571	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4088/00002	2026-11-08 07:41:56+00	C	0.2700	236.22	63.78	300.00	2026-11-08 11:46:18.249065+00	3
 99572	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4088/00002	2026-11-08 07:41:56+00	E	0.0000	50.00	0.00	50.00	2026-11-08 11:46:18.249065+00	4
 99573	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4088/00003	2026-11-08 07:53:06+00	C	0.2700	1141.73	308.27	1450.00	2026-11-08 11:46:18.249065+00	0
+149123	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00015	2026-12-16 08:39:35+00	C	0.2700	2035.43	549.57	2585.00	2026-12-16 15:50:49.72267+00	2
 103563	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00006	2026-11-11 09:25:07+00	C	0.2700	3181.10	858.90	4040.00	2026-11-12 13:34:04.724531+00	0
 103564	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00006	2026-11-11 09:25:07+00	A	0.0500	1690.48	84.52	1775.00	2026-11-12 13:34:04.724531+00	1
 103565	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00006	2026-11-11 09:25:07+00	A	0.0500	1100.00	55.00	1155.00	2026-11-12 13:34:04.724531+00	2
@@ -17939,6 +18376,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 104961	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00009	2026-11-12 07:23:15+00	B	0.1800	2118.64	381.36	2500.00	2026-11-14 11:57:48.335133+00	0
 104978	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00022	2026-11-12 12:01:46+00	E	0.0000	50.00	0.00	50.00	2026-11-14 11:57:48.335133+00	1
 104979	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00023	2026-11-12 12:02:45+00	A	0.0500	2171.43	108.57	2280.00	2026-11-14 11:57:48.335133+00	0
+149124	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00015	2026-12-16 08:39:35+00	C	0.2700	2912.60	786.40	3699.00	2026-12-16 15:50:49.72267+00	3
+149125	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00015	2026-12-16 08:39:35+00	C	0.2700	2493.70	673.30	3167.00	2026-12-16 15:50:49.72267+00	4
+149126	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00015	2026-12-16 08:39:35+00	C	0.2700	5314.96	1435.04	6750.00	2026-12-16 15:50:49.72267+00	5
 104980	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00024	2026-11-12 12:43:34+00	B	0.1800	461.86	83.14	545.00	2026-11-14 11:57:48.335133+00	0
 104981	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00025	2026-11-12 12:49:09+00	E	0.0000	5700.00	0.00	5700.00	2026-11-14 11:57:48.335133+00	0
 104982	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00026	2026-11-12 13:38:27+00	C	0.2700	1116.54	301.46	1418.00	2026-11-14 11:57:48.335133+00	0
@@ -17959,7 +18399,26 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 143210	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00025	2026-12-11 11:33:02+00	C	0.2700	4119.69	1112.31	5232.00	2026-12-11 21:44:42.819712+00	0
 143211	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00025	2026-12-11 11:33:02+00	B	0.1800	4237.29	762.71	5000.00	2026-12-11 21:44:42.819712+00	1
 143212	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00026	2026-12-11 11:52:45+00	C	0.2700	7437.01	2007.99	9445.00	2026-12-11 21:44:42.819712+00	0
+149127	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00016	2026-12-16 08:50:32+00	C	0.2700	6248.03	1686.97	7935.00	2026-12-16 15:50:49.72267+00	0
+149128	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00017	2026-12-16 08:52:37+00	C	0.2700	1236.22	333.78	1570.00	2026-12-16 15:50:49.72267+00	0
+149129	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00017	2026-12-16 08:52:37+00	A	0.0500	876.19	43.81	920.00	2026-12-16 15:50:49.72267+00	1
+149130	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00017	2026-12-16 08:52:37+00	A	0.0500	876.19	43.81	920.00	2026-12-16 15:50:49.72267+00	2
+149131	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00017	2026-12-16 08:52:37+00	A	0.0500	214.29	10.71	225.00	2026-12-16 15:50:49.72267+00	3
+149132	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00018	2026-12-16 08:54:32+00	C	0.2700	3196.85	863.15	4060.00	2026-12-16 15:50:49.72267+00	0
+149133	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00018	2026-12-16 08:54:32+00	A	0.0500	817.14	40.86	858.00	2026-12-16 15:50:49.72267+00	1
+149134	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00018	2026-12-16 08:54:32+00	A	0.0500	457.14	22.86	480.00	2026-12-16 15:50:49.72267+00	2
+149135	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00018	2026-12-16 08:54:32+00	A	0.0500	542.86	27.14	570.00	2026-12-16 15:50:49.72267+00	3
+149136	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00019	2026-12-16 09:08:08+00	C	0.2700	1700.79	459.21	2160.00	2026-12-16 15:50:49.72267+00	0
 86871	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00041	2026-10-28 13:41:12+00	E	0.0000	200.00	0.00	200.00	2026-10-29 11:20:35.793511+00	1
+149137	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00019	2026-12-16 09:08:08+00	C	0.2700	1181.10	318.90	1500.00	2026-12-16 15:50:49.72267+00	1
+149138	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00019	2026-12-16 09:08:08+00	C	0.2700	625.98	169.02	795.00	2026-12-16 15:50:49.72267+00	2
+149139	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00019	2026-12-16 09:08:08+00	C	0.2700	1515.75	409.25	1925.00	2026-12-16 15:50:49.72267+00	3
+149140	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00019	2026-12-16 09:08:08+00	C	0.2700	2661.42	718.58	3380.00	2026-12-16 15:50:49.72267+00	4
+149141	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00019	2026-12-16 09:08:08+00	A	0.0500	2852.38	142.62	2995.00	2026-12-16 15:50:49.72267+00	5
+149142	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00019	2026-12-16 09:08:08+00	A	0.0500	852.38	42.62	895.00	2026-12-16 15:50:49.72267+00	6
+149143	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00020	2026-12-16 09:22:20+00	C	0.2700	570.87	154.13	725.00	2026-12-16 15:50:49.72267+00	0
+149144	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00020	2026-12-16 09:22:20+00	C	0.2700	550.39	148.61	699.00	2026-12-16 15:50:49.72267+00	1
+149145	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00020	2026-12-16 09:22:20+00	C	0.2700	645.67	174.33	820.00	2026-12-16 15:50:49.72267+00	2
 124672	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00001	2026-11-26 06:37:38+00	C	0.2700	527.56	142.44	670.00	2026-11-26 14:47:25.081391+00	1
 124673	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00002	2026-11-26 06:56:42+00	C	0.2700	173.23	46.77	220.00	2026-11-26 14:47:25.081391+00	0
 124679	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00004	2026-11-26 07:12:34+00	C	0.2700	153.54	41.46	195.00	2026-11-26 14:47:25.081391+00	3
@@ -17970,6 +18429,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 126029	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00006	2026-11-26 08:08:30+00	C	0.2700	3267.72	882.28	4150.00	2026-11-27 14:45:57.802104+00	3
 126035	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00012	2026-11-26 10:37:14+00	C	0.2700	763.78	206.22	970.00	2026-11-27 14:45:57.802104+00	0
 126036	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00013	2026-11-26 10:50:41+00	C	0.2700	433.07	116.93	550.00	2026-11-27 14:45:57.802104+00	0
+149146	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00020	2026-12-16 09:22:20+00	A	0.0500	1044.76	52.24	1097.00	2026-12-16 15:50:49.72267+00	3
+149147	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00020	2026-12-16 09:22:20+00	C	0.2700	1110.24	299.76	1410.00	2026-12-16 15:50:49.72267+00	4
+149148	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00021	2026-12-16 09:31:16+00	C	0.2700	413.39	111.61	525.00	2026-12-16 15:50:49.72267+00	0
 89408	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4079/00043	2026-10-30 15:35:43+00	C	0.2700	3233.07	872.93	4106.00	2026-10-31 10:45:18.843828+00	0
 89410	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4079/00045	2026-10-30 15:58:30+00	C	0.2700	2770.87	748.13	3519.00	2026-10-31 10:45:18.843828+00	0
 89411	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4079/00046	2026-10-30 16:02:44+00	C	0.2700	2874.02	775.98	3650.00	2026-10-31 10:45:18.843828+00	0
@@ -18067,6 +18529,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 91775	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00031	2026-10-31 11:43:06+00	C	0.2700	2685.04	724.96	3410.00	2026-11-02 13:13:06.156375+00	0
 104997	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00039	2026-11-12 15:40:54+00	E	0.0000	1500.00	0.00	1500.00	2026-11-14 11:57:48.335133+00	0
 104998	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00040	2026-11-12 15:52:24+00	C	0.2700	1196.85	323.15	1520.00	2026-11-14 11:57:48.335133+00	0
+149149	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00021	2026-12-16 09:31:16+00	A	0.0500	876.19	43.81	920.00	2026-12-16 15:50:49.72267+00	1
+149150	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00021	2026-12-16 09:31:16+00	A	0.0500	876.19	43.81	920.00	2026-12-16 15:50:49.72267+00	2
+149151	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00021	2026-12-16 09:31:16+00	C	0.2700	751.97	203.03	955.00	2026-12-16 15:50:49.72267+00	3
 127628	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00006	2026-11-28 08:02:01+00	A	0.0500	571.43	28.57	600.00	2026-11-28 13:57:21.848324+00	4
 107998	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00001	2026-11-16 06:54:41+00	C	0.2700	2007.87	542.13	2550.00	2026-11-16 13:24:41.919521+00	0
 107999	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00001	2026-11-16 06:54:41+00	C	0.2700	866.14	233.86	1100.00	2026-11-16 13:24:41.919521+00	1
@@ -18163,12 +18628,33 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 110990	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00021	2026-11-18 11:45:41+00	C	0.2700	937.01	252.99	1190.00	2026-11-18 13:42:02.731782+00	1
 130582	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00001	2026-11-29 07:22:50+00	A	0.0500	757.14	37.86	795.00	2026-11-30 16:38:38.989648+00	3
 129123	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00030	2026-11-28 11:40:05+00	C	0.2700	1270.87	343.13	1614.00	2026-11-29 13:59:17.466294+00	2
+149152	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00021	2026-12-16 09:31:16+00	B	0.1800	1110.17	199.83	1310.00	2026-12-16 15:50:49.72267+00	4
+149153	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00021	2026-12-16 09:31:16+00	A	0.0500	991.43	49.57	1041.00	2026-12-16 15:50:49.72267+00	5
+149154	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00022	2026-12-16 09:35:32+00	C	0.2700	609.45	164.55	774.00	2026-12-16 15:50:49.72267+00	0
+149155	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00022	2026-12-16 09:35:32+00	A	0.0500	4428.57	221.43	4650.00	2026-12-16 15:50:49.72267+00	1
+149156	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00022	2026-12-16 09:35:32+00	A	0.0500	1961.90	98.10	2060.00	2026-12-16 15:50:49.72267+00	2
+149157	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00022	2026-12-16 09:35:32+00	C	0.2700	874.02	235.98	1110.00	2026-12-16 15:50:49.72267+00	3
+149158	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00022	2026-12-16 09:35:32+00	A	0.0500	390.48	19.52	410.00	2026-12-16 15:50:49.72267+00	4
+149159	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00022	2026-12-16 09:35:32+00	A	0.0500	357.14	17.86	375.00	2026-12-16 15:50:49.72267+00	5
+149160	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00023	2026-12-16 09:51:14+00	C	0.2700	1377.95	372.05	1750.00	2026-12-16 15:50:49.72267+00	0
+149161	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00023	2026-12-16 09:51:14+00	C	0.2700	755.91	204.09	960.00	2026-12-16 15:50:49.72267+00	1
+149162	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00023	2026-12-16 09:51:14+00	C	0.2700	851.97	230.03	1082.00	2026-12-16 15:50:49.72267+00	2
+149163	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00024	2026-12-16 09:57:35+00	C	0.2700	354.33	95.67	450.00	2026-12-16 15:50:49.72267+00	0
+149164	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00024	2026-12-16 09:57:35+00	C	0.2700	456.69	123.31	580.00	2026-12-16 15:50:49.72267+00	1
+149165	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00024	2026-12-16 09:57:35+00	C	0.2700	444.88	120.12	565.00	2026-12-16 15:50:49.72267+00	2
+149166	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00024	2026-12-16 09:57:35+00	C	0.2700	203.94	55.06	259.00	2026-12-16 15:50:49.72267+00	3
+149167	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00024	2026-12-16 09:57:35+00	E	0.0000	100.00	0.00	100.00	2026-12-16 15:50:49.72267+00	4
+149168	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00025	2026-12-16 10:03:24+00	C	0.2700	1565.35	422.65	1988.00	2026-12-16 15:50:49.72267+00	0
+149169	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00025	2026-12-16 10:03:24+00	C	0.2700	1535.43	414.57	1950.00	2026-12-16 15:50:49.72267+00	1
+149170	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00025	2026-12-16 10:03:24+00	C	0.2700	1022.83	276.17	1299.00	2026-12-16 15:50:49.72267+00	2
 103703	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00037	2026-11-11 15:30:07+00	C	0.2700	663.78	179.22	843.00	2026-11-12 13:34:04.724531+00	1
+149171	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00025	2026-12-16 10:03:24+00	C	0.2700	795.28	214.72	1010.00	2026-12-16 15:50:49.72267+00	3
 103704	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00037	2026-11-11 15:30:07+00	C	0.2700	1078.74	291.26	1370.00	2026-11-12 13:34:04.724531+00	2
 103705	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00037	2026-11-11 15:30:07+00	C	0.2700	850.39	229.61	1080.00	2026-11-12 13:34:04.724531+00	3
 103706	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00038	2026-11-11 15:34:20+00	C	0.2700	1102.36	297.64	1400.00	2026-11-12 13:34:04.724531+00	0
 103707	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00039	2026-11-11 15:35:52+00	C	0.2700	1984.25	535.75	2520.00	2026-11-12 13:34:04.724531+00	0
 108067	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00014	2026-11-16 11:17:11+00	E	0.0000	50.00	0.00	50.00	2026-11-16 13:24:41.919521+00	2
+149172	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00025	2026-12-16 10:03:24+00	C	0.2700	795.28	214.72	1010.00	2026-12-16 15:50:49.72267+00	4
 130598	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00005	2026-11-29 09:43:11+00	E	0.0000	50.00	0.00	50.00	2026-11-30 16:38:38.989648+00	3
 103708	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00039	2026-11-11 15:35:52+00	C	0.2700	405.51	109.49	515.00	2026-11-12 13:34:04.724531+00	1
 103723	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00040	2026-11-11 15:43:58+00	C	0.2700	1866.14	503.86	2370.00	2026-11-12 13:34:04.724531+00	12
@@ -18202,7 +18688,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 103590	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00011	2026-11-11 09:58:06+00	C	0.2700	511.81	138.19	650.00	2026-11-12 13:34:04.724531+00	14
 104974	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00019	2026-11-12 10:36:29+00	C	0.2700	4062.99	1097.01	5160.00	2026-11-14 11:57:48.335133+00	0
 104975	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00020	2026-11-12 10:38:14+00	C	0.2700	669.29	180.71	850.00	2026-11-14 11:57:48.335133+00	0
+149173	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00025	2026-12-16 10:03:24+00	C	0.2700	1850.39	499.61	2350.00	2026-12-16 15:50:49.72267+00	5
 132050	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00013	2026-11-30 09:18:26+00	E	0.0000	100.00	0.00	100.00	2026-12-01 23:32:23.542873+00	2
+149174	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00025	2026-12-16 10:03:24+00	C	0.2700	2282.68	616.32	2899.00	2026-12-16 15:50:49.72267+00	6
 103591	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00011	2026-11-11 09:58:06+00	A	0.0500	2570.48	128.52	2699.00	2026-11-12 13:34:04.724531+00	15
 103592	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00011	2026-11-11 09:58:06+00	B	0.1800	2161.02	388.98	2550.00	2026-11-12 13:34:04.724531+00	16
 103593	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00011	2026-11-11 09:58:06+00	A	0.0500	714.29	35.71	750.00	2026-11-12 13:34:04.724531+00	17
@@ -18229,6 +18717,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 110726	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00027	2026-11-17 13:25:04+00	C	0.2700	1385.83	374.17	1760.00	2026-11-18 13:42:02.002963+00	3
 110727	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00027	2026-11-17 13:25:04+00	C	0.2700	3157.48	852.52	4010.00	2026-11-18 13:42:02.002963+00	4
 110728	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00027	2026-11-17 13:25:04+00	C	0.2700	3724.41	1005.59	4730.00	2026-11-18 13:42:02.002963+00	5
+149175	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00025	2026-12-16 10:03:24+00	C	0.2700	1456.69	393.31	1850.00	2026-12-16 15:50:49.72267+00	7
+149176	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00025	2026-12-16 10:03:24+00	C	0.2700	2929.13	790.87	3720.00	2026-12-16 15:50:49.72267+00	8
+149177	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00025	2026-12-16 10:03:24+00	C	0.2700	800.79	216.21	1017.00	2026-12-16 15:50:49.72267+00	9
 115511	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00003	2026-11-20 07:08:30+00	C	0.2700	1000.00	270.00	1270.00	2026-11-20 13:52:27.005035+00	3
 132097	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00028	2026-11-30 15:18:04+00	A	0.0500	538.10	26.90	565.00	2026-12-01 23:32:23.542873+00	3
 103652	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00024	2026-11-11 12:26:54+00	C	0.2700	1596.06	430.94	2027.00	2026-11-12 13:34:04.724531+00	8
@@ -18322,6 +18813,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 123156	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00009	2026-11-24 09:14:58+00	C	0.2700	236.22	63.78	300.00	2026-11-25 15:20:35.770873+00	0
 123157	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00009	2026-11-24 09:14:58+00	C	0.2700	236.22	63.78	300.00	2026-11-25 15:20:35.770873+00	1
 123158	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00009	2026-11-24 09:14:58+00	E	0.0000	50.00	0.00	50.00	2026-11-25 15:20:35.770873+00	2
+133454	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00001	2026-12-02 06:42:32+00	A	0.0500	2857.14	142.86	3000.00	2026-12-03 04:40:52.172247+00	0
 120136	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00016	2026-11-23 11:06:17+00	E	0.0000	-50.00	0.00	-50.00	2026-11-23 15:44:10.259768+00	13
 120137	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00016	2026-11-23 11:06:17+00	C	0.2700	314.96	85.04	400.00	2026-11-23 15:44:10.259768+00	14
 120138	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00016	2026-11-23 11:06:17+00	C	0.2700	-314.96	-85.04	-400.00	2026-11-23 15:44:10.259768+00	15
@@ -18346,7 +18838,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 132166	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00019	2026-12-01 16:09:38+00	C	0.2700	1865.35	503.65	2369.00	2026-12-01 23:32:24.145135+00	0
 132167	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00019	2026-12-01 16:09:38+00	C	0.2700	1846.46	498.54	2345.00	2026-12-01 23:32:24.145135+00	1
 132170	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00019	2026-12-01 16:09:38+00	A	0.0500	1000.00	50.00	1050.00	2026-12-01 23:32:24.145135+00	4
-133454	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00001	2026-12-02 06:42:32+00	A	0.0500	2857.14	142.86	3000.00	2026-12-03 04:40:52.172247+00	0
 112522	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00008	2026-11-19 07:59:45+00	C	0.2700	1330.71	359.29	1690.00	2026-11-19 14:10:24.019753+00	0
 112523	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00009	2026-11-19 08:15:28+00	C	0.2700	858.27	231.73	1090.00	2026-11-19 14:10:24.019753+00	0
 112524	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00010	2026-11-19 08:59:01+00	B	0.1800	2805.08	504.92	3310.00	2026-11-19 14:10:24.019753+00	0
@@ -18379,10 +18870,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 133456	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00003	2026-12-02 07:27:55+00	C	0.2700	1495.28	403.72	1899.00	2026-12-03 04:40:52.172247+00	0
 133457	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00003	2026-12-02 07:27:55+00	C	0.2700	-1495.28	-403.72	-1899.00	2026-12-03 04:40:52.172247+00	1
 133458	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00003	2026-12-02 07:27:55+00	C	0.2700	1491.34	402.66	1894.00	2026-12-03 04:40:52.172247+00	2
-134755	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00005	2026-12-03 08:35:48+00	C	0.2700	984.25	265.75	1250.00	2026-12-04 05:46:34.840074+00	0
-134756	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00006	2026-12-03 09:00:32+00	C	0.2700	1240.16	334.84	1575.00	2026-12-04 05:46:34.840074+00	0
-134757	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00006	2026-12-03 09:00:32+00	C	0.2700	930.71	251.29	1182.00	2026-12-04 05:46:34.840074+00	1
-134758	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00006	2026-12-03 09:00:32+00	C	0.2700	637.80	172.20	810.00	2026-12-04 05:46:34.840074+00	2
 123204	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00004	2026-11-25 07:43:17+00	C	0.2700	681.89	184.11	866.00	2026-11-25 15:20:35.770873+00	0
 123205	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00004	2026-11-25 07:43:17+00	A	0.0500	480.95	24.05	505.00	2026-11-25 15:20:35.770873+00	1
 123206	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00004	2026-11-25 07:43:17+00	C	0.2700	874.80	236.20	1111.00	2026-11-25 15:20:35.770873+00	2
@@ -18394,6 +18881,10 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 123239	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00015	2026-11-25 10:11:08+00	C	0.2700	1429.13	385.87	1815.00	2026-11-25 15:20:36.188097+00	0
 123240	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00015	2026-11-25 10:11:08+00	C	0.2700	1405.51	379.49	1785.00	2026-11-25 15:20:36.188097+00	1
 123243	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00017	2026-11-25 10:16:51+00	C	0.2700	1330.71	359.29	1690.00	2026-11-25 15:20:36.188097+00	0
+134755	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00005	2026-12-03 08:35:48+00	C	0.2700	984.25	265.75	1250.00	2026-12-04 05:46:34.840074+00	0
+134756	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00006	2026-12-03 09:00:32+00	C	0.2700	1240.16	334.84	1575.00	2026-12-04 05:46:34.840074+00	0
+134757	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00006	2026-12-03 09:00:32+00	C	0.2700	930.71	251.29	1182.00	2026-12-04 05:46:34.840074+00	1
+134758	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00006	2026-12-03 09:00:32+00	C	0.2700	637.80	172.20	810.00	2026-12-04 05:46:34.840074+00	2
 99555	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00027	2026-11-07 10:40:39+00	C	0.2700	681.10	183.90	865.00	2026-11-08 11:46:18.249065+00	0
 99556	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00027	2026-11-07 10:40:39+00	C	0.2700	2204.72	595.28	2800.00	2026-11-08 11:46:18.249065+00	1
 99557	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00028	2026-11-07 11:02:50+00	C	0.2700	1637.80	442.20	2080.00	2026-11-08 11:46:18.249065+00	0
@@ -18558,6 +19049,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 134769	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00015	2026-12-03 10:54:17+00	C	0.2700	6738.58	1819.42	8558.00	2026-12-04 05:46:34.840074+00	0
 134770	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00016	2026-12-03 10:56:49+00	C	0.2700	1968.50	531.50	2500.00	2026-12-04 05:46:34.840074+00	0
 134771	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00017	2026-12-03 11:05:13+00	E	0.0000	4970.00	0.00	4970.00	2026-12-04 05:46:34.840074+00	0
+134772	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00017	2026-12-03 11:05:13+00	E	0.0000	-4970.00	0.00	-4970.00	2026-12-04 05:46:34.840074+00	1
 116976	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00045	2026-11-20 16:16:00+00	C	0.2700	1755.91	474.09	2230.00	2026-11-21 13:16:15.371735+00	6
 116987	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	C	0.2700	511.81	138.19	650.00	2026-11-21 13:16:15.371735+00	6
 116990	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	A	0.0500	666.67	33.33	700.00	2026-11-21 13:16:15.371735+00	9
@@ -18584,20 +19076,19 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 117041	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00014	2026-11-21 08:15:37+00	C	0.2700	370.08	99.92	470.00	2026-11-21 13:16:15.371735+00	11
 117042	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00014	2026-11-21 08:15:37+00	C	0.2700	362.20	97.80	460.00	2026-11-21 13:16:15.371735+00	12
 117048	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00016	2026-11-21 08:40:31+00	C	0.2700	1070.87	289.13	1360.00	2026-11-21 13:16:15.684319+00	1
-134772	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00017	2026-12-03 11:05:13+00	E	0.0000	-4970.00	0.00	-4970.00	2026-12-04 05:46:34.840074+00	1
 134778	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00022	2026-12-03 12:44:17+00	B	0.1800	4944.92	890.08	5835.00	2026-12-04 05:46:34.840074+00	0
 134779	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00023	2026-12-03 12:56:27+00	B	0.1800	414.41	74.59	489.00	2026-12-04 05:46:34.840074+00	0
 134780	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00023	2026-12-03 12:56:27+00	B	0.1800	635.59	114.41	750.00	2026-12-04 05:46:34.840074+00	1
+110976	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00017	2026-11-18 10:25:18+00	C	0.2700	1417.32	382.68	1800.00	2026-11-18 13:42:02.731782+00	0
+110977	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00017	2026-11-18 10:25:18+00	E	0.0000	50.00	0.00	50.00	2026-11-18 13:42:02.731782+00	1
+110978	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00017	2026-11-18 10:25:18+00	C	0.2700	527.56	142.44	670.00	2026-11-18 13:42:02.731782+00	2
+110979	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00017	2026-11-18 10:25:18+00	C	0.2700	527.56	142.44	670.00	2026-11-18 13:42:02.731782+00	3
 134781	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00024	2026-12-03 13:18:16+00	C	0.2700	815.75	220.25	1036.00	2026-12-04 05:46:34.840074+00	0
 134782	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00025	2026-12-03 13:23:45+00	C	0.2700	2559.06	690.94	3250.00	2026-12-04 05:46:34.840074+00	0
 134783	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00026	2026-12-03 13:37:58+00	C	0.2700	6255.91	1689.09	7945.00	2026-12-04 05:46:34.840074+00	0
 134784	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00027	2026-12-03 13:39:15+00	A	0.0500	4161.90	208.10	4370.00	2026-12-04 05:46:34.840074+00	0
 134785	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00028	2026-12-03 13:53:01+00	E	0.0000	700.00	0.00	700.00	2026-12-04 05:46:34.840074+00	0
 137281	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4116/00006	2026-12-06 08:48:11+00	E	0.0000	200.00	0.00	200.00	2026-12-06 14:13:07.625289+00	5
-110976	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00017	2026-11-18 10:25:18+00	C	0.2700	1417.32	382.68	1800.00	2026-11-18 13:42:02.731782+00	0
-110977	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00017	2026-11-18 10:25:18+00	E	0.0000	50.00	0.00	50.00	2026-11-18 13:42:02.731782+00	1
-110978	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00017	2026-11-18 10:25:18+00	C	0.2700	527.56	142.44	670.00	2026-11-18 13:42:02.731782+00	2
-110979	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00017	2026-11-18 10:25:18+00	C	0.2700	527.56	142.44	670.00	2026-11-18 13:42:02.731782+00	3
 116969	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00044	2026-11-20 15:50:57+00	B	0.1800	1661.02	298.98	1960.00	2026-11-21 13:16:15.371735+00	1
 116970	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00045	2026-11-20 16:16:00+00	C	0.2700	2408.66	650.34	3059.00	2026-11-21 13:16:15.371735+00	0
 116971	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00045	2026-11-20 16:16:00+00	C	0.2700	114.17	30.83	145.00	2026-11-21 13:16:15.371735+00	1
@@ -18630,15 +19121,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 118579	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00003	2026-11-22 06:40:18+00	C	0.2700	2834.65	765.35	3600.00	2026-11-22 13:07:26.972892+00	1
 118580	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00003	2026-11-22 06:40:18+00	C	0.2700	897.64	242.36	1140.00	2026-11-22 13:07:26.972892+00	2
 118581	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00003	2026-11-22 06:40:18+00	C	0.2700	897.64	242.36	1140.00	2026-11-22 13:07:26.972892+00	3
-135978	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00024	2026-12-04 10:42:53+00	C	0.2700	1519.69	410.31	1930.00	2026-12-05 14:03:26.335696+00	0
-135979	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00025	2026-12-04 10:45:46+00	C	0.2700	4876.38	1316.62	6193.00	2026-12-05 14:03:26.335696+00	0
-135980	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00025	2026-12-04 10:45:46+00	B	0.1800	5084.75	915.25	6000.00	2026-12-05 14:03:26.335696+00	1
-135981	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00026	2026-12-04 11:20:30+00	B	0.1800	444.92	80.08	525.00	2026-12-05 14:03:26.335696+00	0
-135982	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00027	2026-12-04 11:20:56+00	C	0.2700	326.77	88.23	415.00	2026-12-05 14:03:26.335696+00	0
-135993	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00033	2026-12-04 12:32:36+00	B	0.1800	6947.46	1250.54	8198.00	2026-12-05 14:03:26.335696+00	0
-135994	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00034	2026-12-04 12:34:38+00	C	0.2700	2385.83	644.17	3030.00	2026-12-05 14:03:26.335696+00	0
-135995	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00035	2026-12-04 12:49:33+00	B	0.1800	3466.95	624.05	4091.00	2026-12-05 14:03:26.335696+00	0
-135996	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00036	2026-12-04 13:27:39+00	C	0.2700	1850.39	499.61	2350.00	2026-12-05 14:03:26.335696+00	0
 126054	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00019	2026-11-26 12:23:24+00	A	0.0500	1171.43	58.57	1230.00	2026-11-27 14:45:57.802104+00	3
 126055	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00019	2026-11-26 12:23:24+00	C	0.2700	755.91	204.09	960.00	2026-11-27 14:45:57.802104+00	4
 126056	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00020	2026-11-26 12:27:30+00	C	0.2700	4025.98	1087.02	5113.00	2026-11-27 14:45:57.802104+00	0
@@ -18657,6 +19139,15 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 126076	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00024	2026-11-26 15:24:06+00	E	0.0000	150.00	0.00	150.00	2026-11-27 14:45:57.802104+00	1
 126077	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00025	2026-11-26 15:32:08+00	C	0.2700	1133.86	306.14	1440.00	2026-11-27 14:45:57.802104+00	0
 126078	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00025	2026-11-26 15:32:08+00	E	0.0000	300.00	0.00	300.00	2026-11-27 14:45:57.802104+00	1
+135978	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00024	2026-12-04 10:42:53+00	C	0.2700	1519.69	410.31	1930.00	2026-12-05 14:03:26.335696+00	0
+135979	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00025	2026-12-04 10:45:46+00	C	0.2700	4876.38	1316.62	6193.00	2026-12-05 14:03:26.335696+00	0
+135980	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00025	2026-12-04 10:45:46+00	B	0.1800	5084.75	915.25	6000.00	2026-12-05 14:03:26.335696+00	1
+135981	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00026	2026-12-04 11:20:30+00	B	0.1800	444.92	80.08	525.00	2026-12-05 14:03:26.335696+00	0
+135982	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00027	2026-12-04 11:20:56+00	C	0.2700	326.77	88.23	415.00	2026-12-05 14:03:26.335696+00	0
+135993	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00033	2026-12-04 12:32:36+00	B	0.1800	6947.46	1250.54	8198.00	2026-12-05 14:03:26.335696+00	0
+135994	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00034	2026-12-04 12:34:38+00	C	0.2700	2385.83	644.17	3030.00	2026-12-05 14:03:26.335696+00	0
+135995	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00035	2026-12-04 12:49:33+00	B	0.1800	3466.95	624.05	4091.00	2026-12-05 14:03:26.335696+00	0
+135996	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00036	2026-12-04 13:27:39+00	C	0.2700	1850.39	499.61	2350.00	2026-12-05 14:03:26.335696+00	0
 116973	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00045	2026-11-20 16:16:00+00	C	0.2700	114.17	30.83	145.00	2026-11-21 13:16:15.371735+00	3
 96938	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00001	2026-11-06 06:33:53+00	C	0.2700	236.22	63.78	300.00	2026-11-06 12:45:21.608821+00	0
 96939	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00001	2026-11-06 06:33:53+00	E	0.0000	50.00	0.00	50.00	2026-11-06 12:45:21.608821+00	1
@@ -18677,27 +19168,27 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 126091	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00001	2026-11-27 06:39:04+00	A	0.0500	1633.33	81.67	1715.00	2026-11-27 14:45:57.802104+00	4
 126092	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00001	2026-11-27 06:39:04+00	A	0.0500	1704.76	85.24	1790.00	2026-11-27 14:45:57.802104+00	5
 126093	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00001	2026-11-27 06:39:04+00	C	0.2700	629.92	170.08	800.00	2026-11-27 14:45:57.802104+00	6
+135997	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00037	2026-12-04 13:39:09+00	C	0.2700	4228.35	1141.65	5370.00	2026-12-05 14:03:26.335696+00	0
 126083	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00030	2026-11-26 16:38:26+00	C	0.2700	5940.16	1603.84	7544.00	2026-11-27 14:45:57.802104+00	0
 126084	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00030	2026-11-26 16:38:26+00	A	0.0500	6666.67	333.33	7000.00	2026-11-27 14:45:57.802104+00	1
 126085	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00031	2026-11-26 16:47:11+00	C	0.2700	6975.59	1883.41	8859.00	2026-11-27 14:45:57.802104+00	0
 126086	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00031	2026-11-26 16:47:11+00	A	0.0500	6666.67	333.33	7000.00	2026-11-27 14:45:57.802104+00	1
-135997	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00037	2026-12-04 13:39:09+00	C	0.2700	4228.35	1141.65	5370.00	2026-12-05 14:03:26.335696+00	0
 135998	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00038	2026-12-04 13:54:38+00	E	0.0000	700.00	0.00	700.00	2026-12-05 14:03:26.335696+00	0
 135999	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00039	2026-12-04 14:21:37+00	C	0.2700	4526.77	1222.23	5749.00	2026-12-05 14:03:26.335696+00	0
 136000	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00039	2026-12-04 14:21:37+00	A	0.0500	9523.81	476.19	10000.00	2026-12-05 14:03:26.335696+00	1
 136001	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00040	2026-12-04 14:24:29+00	B	0.1800	6624.58	1192.42	7817.00	2026-12-05 14:03:26.335696+00	0
+136002	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00041	2026-12-04 14:40:44+00	A	0.0500	3904.76	195.24	4100.00	2026-12-05 14:03:26.335696+00	0
+136003	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00042	2026-12-04 14:56:47+00	C	0.2700	984.25	265.75	1250.00	2026-12-05 14:03:26.335696+00	0
+136004	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00043	2026-12-04 15:11:34+00	C	0.2700	236.22	63.78	300.00	2026-12-05 14:03:26.335696+00	0
+136005	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00043	2026-12-04 15:11:34+00	E	0.0000	50.00	0.00	50.00	2026-12-05 14:03:26.335696+00	1
 123196	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00001	2026-11-25 06:42:38+00	C	0.2700	681.10	183.90	865.00	2026-11-25 15:20:35.770873+00	0
 123197	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00001	2026-11-25 06:42:38+00	C	0.2700	1181.10	318.90	1500.00	2026-11-25 15:20:35.770873+00	1
 123198	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00001	2026-11-25 06:42:38+00	C	0.2700	5866.14	1583.86	7450.00	2026-11-25 15:20:35.770873+00	2
 123199	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00001	2026-11-25 06:42:38+00	C	0.2700	2149.61	580.39	2730.00	2026-11-25 15:20:35.770873+00	3
 123200	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00002	2026-11-25 06:46:36+00	C	0.2700	1582.68	427.32	2010.00	2026-11-25 15:20:35.770873+00	0
-136002	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00041	2026-12-04 14:40:44+00	A	0.0500	3904.76	195.24	4100.00	2026-12-05 14:03:26.335696+00	0
 123201	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00002	2026-11-25 06:46:36+00	C	0.2700	354.33	95.67	450.00	2026-11-25 15:20:35.770873+00	1
 123202	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00002	2026-11-25 06:46:36+00	E	0.0000	50.00	0.00	50.00	2026-11-25 15:20:35.770873+00	2
 123203	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00003	2026-11-25 07:27:57+00	A	0.0500	7252.38	362.62	7615.00	2026-11-25 15:20:35.770873+00	0
-136003	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00042	2026-12-04 14:56:47+00	C	0.2700	984.25	265.75	1250.00	2026-12-05 14:03:26.335696+00	0
-136004	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00043	2026-12-04 15:11:34+00	C	0.2700	236.22	63.78	300.00	2026-12-05 14:03:26.335696+00	0
-136005	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00043	2026-12-04 15:11:34+00	E	0.0000	50.00	0.00	50.00	2026-12-05 14:03:26.335696+00	1
 127517	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00017	2026-11-27 10:08:00+00	C	0.2700	925.20	249.80	1175.00	2026-11-28 13:57:21.848324+00	0
 127518	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00017	2026-11-27 10:08:00+00	C	0.2700	527.56	142.44	670.00	2026-11-28 13:57:21.848324+00	1
 127532	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00022	2026-11-27 12:09:11+00	A	0.0500	380.95	19.05	400.00	2026-11-28 13:57:21.848324+00	1
@@ -18714,7 +19205,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 139473	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00013	2026-12-07 08:57:27+00	C	0.2700	925.20	249.80	1175.00	2026-12-08 16:18:16.269278+00	0
 139474	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00013	2026-12-07 08:57:27+00	C	0.2700	846.46	228.54	1075.00	2026-12-08 16:18:16.269278+00	1
 139475	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00013	2026-12-07 08:57:27+00	C	0.2700	488.19	131.81	620.00	2026-12-08 16:18:16.269278+00	2
-139489	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00019	2026-12-07 10:27:40+00	E	0.0000	100.00	0.00	100.00	2026-12-08 16:18:16.269278+00	2
 127535	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00022	2026-11-27 12:09:11+00	A	0.0500	876.19	43.81	920.00	2026-11-28 13:57:21.848324+00	4
 127536	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00023	2026-11-27 12:11:17+00	C	0.2700	1744.09	470.91	2215.00	2026-11-28 13:57:21.848324+00	0
 127537	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00023	2026-11-27 12:11:17+00	C	0.2700	413.39	111.61	525.00	2026-11-28 13:57:21.848324+00	1
@@ -18738,6 +19228,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 127558	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00030	2026-11-27 13:25:38+00	C	0.2700	1496.06	403.94	1900.00	2026-11-28 13:57:21.848324+00	0
 127559	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00030	2026-11-27 13:25:38+00	C	0.2700	618.11	166.89	785.00	2026-11-28 13:57:21.848324+00	1
 127575	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00036	2026-11-27 14:12:56+00	C	0.2700	460.63	124.37	585.00	2026-11-28 13:57:21.848324+00	0
+139489	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00019	2026-12-07 10:27:40+00	E	0.0000	100.00	0.00	100.00	2026-12-08 16:18:16.269278+00	2
 139500	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00022	2026-12-07 10:51:25+00	E	0.0000	100.00	0.00	100.00	2026-12-08 16:18:16.269278+00	3
 139501	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00022	2026-12-07 10:51:25+00	C	0.2700	1180.31	318.69	1499.00	2026-12-08 16:18:16.269278+00	4
 139502	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00023	2026-12-07 10:53:32+00	C	0.2700	712.60	192.40	905.00	2026-12-08 16:18:16.269278+00	0
@@ -18758,30 +19249,30 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 127595	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00044	2026-11-27 14:53:31+00	A	0.0500	2165.71	108.29	2274.00	2026-11-28 13:57:21.848324+00	0
 127596	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00044	2026-11-27 14:53:31+00	C	0.2700	562.99	152.01	715.00	2026-11-28 13:57:21.848324+00	1
 127597	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00044	2026-11-27 14:53:31+00	C	0.2700	7322.83	1977.17	9300.00	2026-11-28 13:57:21.848324+00	2
+136041	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00008	2026-12-05 08:40:02+00	C	0.2700	458.27	123.73	582.00	2026-12-05 14:03:26.335696+00	4
+136042	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00009	2026-12-05 08:41:26+00	C	0.2700	1141.73	308.27	1450.00	2026-12-05 14:03:26.335696+00	0
+136043	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00009	2026-12-05 08:41:26+00	A	0.0500	633.33	31.67	665.00	2026-12-05 14:03:26.335696+00	1
 127623	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00005	2026-11-28 07:27:15+00	C	0.2700	354.33	95.67	450.00	2026-11-28 13:57:21.848324+00	1
 127624	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00006	2026-11-28 08:02:01+00	C	0.2700	1208.66	326.34	1535.00	2026-11-28 13:57:21.848324+00	0
 127625	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00006	2026-11-28 08:02:01+00	C	0.2700	381.89	103.11	485.00	2026-11-28 13:57:21.848324+00	1
+136044	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00009	2026-12-05 08:41:26+00	C	0.2700	1330.71	359.29	1690.00	2026-12-05 14:03:26.335696+00	2
+136045	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00009	2026-12-05 08:41:26+00	A	0.0500	1157.14	57.86	1215.00	2026-12-05 14:03:26.335696+00	3
+136050	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00011	2026-12-05 09:17:57+00	A	0.0500	309.52	15.48	325.00	2026-12-05 14:03:26.335696+00	2
+136051	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00012	2026-12-05 09:21:10+00	C	0.2700	2240.16	604.84	2845.00	2026-12-05 14:03:26.335696+00	0
 105156	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00021	2026-11-14 10:30:40+00	C	0.2700	1082.68	292.32	1375.00	2026-11-14 11:57:48.335133+00	0
 105157	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00021	2026-11-14 10:30:40+00	C	0.2700	-1082.68	-292.32	-1375.00	2026-11-14 11:57:48.335133+00	1
 105158	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00022	2026-11-14 10:33:02+00	C	0.2700	2779.53	750.47	3530.00	2026-11-14 11:57:48.335133+00	0
 105159	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00022	2026-11-14 10:33:02+00	A	0.0500	747.62	37.38	785.00	2026-11-14 11:57:48.335133+00	1
 105160	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00023	2026-11-14 10:44:47+00	C	0.2700	763.78	206.22	970.00	2026-11-14 11:57:48.335133+00	0
-136041	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00008	2026-12-05 08:40:02+00	C	0.2700	458.27	123.73	582.00	2026-12-05 14:03:26.335696+00	4
-136042	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00009	2026-12-05 08:41:26+00	C	0.2700	1141.73	308.27	1450.00	2026-12-05 14:03:26.335696+00	0
-136043	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00009	2026-12-05 08:41:26+00	A	0.0500	633.33	31.67	665.00	2026-12-05 14:03:26.335696+00	1
-136044	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00009	2026-12-05 08:41:26+00	C	0.2700	1330.71	359.29	1690.00	2026-12-05 14:03:26.335696+00	2
-136045	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00009	2026-12-05 08:41:26+00	A	0.0500	1157.14	57.86	1215.00	2026-12-05 14:03:26.335696+00	3
-136050	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00011	2026-12-05 09:17:57+00	A	0.0500	309.52	15.48	325.00	2026-12-05 14:03:26.335696+00	2
-136051	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00012	2026-12-05 09:21:10+00	C	0.2700	2240.16	604.84	2845.00	2026-12-05 14:03:26.335696+00	0
 120082	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00002	2026-11-23 06:53:02+00	E	0.0000	50.00	0.00	50.00	2026-11-23 15:44:09.981832+00	1
 123209	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00005	2026-11-25 08:24:23+00	A	0.0500	161.90	8.10	170.00	2026-11-25 15:20:35.770873+00	2
 123210	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00005	2026-11-25 08:24:23+00	C	0.2700	4354.33	1175.67	5530.00	2026-11-25 15:20:35.770873+00	3
 123211	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00005	2026-11-25 08:24:23+00	C	0.2700	1335.43	360.57	1696.00	2026-11-25 15:20:35.770873+00	4
 139544	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	C	0.2700	354.33	95.67	450.00	2026-12-08 16:18:16.269278+00	1
-139545	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	E	0.0000	50.00	0.00	50.00	2026-12-08 16:18:16.269278+00	2
 105161	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00023	2026-11-14 10:44:47+00	C	0.2700	1311.02	353.98	1665.00	2026-11-14 11:57:48.335133+00	1
 105162	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00023	2026-11-14 10:44:47+00	C	0.2700	625.98	169.02	795.00	2026-11-14 11:57:48.335133+00	2
 105163	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00023	2026-11-14 10:44:47+00	C	0.2700	1287.40	347.60	1635.00	2026-11-14 11:57:48.335133+00	3
+139545	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	E	0.0000	50.00	0.00	50.00	2026-12-08 16:18:16.269278+00	2
 139566	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00042	2026-12-07 16:00:36+00	C	0.2700	582.68	157.32	740.00	2026-12-08 16:18:16.269278+00	1
 139567	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00001	2026-12-08 06:25:39+00	E	0.0000	350.00	0.00	350.00	2026-12-08 16:18:16.269278+00	0
 139568	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00002	2026-12-08 06:35:40+00	B	0.1800	1133.05	203.95	1337.00	2026-12-08 16:18:16.269278+00	0
@@ -18805,23 +19296,23 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 130584	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00002	2026-11-29 08:03:33+00	C	0.2700	492.13	132.87	625.00	2026-11-30 16:38:38.989648+00	1
 130585	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00002	2026-11-29 08:03:33+00	C	0.2700	743.31	200.69	944.00	2026-11-30 16:38:38.989648+00	2
 130586	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00002	2026-11-29 08:03:33+00	A	0.0500	547.62	27.38	575.00	2026-11-30 16:38:38.989648+00	3
-139578	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00008	2026-12-08 08:31:33+00	A	0.0500	2761.90	138.10	2900.00	2026-12-08 16:18:16.269278+00	0
-139579	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00008	2026-12-08 08:31:33+00	A	0.0500	2238.10	111.90	2350.00	2026-12-08 16:18:16.269278+00	1
-139580	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00009	2026-12-08 08:39:03+00	B	0.1800	3940.68	709.32	4650.00	2026-12-08 16:18:16.269278+00	0
-129113	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00027	2026-11-28 10:44:04+00	C	0.2700	653.54	176.46	830.00	2026-11-29 13:59:17.466294+00	3
-129114	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00028	2026-11-28 10:47:15+00	C	0.2700	354.33	95.67	450.00	2026-11-29 13:59:17.466294+00	0
-129115	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00028	2026-11-28 10:47:15+00	C	0.2700	224.41	60.59	285.00	2026-11-29 13:59:17.466294+00	1
 136052	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00012	2026-12-05 09:21:10+00	A	0.0500	857.14	42.86	900.00	2026-12-05 14:03:26.335696+00	1
 136053	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00012	2026-12-05 09:21:10+00	C	0.2700	2545.67	687.33	3233.00	2026-12-05 14:03:26.335696+00	2
 136054	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00012	2026-12-05 09:21:10+00	A	0.0500	1604.76	80.24	1685.00	2026-12-05 14:03:26.335696+00	3
 136055	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00013	2026-12-05 09:35:36+00	A	0.0500	852.38	42.62	895.00	2026-12-05 14:03:26.335696+00	0
 136056	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00013	2026-12-05 09:35:36+00	A	0.0500	542.86	27.14	570.00	2026-12-05 14:03:26.335696+00	1
 136057	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00013	2026-12-05 09:35:36+00	C	0.2700	78.74	21.26	100.00	2026-12-05 14:03:26.335696+00	2
+129113	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00027	2026-11-28 10:44:04+00	C	0.2700	653.54	176.46	830.00	2026-11-29 13:59:17.466294+00	3
+129114	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00028	2026-11-28 10:47:15+00	C	0.2700	354.33	95.67	450.00	2026-11-29 13:59:17.466294+00	0
+129115	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00028	2026-11-28 10:47:15+00	C	0.2700	224.41	60.59	285.00	2026-11-29 13:59:17.466294+00	1
 139573	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00004	2026-12-08 06:42:25+00	E	0.0000	50.00	0.00	50.00	2026-12-08 16:18:16.269278+00	3
 139574	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00005	2026-12-08 08:13:42+00	C	0.2700	1007.87	272.13	1280.00	2026-12-08 16:18:16.269278+00	0
 139575	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00005	2026-12-08 08:13:42+00	C	0.2700	639.37	172.63	812.00	2026-12-08 16:18:16.269278+00	1
 139576	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00006	2026-12-08 08:17:40+00	C	0.2700	2496.06	673.94	3170.00	2026-12-08 16:18:16.269278+00	0
 139577	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00007	2026-12-08 08:25:25+00	C	0.2700	1543.31	416.69	1960.00	2026-12-08 16:18:16.269278+00	0
+139578	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00008	2026-12-08 08:31:33+00	A	0.0500	2761.90	138.10	2900.00	2026-12-08 16:18:16.269278+00	0
+139579	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00008	2026-12-08 08:31:33+00	A	0.0500	2238.10	111.90	2350.00	2026-12-08 16:18:16.269278+00	1
+139580	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00009	2026-12-08 08:39:03+00	B	0.1800	3940.68	709.32	4650.00	2026-12-08 16:18:16.269278+00	0
 103545	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00001	2026-11-11 06:47:01+00	C	0.2700	1803.15	486.85	2290.00	2026-11-12 13:34:04.724531+00	2
 103546	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00001	2026-11-11 06:47:01+00	C	0.2700	1744.88	471.12	2216.00	2026-11-12 13:34:04.724531+00	3
 103547	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00001	2026-11-11 06:47:01+00	C	0.2700	1692.91	457.09	2150.00	2026-11-12 13:34:04.724531+00	4
@@ -18830,9 +19321,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 130587	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00003	2026-11-29 09:18:09+00	C	0.2700	769.29	207.71	977.00	2026-11-30 16:38:38.989648+00	0
 130588	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00003	2026-11-29 09:18:09+00	C	0.2700	511.81	138.19	650.00	2026-11-30 16:38:38.989648+00	1
 130589	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00003	2026-11-29 09:18:09+00	E	0.0000	50.00	0.00	50.00	2026-11-30 16:38:38.989648+00	2
-136086	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00022	2026-12-05 10:18:52+00	C	0.2700	1082.68	292.32	1375.00	2026-12-05 14:03:26.335696+00	0
-136087	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00022	2026-12-05 10:18:52+00	B	0.1800	660.17	118.83	779.00	2026-12-05 14:03:26.335696+00	1
-136088	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00022	2026-12-05 10:18:52+00	C	0.2700	842.52	227.48	1070.00	2026-12-05 14:03:26.335696+00	2
 120158	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00021	2026-11-23 11:39:43+00	E	0.0000	50.00	0.00	50.00	2026-11-23 15:44:10.259768+00	1
 120159	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00022	2026-11-23 11:45:04+00	C	0.2700	1807.09	487.91	2295.00	2026-11-23 15:44:10.259768+00	0
 120160	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00022	2026-11-23 11:45:04+00	C	0.2700	1078.74	291.26	1370.00	2026-11-23 15:44:10.259768+00	1
@@ -18851,25 +19339,28 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 99539	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00023	2026-11-07 09:47:13+00	A	0.0500	904.76	45.24	950.00	2026-11-08 11:46:18.249065+00	7
 99541	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00023	2026-11-07 09:47:13+00	C	0.2700	2519.69	680.31	3200.00	2026-11-08 11:46:18.249065+00	9
 99542	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00023	2026-11-07 09:47:13+00	E	0.0000	200.00	0.00	200.00	2026-11-08 11:46:18.249065+00	10
-139581	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00009	2026-12-08 08:39:03+00	B	0.1800	317.80	57.20	375.00	2026-12-08 16:18:16.269278+00	1
-139582	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00009	2026-12-08 08:39:03+00	C	0.2700	118.11	31.89	150.00	2026-12-08 16:18:16.269278+00	2
-140653	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00010	2026-12-08 09:02:24+00	C	0.2700	7874.02	2125.98	10000.00	2026-12-09 18:43:52.610239+00	0
 115518	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00006	2026-11-20 07:34:04+00	C	0.2700	858.27	231.73	1090.00	2026-11-20 13:52:27.408657+00	0
 115519	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00006	2026-11-20 07:34:04+00	C	0.2700	453.54	122.46	576.00	2026-11-20 13:52:27.408657+00	1
 120161	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00023	2026-11-23 12:24:02+00	C	0.2700	2023.62	546.38	2570.00	2026-11-23 15:44:10.259768+00	0
 120162	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00023	2026-11-23 12:24:02+00	C	0.2700	480.31	129.69	610.00	2026-11-23 15:44:10.259768+00	1
 120163	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00023	2026-11-23 12:24:02+00	A	0.0500	930.48	46.52	977.00	2026-11-23 15:44:10.259768+00	2
-140654	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00010	2026-12-08 09:02:24+00	C	0.2700	7874.02	2125.98	10000.00	2026-12-09 18:43:52.610239+00	1
 117072	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00018	2026-11-21 08:51:54+00	A	0.0500	2028.57	101.43	2130.00	2026-11-21 13:16:15.684319+00	18
-140655	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00010	2026-12-08 09:02:24+00	B	0.1800	2055.08	369.92	2425.00	2026-12-09 18:43:52.610239+00	2
+136086	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00022	2026-12-05 10:18:52+00	C	0.2700	1082.68	292.32	1375.00	2026-12-05 14:03:26.335696+00	0
+136087	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00022	2026-12-05 10:18:52+00	B	0.1800	660.17	118.83	779.00	2026-12-05 14:03:26.335696+00	1
+136088	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00022	2026-12-05 10:18:52+00	C	0.2700	842.52	227.48	1070.00	2026-12-05 14:03:26.335696+00	2
+139581	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00009	2026-12-08 08:39:03+00	B	0.1800	317.80	57.20	375.00	2026-12-08 16:18:16.269278+00	1
+139582	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00009	2026-12-08 08:39:03+00	C	0.2700	118.11	31.89	150.00	2026-12-08 16:18:16.269278+00	2
+140653	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00010	2026-12-08 09:02:24+00	C	0.2700	7874.02	2125.98	10000.00	2026-12-09 18:43:52.610239+00	0
 120164	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00023	2026-11-23 12:24:02+00	C	0.2700	2283.46	616.54	2900.00	2026-11-23 15:44:10.259768+00	3
 120165	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00024	2026-11-23 12:42:47+00	C	0.2700	901.57	243.43	1145.00	2026-11-23 15:44:10.259768+00	0
 120176	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00027	2026-11-23 14:31:33+00	C	0.2700	1181.10	318.90	1500.00	2026-11-23 15:44:10.259768+00	0
 120177	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00027	2026-11-23 14:31:33+00	C	0.2700	822.83	222.17	1045.00	2026-11-23 15:44:10.259768+00	1
 120178	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00027	2026-11-23 14:31:33+00	C	0.2700	751.97	203.03	955.00	2026-11-23 15:44:10.259768+00	2
+140654	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00010	2026-12-08 09:02:24+00	C	0.2700	7874.02	2125.98	10000.00	2026-12-09 18:43:52.610239+00	1
 124680	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00004	2026-11-26 07:12:34+00	C	0.2700	1141.73	308.27	1450.00	2026-11-26 14:47:25.081391+00	4
 124681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00004	2026-11-26 07:12:34+00	C	0.2700	314.96	85.04	400.00	2026-11-26 14:47:25.081391+00	5
 124682	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00004	2026-11-26 07:12:34+00	C	0.2700	362.20	97.80	460.00	2026-11-26 14:47:25.081391+00	6
+140655	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00010	2026-12-08 09:02:24+00	B	0.1800	2055.08	369.92	2425.00	2026-12-09 18:43:52.610239+00	2
 130590	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00004	2026-11-29 09:30:17+00	C	0.2700	326.77	88.23	415.00	2026-11-30 16:38:38.989648+00	0
 130591	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00004	2026-11-29 09:30:17+00	C	0.2700	452.76	122.24	575.00	2026-11-30 16:38:38.989648+00	1
 130592	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00004	2026-11-29 09:30:17+00	C	0.2700	629.92	170.08	800.00	2026-11-30 16:38:38.989648+00	2
@@ -18928,11 +19419,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 136115	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00028	2026-12-05 10:48:54+00	E	0.0000	200.00	0.00	200.00	2026-12-05 14:03:26.335696+00	2
 137271	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4116/00001	2026-12-06 07:02:37+00	C	0.2700	1505.51	406.49	1912.00	2026-12-06 14:13:07.625289+00	0
 137272	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4116/00002	2026-12-06 07:14:57+00	C	0.2700	992.13	267.87	1260.00	2026-12-06 14:13:07.625289+00	0
-140658	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00012	2026-12-08 09:25:21+00	A	0.0500	6190.48	309.52	6500.00	2026-12-09 18:43:52.610239+00	0
-140659	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00013	2026-12-08 09:51:54+00	B	0.1800	3533.90	636.10	4170.00	2026-12-09 18:43:52.610239+00	0
-140660	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00014	2026-12-08 09:53:07+00	C	0.2700	1966.93	531.07	2498.00	2026-12-09 18:43:52.610239+00	0
-140661	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00015	2026-12-08 09:58:42+00	C	0.2700	394.49	106.51	501.00	2026-12-09 18:43:52.610239+00	0
-140662	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00016	2026-12-08 10:19:04+00	E	0.0000	1250.00	0.00	1250.00	2026-12-09 18:43:52.610239+00	0
 138415	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00003	2026-12-07 06:49:39+00	A	0.0500	1323.81	66.19	1390.00	2026-12-07 16:43:40.206132+00	3
 138416	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00003	2026-12-07 06:49:39+00	C	0.2700	1259.06	339.94	1599.00	2026-12-07 16:43:40.206132+00	4
 138417	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00003	2026-12-07 06:49:39+00	C	0.2700	133.86	36.14	170.00	2026-12-07 16:43:40.206132+00	5
@@ -18942,17 +19428,22 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 138421	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00004	2026-12-07 07:02:53+00	A	0.0500	809.52	40.48	850.00	2026-12-07 16:43:40.206132+00	2
 138422	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00004	2026-12-07 07:02:53+00	A	0.0500	876.19	43.81	920.00	2026-12-07 16:43:40.206132+00	3
 138423	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00005	2026-12-07 07:05:51+00	C	0.2700	1259.84	340.16	1600.00	2026-12-07 16:43:40.206132+00	0
+140658	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00012	2026-12-08 09:25:21+00	A	0.0500	6190.48	309.52	6500.00	2026-12-09 18:43:52.610239+00	0
+140659	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00013	2026-12-08 09:51:54+00	B	0.1800	3533.90	636.10	4170.00	2026-12-09 18:43:52.610239+00	0
+140660	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00014	2026-12-08 09:53:07+00	C	0.2700	1966.93	531.07	2498.00	2026-12-09 18:43:52.610239+00	0
+140661	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00015	2026-12-08 09:58:42+00	C	0.2700	394.49	106.51	501.00	2026-12-09 18:43:52.610239+00	0
+140662	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00016	2026-12-08 10:19:04+00	E	0.0000	1250.00	0.00	1250.00	2026-12-09 18:43:52.610239+00	0
 95637	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00001	2026-11-05 06:10:27+00	B	0.1800	5599.15	1007.85	6607.00	2026-11-05 12:57:47.367626+00	0
 95638	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00002	2026-11-05 06:36:20+00	C	0.2700	7874.02	2125.98	10000.00	2026-11-05 12:57:47.367626+00	0
 95639	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00002	2026-11-05 06:36:20+00	B	0.1800	8474.58	1525.42	10000.00	2026-11-05 12:57:47.367626+00	1
 95640	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00002	2026-11-05 06:36:20+00	A	0.0500	9410.48	470.52	9881.00	2026-11-05 12:57:47.367626+00	2
 95641	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00003	2026-11-05 08:01:54+00	B	0.1800	3788.14	681.86	4470.00	2026-11-05 12:57:47.367626+00	0
 140663	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00017	2026-12-08 10:43:45+00	B	0.1800	2661.02	478.98	3140.00	2026-12-09 18:43:52.610239+00	0
+140664	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00018	2026-12-08 10:46:17+00	B	0.1800	6313.56	1136.44	7450.00	2026-12-09 18:43:52.610239+00	0
+140665	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00019	2026-12-08 10:57:42+00	B	0.1800	6346.61	1142.39	7489.00	2026-12-09 18:43:52.610239+00	0
 121692	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00028	2026-11-23 14:53:03+00	C	0.2700	480.31	129.69	610.00	2026-11-24 15:35:44.738844+00	0
 115520	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00006	2026-11-20 07:34:04+00	C	0.2700	510.24	137.76	648.00	2026-11-20 13:52:27.408657+00	2
 121693	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00028	2026-11-23 14:53:03+00	C	0.2700	157.48	42.52	200.00	2026-11-24 15:35:44.738844+00	1
-140664	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00018	2026-12-08 10:46:17+00	B	0.1800	6313.56	1136.44	7450.00	2026-12-09 18:43:52.610239+00	0
-140665	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00019	2026-12-08 10:57:42+00	B	0.1800	6346.61	1142.39	7489.00	2026-12-09 18:43:52.610239+00	0
 132081	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00024	2026-11-30 14:11:26+00	C	0.2700	3232.28	872.72	4105.00	2026-12-01 23:32:23.542873+00	0
 120120	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00013	2026-11-23 10:04:36+00	C	0.2700	976.38	263.62	1240.00	2026-11-23 15:44:10.259768+00	0
 120121	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00014	2026-11-23 10:58:10+00	A	0.0500	4238.10	211.90	4450.00	2026-11-23 15:44:10.259768+00	0
@@ -19205,25 +19696,25 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 112511	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00036	2026-11-18 16:50:28+00	A	0.0500	304.76	15.24	320.00	2026-11-19 14:10:24.019753+00	8
 112512	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00036	2026-11-18 16:50:28+00	A	0.0500	380.00	19.00	399.00	2026-11-19 14:10:24.019753+00	9
 112513	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00036	2026-11-18 16:50:28+00	A	0.0500	380.95	19.05	400.00	2026-11-19 14:10:24.019753+00	10
-143199	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00014	2026-12-11 09:14:37+00	C	0.2700	763.78	206.22	970.00	2026-12-11 21:44:42.819712+00	0
+133480	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00014	2026-12-02 13:21:27+00	C	0.2700	629.92	170.08	800.00	2026-12-03 04:40:52.172247+00	2
+133481	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00014	2026-12-02 13:21:27+00	E	0.0000	50.00	0.00	50.00	2026-12-03 04:40:52.172247+00	3
+133482	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00014	2026-12-02 13:21:27+00	A	0.0500	695.24	34.76	730.00	2026-12-03 04:40:52.172247+00	4
+133483	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00015	2026-12-02 13:27:52+00	C	0.2700	421.26	113.74	535.00	2026-12-03 04:40:52.172247+00	0
+133484	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00015	2026-12-02 13:27:52+00	E	0.0000	100.00	0.00	100.00	2026-12-03 04:40:52.172247+00	1
 110967	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00015	2026-11-18 10:03:38+00	C	0.2700	1125.98	304.02	1430.00	2026-11-18 13:42:02.731782+00	3
 110968	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00015	2026-11-18 10:03:38+00	C	0.2700	314.96	85.04	400.00	2026-11-18 13:42:02.731782+00	4
 110969	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00015	2026-11-18 10:03:38+00	C	0.2700	550.39	148.61	699.00	2026-11-18 13:42:02.731782+00	5
 110970	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00015	2026-11-18 10:03:38+00	A	0.0500	533.33	26.67	560.00	2026-11-18 13:42:02.731782+00	6
 110971	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00016	2026-11-18 10:22:35+00	C	0.2700	322.83	87.17	410.00	2026-11-18 13:42:02.731782+00	0
 110972	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00016	2026-11-18 10:22:35+00	C	0.2700	543.31	146.69	690.00	2026-11-18 13:42:02.731782+00	1
-133480	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00014	2026-12-02 13:21:27+00	C	0.2700	629.92	170.08	800.00	2026-12-03 04:40:52.172247+00	2
-133481	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00014	2026-12-02 13:21:27+00	E	0.0000	50.00	0.00	50.00	2026-12-03 04:40:52.172247+00	3
-133482	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00014	2026-12-02 13:21:27+00	A	0.0500	695.24	34.76	730.00	2026-12-03 04:40:52.172247+00	4
-133483	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00015	2026-12-02 13:27:52+00	C	0.2700	421.26	113.74	535.00	2026-12-03 04:40:52.172247+00	0
-133484	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00015	2026-12-02 13:27:52+00	E	0.0000	100.00	0.00	100.00	2026-12-03 04:40:52.172247+00	1
+133485	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00016	2026-12-02 13:54:29+00	C	0.2700	1062.99	287.01	1350.00	2026-12-03 04:40:52.172247+00	0
+143199	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00014	2026-12-11 09:14:37+00	C	0.2700	763.78	206.22	970.00	2026-12-11 21:44:42.819712+00	0
 132029	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00008	2026-11-30 08:20:51+00	C	0.2700	1480.31	399.69	1880.00	2026-12-01 23:32:23.542873+00	0
 132030	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00008	2026-11-30 08:20:51+00	C	0.2700	1555.12	419.88	1975.00	2026-12-01 23:32:23.542873+00	1
 132031	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00008	2026-11-30 08:20:51+00	C	0.2700	1118.11	301.89	1420.00	2026-12-01 23:32:23.542873+00	2
 132032	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00009	2026-11-30 08:35:58+00	C	0.2700	27.56	7.44	35.00	2026-12-01 23:32:23.542873+00	0
 132033	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00009	2026-11-30 08:35:58+00	C	0.2700	133.86	36.14	170.00	2026-12-01 23:32:23.542873+00	1
 132034	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00009	2026-11-30 08:35:58+00	C	0.2700	1037.01	279.99	1317.00	2026-12-01 23:32:23.542873+00	2
-133485	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00016	2026-12-02 13:54:29+00	C	0.2700	1062.99	287.01	1350.00	2026-12-03 04:40:52.172247+00	0
 143217	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00029	2026-12-11 12:19:02+00	C	0.2700	1574.02	424.98	1999.00	2026-12-11 21:44:42.819712+00	2
 143218	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00030	2026-12-11 12:33:45+00	C	0.2700	3078.74	831.26	3910.00	2026-12-11 21:44:42.819712+00	0
 143219	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00031	2026-12-11 12:36:26+00	C	0.2700	1559.84	421.16	1981.00	2026-12-11 21:44:42.819712+00	0
@@ -19465,11 +19956,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 133479	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00014	2026-12-02 13:21:27+00	C	0.2700	1551.18	418.82	1970.00	2026-12-03 04:40:52.172247+00	1
 144352	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00019	2026-12-12 09:08:38+00	C	0.2700	2015.75	544.25	2560.00	2026-12-12 20:28:13.004158+00	0
 144353	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00019	2026-12-12 09:08:38+00	C	0.2700	1449.61	391.39	1841.00	2026-12-12 20:28:13.004158+00	1
-144354	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00019	2026-12-12 09:08:38+00	C	0.2700	1803.94	487.06	2291.00	2026-12-12 20:28:13.004158+00	2
-144355	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00020	2026-12-12 09:47:20+00	C	0.2700	429.13	115.87	545.00	2026-12-12 20:28:13.004158+00	0
-144356	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00020	2026-12-12 09:47:20+00	C	0.2700	907.09	244.91	1152.00	2026-12-12 20:28:13.004158+00	1
-144357	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00020	2026-12-12 09:47:20+00	C	0.2700	1018.11	274.89	1293.00	2026-12-12 20:28:13.004158+00	2
-144358	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00021	2026-12-12 09:49:00+00	A	0.0500	723.81	36.19	760.00	2026-12-12 20:28:13.004158+00	0
 118583	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00003	2026-11-22 06:40:18+00	A	0.0500	3196.19	159.81	3356.00	2026-11-22 13:07:26.972892+00	5
 118584	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00004	2026-11-22 07:32:54+00	C	0.2700	748.82	202.18	951.00	2026-11-22 13:07:26.972892+00	0
 109386	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00018	2026-11-16 12:37:48+00	C	0.2700	954.33	257.67	1212.00	2026-11-17 14:09:57.789578+00	1
@@ -19480,6 +19966,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 109391	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00019	2026-11-16 12:43:42+00	C	0.2700	2303.15	621.85	2925.00	2026-11-17 14:09:57.789578+00	4
 109392	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00020	2026-11-16 12:46:50+00	C	0.2700	472.44	127.56	600.00	2026-11-17 14:09:57.789578+00	0
 109393	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00020	2026-11-16 12:46:50+00	C	0.2700	251.97	68.03	320.00	2026-11-17 14:09:57.789578+00	1
+144354	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00019	2026-12-12 09:08:38+00	C	0.2700	1803.94	487.06	2291.00	2026-12-12 20:28:13.004158+00	2
 129093	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00022	2026-11-28 10:16:01+00	C	0.2700	844.09	227.91	1072.00	2026-11-29 13:59:17.466294+00	0
 129094	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00022	2026-11-28 10:16:01+00	C	0.2700	893.70	241.30	1135.00	2026-11-29 13:59:17.466294+00	1
 129095	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00023	2026-11-28 10:22:14+00	C	0.2700	3039.37	820.63	3860.00	2026-11-29 13:59:17.466294+00	0
@@ -19491,6 +19978,10 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 109396	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00021	2026-11-16 12:57:44+00	C	0.2700	1996.06	538.94	2535.00	2026-11-17 14:09:57.789578+00	0
 118588	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00004	2026-11-22 07:32:54+00	A	0.0500	1380.95	69.05	1450.00	2026-11-22 13:07:26.972892+00	4
 118589	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00004	2026-11-22 07:32:54+00	A	0.0500	761.90	38.10	800.00	2026-11-22 13:07:26.972892+00	5
+144355	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00020	2026-12-12 09:47:20+00	C	0.2700	429.13	115.87	545.00	2026-12-12 20:28:13.004158+00	0
+144356	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00020	2026-12-12 09:47:20+00	C	0.2700	907.09	244.91	1152.00	2026-12-12 20:28:13.004158+00	1
+144357	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00020	2026-12-12 09:47:20+00	C	0.2700	1018.11	274.89	1293.00	2026-12-12 20:28:13.004158+00	2
+144358	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00021	2026-12-12 09:49:00+00	A	0.0500	723.81	36.19	760.00	2026-12-12 20:28:13.004158+00	0
 129096	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00023	2026-11-28 10:22:14+00	C	0.2700	1181.10	318.90	1500.00	2026-11-29 13:59:17.466294+00	1
 120050	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	C	0.2700	645.67	174.33	820.00	2026-11-23 15:44:09.981832+00	0
 120051	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	C	0.2700	1314.96	355.04	1670.00	2026-11-23 15:44:09.981832+00	1
@@ -19513,14 +20004,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 133494	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00018	2026-12-02 14:04:20+00	A	0.0500	433.33	21.67	455.00	2026-12-03 04:40:52.172247+00	0
 133495	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00018	2026-12-02 14:04:20+00	C	0.2700	800.00	216.00	1016.00	2026-12-03 04:40:52.172247+00	1
 133496	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00018	2026-12-02 14:04:20+00	C	0.2700	681.89	184.11	866.00	2026-12-03 04:40:52.172247+00	2
-144359	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00021	2026-12-12 09:49:00+00	C	0.2700	1039.37	280.63	1320.00	2026-12-12 20:28:13.004158+00	1
-144360	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00022	2026-12-12 09:58:02+00	C	0.2700	496.06	133.94	630.00	2026-12-12 20:28:13.004158+00	0
-144361	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00022	2026-12-12 09:58:02+00	C	0.2700	771.65	208.35	980.00	2026-12-12 20:28:13.004158+00	1
-144362	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00022	2026-12-12 09:58:02+00	E	0.0000	1033.00	0.00	1033.00	2026-12-12 20:28:13.004158+00	2
-144363	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00022	2026-12-12 09:58:02+00	E	0.0000	-1033.00	0.00	-1033.00	2026-12-12 20:28:13.004158+00	3
-144364	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00022	2026-12-12 09:58:02+00	C	0.2700	813.39	219.61	1033.00	2026-12-12 20:28:13.004158+00	4
-144365	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00023	2026-12-12 10:04:13+00	C	0.2700	724.41	195.59	920.00	2026-12-12 20:28:13.004158+00	0
-144366	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00023	2026-12-12 10:04:13+00	A	0.0500	471.43	23.57	495.00	2026-12-12 20:28:13.004158+00	1
 127607	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00002	2026-11-28 07:03:24+00	C	0.2700	1413.39	381.61	1795.00	2026-11-28 13:57:21.848324+00	1
 127608	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00002	2026-11-28 07:03:24+00	C	0.2700	1531.50	413.50	1945.00	2026-11-28 13:57:21.848324+00	2
 127609	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00002	2026-11-28 07:03:24+00	C	0.2700	2271.65	613.35	2885.00	2026-11-28 13:57:21.848324+00	3
@@ -19529,6 +20012,9 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 127612	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00003	2026-11-28 07:06:30+00	C	0.2700	2582.68	697.32	3280.00	2026-11-28 13:57:21.848324+00	0
 127613	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00003	2026-11-28 07:06:30+00	C	0.2700	992.13	267.87	1260.00	2026-11-28 13:57:21.848324+00	1
 127614	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00003	2026-11-28 07:06:30+00	C	0.2700	2251.97	608.03	2860.00	2026-11-28 13:57:21.848324+00	2
+144359	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00021	2026-12-12 09:49:00+00	C	0.2700	1039.37	280.63	1320.00	2026-12-12 20:28:13.004158+00	1
+144360	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00022	2026-12-12 09:58:02+00	C	0.2700	496.06	133.94	630.00	2026-12-12 20:28:13.004158+00	0
+144361	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00022	2026-12-12 09:58:02+00	C	0.2700	771.65	208.35	980.00	2026-12-12 20:28:13.004158+00	1
 120057	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	E	0.0000	50.00	0.00	50.00	2026-11-23 15:44:09.981832+00	7
 120058	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	A	0.0500	685.71	34.29	720.00	2026-11-23 15:44:09.981832+00	8
 120059	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	A	0.0500	347.62	17.38	365.00	2026-11-23 15:44:09.981832+00	9
@@ -19548,6 +20034,11 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 120073	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	C	0.2700	275.59	74.41	350.00	2026-11-23 15:44:09.981832+00	23
 120074	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	C	0.2700	314.17	84.83	399.00	2026-11-23 15:44:09.981832+00	24
 120075	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	C	0.2700	275.59	74.41	350.00	2026-11-23 15:44:09.981832+00	25
+144362	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00022	2026-12-12 09:58:02+00	E	0.0000	1033.00	0.00	1033.00	2026-12-12 20:28:13.004158+00	2
+144363	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00022	2026-12-12 09:58:02+00	E	0.0000	-1033.00	0.00	-1033.00	2026-12-12 20:28:13.004158+00	3
+144364	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00022	2026-12-12 09:58:02+00	C	0.2700	813.39	219.61	1033.00	2026-12-12 20:28:13.004158+00	4
+144365	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00023	2026-12-12 10:04:13+00	C	0.2700	724.41	195.59	920.00	2026-12-12 20:28:13.004158+00	0
+144366	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00023	2026-12-12 10:04:13+00	A	0.0500	471.43	23.57	495.00	2026-12-12 20:28:13.004158+00	1
 108009	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00003	2026-11-16 07:05:47+00	C	0.2700	444.09	119.91	564.00	2026-11-16 13:24:41.919521+00	1
 108010	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00003	2026-11-16 07:05:47+00	C	0.2700	1031.50	278.50	1310.00	2026-11-16 13:24:41.919521+00	2
 108011	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00003	2026-11-16 07:05:47+00	C	0.2700	681.10	183.90	865.00	2026-11-16 13:24:41.919521+00	3
@@ -19591,28 +20082,28 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 146693	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	A	0.0500	1427.62	71.38	1499.00	2026-12-14 22:01:33.430618+00	1
 146694	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	A	0.0500	1385.71	69.29	1455.00	2026-12-14 22:01:33.430618+00	2
 146695	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	A	0.0500	1671.43	83.57	1755.00	2026-12-14 22:01:33.430618+00	3
-135973	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00019	2026-12-04 09:51:52+00	C	0.2700	1704.72	460.28	2165.00	2026-12-05 14:03:26.335696+00	0
-135974	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00020	2026-12-04 10:10:19+00	C	0.2700	1204.72	325.28	1530.00	2026-12-05 14:03:26.335696+00	0
-136058	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00014	2026-12-05 09:39:57+00	C	0.2700	940.94	254.06	1195.00	2026-12-05 14:03:26.335696+00	0
-136059	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00014	2026-12-05 09:39:57+00	C	0.2700	1996.06	538.94	2535.00	2026-12-05 14:03:26.335696+00	1
 110731	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00027	2026-11-17 13:25:04+00	C	0.2700	1299.21	350.79	1650.00	2026-11-18 13:42:02.002963+00	8
 110732	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00027	2026-11-17 13:25:04+00	C	0.2700	78.74	21.26	100.00	2026-11-18 13:42:02.002963+00	9
 110733	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00027	2026-11-17 13:25:04+00	C	0.2700	354.33	95.67	450.00	2026-11-18 13:42:02.002963+00	10
 110737	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00027	2026-11-17 13:25:04+00	E	0.0000	300.00	0.00	300.00	2026-11-18 13:42:02.002963+00	14
-136060	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00015	2026-12-05 09:42:00+00	C	0.2700	972.44	262.56	1235.00	2026-12-05 14:03:26.335696+00	0
-136061	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00015	2026-12-05 09:42:00+00	C	0.2700	813.39	219.61	1033.00	2026-12-05 14:03:26.335696+00	1
-136062	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00016	2026-12-05 09:43:37+00	C	0.2700	1007.87	272.13	1280.00	2026-12-05 14:03:26.335696+00	0
-136068	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00019	2026-12-05 09:53:01+00	A	0.0500	519.05	25.95	545.00	2026-12-05 14:03:26.335696+00	1
+135961	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00008	2026-12-04 08:17:38+00	C	0.2700	1449.61	391.39	1841.00	2026-12-05 14:03:26.335696+00	0
+135962	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00009	2026-12-04 08:25:57+00	A	0.0500	5888.57	294.43	6183.00	2026-12-05 14:03:26.335696+00	0
 120079	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	B	0.1800	847.46	152.54	1000.00	2026-11-23 15:44:09.981832+00	29
 120080	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	C	0.2700	31.50	8.50	40.00	2026-11-23 15:44:09.981832+00	30
 120081	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00002	2026-11-23 06:53:02+00	C	0.2700	472.44	127.56	600.00	2026-11-23 15:44:09.981832+00	0
 120083	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00003	2026-11-23 07:07:56+00	C	0.2700	757.48	204.52	962.00	2026-11-23 15:44:09.981832+00	0
 120084	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00003	2026-11-23 07:07:56+00	C	0.2700	535.43	144.57	680.00	2026-11-23 15:44:09.981832+00	1
 120085	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00003	2026-11-23 07:07:56+00	A	0.0500	791.43	39.57	831.00	2026-11-23 15:44:09.981832+00	2
-135961	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00008	2026-12-04 08:17:38+00	C	0.2700	1449.61	391.39	1841.00	2026-12-05 14:03:26.335696+00	0
-135962	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00009	2026-12-04 08:25:57+00	A	0.0500	5888.57	294.43	6183.00	2026-12-05 14:03:26.335696+00	0
 135967	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00014	2026-12-04 08:49:28+00	B	0.1800	4661.02	838.98	5500.00	2026-12-05 14:03:26.335696+00	0
 135968	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00015	2026-12-04 09:03:15+00	C	0.2700	2062.99	557.01	2620.00	2026-12-05 14:03:26.335696+00	0
+135973	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00019	2026-12-04 09:51:52+00	C	0.2700	1704.72	460.28	2165.00	2026-12-05 14:03:26.335696+00	0
+135974	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00020	2026-12-04 10:10:19+00	C	0.2700	1204.72	325.28	1530.00	2026-12-05 14:03:26.335696+00	0
+136058	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00014	2026-12-05 09:39:57+00	C	0.2700	940.94	254.06	1195.00	2026-12-05 14:03:26.335696+00	0
+136059	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00014	2026-12-05 09:39:57+00	C	0.2700	1996.06	538.94	2535.00	2026-12-05 14:03:26.335696+00	1
+136060	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00015	2026-12-05 09:42:00+00	C	0.2700	972.44	262.56	1235.00	2026-12-05 14:03:26.335696+00	0
+136061	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00015	2026-12-05 09:42:00+00	C	0.2700	813.39	219.61	1033.00	2026-12-05 14:03:26.335696+00	1
+136062	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00016	2026-12-05 09:43:37+00	C	0.2700	1007.87	272.13	1280.00	2026-12-05 14:03:26.335696+00	0
+136068	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00019	2026-12-05 09:53:01+00	A	0.0500	519.05	25.95	545.00	2026-12-05 14:03:26.335696+00	1
 130583	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00002	2026-11-29 08:03:33+00	C	0.2700	515.75	139.25	655.00	2026-11-30 16:38:38.989648+00	0
 130594	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00004	2026-11-29 09:30:17+00	C	0.2700	834.65	225.35	1060.00	2026-11-30 16:38:38.989648+00	4
 110738	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4097/00027	2026-11-17 13:25:04+00	C	0.2700	1141.73	308.27	1450.00	2026-11-18 13:42:02.002963+00	15
@@ -19674,13 +20165,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 133491	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00016	2026-12-02 13:54:29+00	A	0.0500	1054.29	52.71	1107.00	2026-12-03 04:40:52.172247+00	6
 133492	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00017	2026-12-02 14:01:15+00	C	0.2700	1055.12	284.88	1340.00	2026-12-03 04:40:52.172247+00	0
 133493	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00017	2026-12-02 14:01:15+00	E	0.0000	50.00	0.00	50.00	2026-12-03 04:40:52.172247+00	1
-139513	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00026	2026-12-07 11:01:45+00	A	0.0500	1266.67	63.33	1330.00	2026-12-08 16:18:16.269278+00	3
-139514	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00027	2026-12-07 11:38:51+00	C	0.2700	1240.16	334.84	1575.00	2026-12-08 16:18:16.269278+00	0
-139515	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00027	2026-12-07 11:38:51+00	C	0.2700	444.88	120.12	565.00	2026-12-08 16:18:16.269278+00	1
-139516	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00028	2026-12-07 11:49:15+00	C	0.2700	2043.31	551.69	2595.00	2026-12-08 16:18:16.269278+00	0
-139517	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00028	2026-12-07 11:49:15+00	C	0.2700	1671.65	451.35	2123.00	2026-12-08 16:18:16.269278+00	1
-139518	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00028	2026-12-07 11:49:15+00	C	0.2700	1492.13	402.87	1895.00	2026-12-08 16:18:16.269278+00	2
-139529	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00031	2026-12-07 13:04:46+00	E	0.0000	100.00	0.00	100.00	2026-12-08 16:18:16.269278+00	2
 133502	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00021	2026-12-02 15:01:58+00	C	0.2700	1035.43	279.57	1315.00	2026-12-03 04:40:52.172247+00	1
 133503	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00021	2026-12-02 15:01:58+00	A	0.0500	609.52	30.48	640.00	2026-12-03 04:40:52.172247+00	2
 133504	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00021	2026-12-02 15:01:58+00	A	0.0500	1223.81	61.19	1285.00	2026-12-03 04:40:52.172247+00	3
@@ -19701,6 +20185,13 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 135953	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00004	2026-12-04 07:05:42+00	C	0.2700	1577.95	426.05	2004.00	2026-12-05 14:03:26.335696+00	0
 135954	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00005	2026-12-04 07:52:37+00	C	0.2700	1509.45	407.55	1917.00	2026-12-05 14:03:26.335696+00	0
 135955	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00005	2026-12-04 07:52:37+00	C	0.2700	444.09	119.91	564.00	2026-12-05 14:03:26.335696+00	1
+139513	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00026	2026-12-07 11:01:45+00	A	0.0500	1266.67	63.33	1330.00	2026-12-08 16:18:16.269278+00	3
+139514	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00027	2026-12-07 11:38:51+00	C	0.2700	1240.16	334.84	1575.00	2026-12-08 16:18:16.269278+00	0
+139515	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00027	2026-12-07 11:38:51+00	C	0.2700	444.88	120.12	565.00	2026-12-08 16:18:16.269278+00	1
+139516	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00028	2026-12-07 11:49:15+00	C	0.2700	2043.31	551.69	2595.00	2026-12-08 16:18:16.269278+00	0
+139517	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00028	2026-12-07 11:49:15+00	C	0.2700	1671.65	451.35	2123.00	2026-12-08 16:18:16.269278+00	1
+139518	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00028	2026-12-07 11:49:15+00	C	0.2700	1492.13	402.87	1895.00	2026-12-08 16:18:16.269278+00	2
+139529	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00031	2026-12-07 13:04:46+00	E	0.0000	100.00	0.00	100.00	2026-12-08 16:18:16.269278+00	2
 120142	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00016	2026-11-23 11:06:17+00	E	0.0000	-50.00	0.00	-50.00	2026-11-23 15:44:10.259768+00	19
 120143	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00016	2026-11-23 11:06:17+00	C	0.2700	744.09	200.91	945.00	2026-11-23 15:44:10.259768+00	20
 120144	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00016	2026-11-23 11:06:17+00	C	0.2700	-744.09	-200.91	-945.00	2026-11-23 15:44:10.259768+00	21
@@ -19760,6 +20251,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 139449	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00008	2026-12-07 08:05:01+00	C	0.2700	562.99	152.01	715.00	2026-12-08 16:18:16.269278+00	0
 139450	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00008	2026-12-07 08:05:01+00	C	0.2700	330.71	89.29	420.00	2026-12-08 16:18:16.269278+00	1
 139490	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00019	2026-12-07 10:27:40+00	A	0.0500	490.48	24.52	515.00	2026-12-08 16:18:16.269278+00	3
+139549	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	A	0.0500	161.90	8.10	170.00	2026-12-08 16:18:16.269278+00	6
 132076	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00022	2026-11-30 13:36:41+00	A	0.0500	1380.95	69.05	1450.00	2026-12-01 23:32:23.542873+00	1
 132077	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00023	2026-11-30 13:47:20+00	C	0.2700	1787.40	482.60	2270.00	2026-12-01 23:32:23.542873+00	0
 132078	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00023	2026-11-30 13:47:20+00	C	0.2700	1850.39	499.61	2350.00	2026-12-01 23:32:23.542873+00	1
@@ -19807,7 +20299,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 123279	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00029	2026-11-25 14:13:44+00	C	0.2700	1543.31	416.69	1960.00	2026-11-25 15:20:36.188097+00	0
 123288	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00031	2026-11-25 14:39:17+00	E	0.0000	100.00	0.00	100.00	2026-11-25 15:20:36.188097+00	3
 123289	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00031	2026-11-25 14:39:17+00	E	0.0000	-100.00	0.00	-100.00	2026-11-25 15:20:36.188097+00	4
-139549	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	A	0.0500	161.90	8.10	170.00	2026-12-08 16:18:16.269278+00	6
 139550	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00037	2026-12-07 14:31:08+00	C	0.2700	744.09	200.91	945.00	2026-12-08 16:18:16.269278+00	0
 123290	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00032	2026-11-25 14:57:09+00	C	0.2700	637.80	172.20	810.00	2026-11-25 15:20:36.188097+00	0
 123291	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00032	2026-11-25 14:57:09+00	C	0.2700	392.91	106.09	499.00	2026-11-25 15:20:36.188097+00	1
@@ -19856,18 +20347,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 132059	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00017	2026-11-30 11:08:39+00	C	0.2700	1259.84	340.16	1600.00	2026-12-01 23:32:23.542873+00	1
 141946	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00027	2026-12-09 13:44:53+00	A	0.0500	5657.14	282.86	5940.00	2026-12-10 20:38:14.783995+00	0
 141947	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00027	2026-12-09 13:44:53+00	A	0.0500	2760.95	138.05	2899.00	2026-12-10 20:38:14.783995+00	1
-123280	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00029	2026-11-25 14:13:44+00	A	0.0500	1380.95	69.05	1450.00	2026-11-25 15:20:36.188097+00	1
-123281	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00029	2026-11-25 14:13:44+00	C	0.2700	1039.37	280.63	1320.00	2026-11-25 15:20:36.188097+00	2
-123282	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00029	2026-11-25 14:13:44+00	A	0.0500	823.81	41.19	865.00	2026-11-25 15:20:36.188097+00	3
-132060	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00017	2026-11-30 11:08:39+00	C	0.2700	543.31	146.69	690.00	2026-12-01 23:32:23.542873+00	2
-132061	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00018	2026-11-30 12:09:12+00	C	0.2700	944.88	255.12	1200.00	2026-12-01 23:32:23.542873+00	0
-132063	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00018	2026-11-30 12:09:12+00	A	0.0500	80.95	4.05	85.00	2026-12-01 23:32:23.542873+00	2
-132064	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00018	2026-11-30 12:09:12+00	C	0.2700	313.39	84.61	398.00	2026-12-01 23:32:23.542873+00	3
-132065	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00019	2026-11-30 12:17:44+00	C	0.2700	515.75	139.25	655.00	2026-12-01 23:32:23.542873+00	0
-132066	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00019	2026-11-30 12:17:44+00	C	0.2700	433.07	116.93	550.00	2026-12-01 23:32:23.542873+00	1
-132067	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00019	2026-11-30 12:17:44+00	C	0.2700	236.22	63.78	300.00	2026-12-01 23:32:23.542873+00	2
-132071	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00020	2026-11-30 12:19:40+00	E	0.0000	100.00	0.00	100.00	2026-12-01 23:32:23.542873+00	1
-132072	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00021	2026-11-30 12:33:21+00	C	0.2700	1342.52	362.48	1705.00	2026-12-01 23:32:23.542873+00	0
 141948	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00027	2026-12-09 13:44:53+00	A	0.0500	2760.95	138.05	2899.00	2026-12-10 20:38:14.783995+00	2
 141949	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00027	2026-12-09 13:44:53+00	C	0.2700	1350.39	364.61	1715.00	2026-12-10 20:38:14.783995+00	3
 141950	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00027	2026-12-09 13:44:53+00	C	0.2700	1350.39	364.61	1715.00	2026-12-10 20:38:14.783995+00	4
@@ -19880,11 +20359,24 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 141957	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00029	2026-12-09 13:58:20+00	C	0.2700	4299.21	1160.79	5460.00	2026-12-10 20:38:14.783995+00	3
 141958	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00029	2026-12-09 13:58:20+00	C	0.2700	921.26	248.74	1170.00	2026-12-10 20:38:14.783995+00	4
 141959	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00029	2026-12-09 13:58:20+00	C	0.2700	4200.79	1134.21	5335.00	2026-12-10 20:38:14.783995+00	5
+123280	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00029	2026-11-25 14:13:44+00	A	0.0500	1380.95	69.05	1450.00	2026-11-25 15:20:36.188097+00	1
+123281	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00029	2026-11-25 14:13:44+00	C	0.2700	1039.37	280.63	1320.00	2026-11-25 15:20:36.188097+00	2
+123282	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00029	2026-11-25 14:13:44+00	A	0.0500	823.81	41.19	865.00	2026-11-25 15:20:36.188097+00	3
+132060	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00017	2026-11-30 11:08:39+00	C	0.2700	543.31	146.69	690.00	2026-12-01 23:32:23.542873+00	2
+132061	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00018	2026-11-30 12:09:12+00	C	0.2700	944.88	255.12	1200.00	2026-12-01 23:32:23.542873+00	0
+132063	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00018	2026-11-30 12:09:12+00	A	0.0500	80.95	4.05	85.00	2026-12-01 23:32:23.542873+00	2
+132064	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00018	2026-11-30 12:09:12+00	C	0.2700	313.39	84.61	398.00	2026-12-01 23:32:23.542873+00	3
+132065	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00019	2026-11-30 12:17:44+00	C	0.2700	515.75	139.25	655.00	2026-12-01 23:32:23.542873+00	0
+132066	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00019	2026-11-30 12:17:44+00	C	0.2700	433.07	116.93	550.00	2026-12-01 23:32:23.542873+00	1
+132067	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00019	2026-11-30 12:17:44+00	C	0.2700	236.22	63.78	300.00	2026-12-01 23:32:23.542873+00	2
+132071	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00020	2026-11-30 12:19:40+00	E	0.0000	100.00	0.00	100.00	2026-12-01 23:32:23.542873+00	1
+132072	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00021	2026-11-30 12:33:21+00	C	0.2700	1342.52	362.48	1705.00	2026-12-01 23:32:23.542873+00	0
 132073	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00021	2026-11-30 12:33:21+00	C	0.2700	1342.52	362.48	1705.00	2026-12-01 23:32:23.542873+00	1
 132090	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00027	2026-11-30 14:53:51+00	C	0.2700	665.35	179.65	845.00	2026-12-01 23:32:23.542873+00	0
 132091	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00027	2026-11-30 14:53:51+00	C	0.2700	295.28	79.72	375.00	2026-12-01 23:32:23.542873+00	1
 132092	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00027	2026-11-30 14:53:51+00	A	0.0500	600.00	30.00	630.00	2026-12-01 23:32:23.542873+00	2
 132093	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00027	2026-11-30 14:53:51+00	A	0.0500	304.76	15.24	320.00	2026-12-01 23:32:23.542873+00	3
+141960	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00029	2026-12-09 13:58:20+00	A	0.0500	1561.90	78.10	1640.00	2026-12-10 20:38:14.783995+00	6
 126030	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00007	2026-11-26 08:40:08+00	C	0.2700	639.37	172.63	812.00	2026-11-27 14:45:57.802104+00	0
 126031	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00008	2026-11-26 09:51:06+00	C	0.2700	3425.20	924.80	4350.00	2026-11-27 14:45:57.802104+00	0
 126032	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00009	2026-11-26 09:54:16+00	A	0.0500	2190.48	109.52	2300.00	2026-11-27 14:45:57.802104+00	0
@@ -19894,7 +20386,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 126046	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00017	2026-11-26 12:06:29+00	C	0.2700	964.57	260.43	1225.00	2026-11-27 14:45:57.802104+00	4
 126047	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00017	2026-11-26 12:06:29+00	C	0.2700	283.46	76.54	360.00	2026-11-27 14:45:57.802104+00	5
 126048	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00018	2026-11-26 12:17:39+00	C	0.2700	7874.02	2125.98	10000.00	2026-11-27 14:45:57.802104+00	0
-141960	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00029	2026-12-09 13:58:20+00	A	0.0500	1561.90	78.10	1640.00	2026-12-10 20:38:14.783995+00	6
 141961	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00029	2026-12-09 13:58:20+00	A	0.0500	800.00	40.00	840.00	2026-12-10 20:38:14.783995+00	7
 141962	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00029	2026-12-09 13:58:20+00	C	0.2700	834.65	225.35	1060.00	2026-12-10 20:38:14.783995+00	8
 141963	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00029	2026-12-09 13:58:20+00	C	0.2700	413.39	111.61	525.00	2026-12-10 20:38:14.783995+00	9
@@ -19911,23 +20402,12 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 141965	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00029	2026-12-09 13:58:20+00	C	0.2700	275.59	74.41	350.00	2026-12-10 20:38:14.783995+00	11
 141966	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00030	2026-12-09 14:30:47+00	C	0.2700	397.64	107.36	505.00	2026-12-10 20:38:14.783995+00	0
 141967	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00030	2026-12-09 14:30:47+00	C	0.2700	1551.18	418.82	1970.00	2026-12-10 20:38:14.783995+00	1
+141968	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00031	2026-12-09 14:31:53+00	C	0.2700	452.76	122.24	575.00	2026-12-10 20:38:14.783995+00	0
+141969	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00031	2026-12-09 14:31:53+00	A	0.0500	304.76	15.24	320.00	2026-12-10 20:38:14.783995+00	1
 123225	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00012	2026-11-25 09:33:21+00	C	0.2700	1299.21	350.79	1650.00	2026-11-25 15:20:35.770873+00	0
 123226	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00012	2026-11-25 09:33:21+00	E	0.0000	50.00	0.00	50.00	2026-11-25 15:20:35.770873+00	1
 123227	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00012	2026-11-25 09:33:21+00	A	0.0500	571.43	28.57	600.00	2026-11-25 15:20:35.770873+00	2
 123241	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00015	2026-11-25 10:11:08+00	C	0.2700	2590.55	699.45	3290.00	2026-11-25 15:20:36.188097+00	2
-141968	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00031	2026-12-09 14:31:53+00	C	0.2700	452.76	122.24	575.00	2026-12-10 20:38:14.783995+00	0
-141969	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00031	2026-12-09 14:31:53+00	A	0.0500	304.76	15.24	320.00	2026-12-10 20:38:14.783995+00	1
-132101	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00029	2026-11-30 15:43:16+00	A	0.0500	1934.29	96.71	2031.00	2026-12-01 23:32:23.542873+00	0
-132102	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00029	2026-11-30 15:43:16+00	C	0.2700	133.86	36.14	170.00	2026-12-01 23:32:23.542873+00	1
-132103	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00029	2026-11-30 15:43:16+00	C	0.2700	1291.34	348.66	1640.00	2026-12-01 23:32:23.542873+00	2
-132117	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00033	2026-11-30 16:30:54+00	C	0.2700	862.20	232.80	1095.00	2026-12-01 23:32:24.145135+00	2
-132118	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00001	2026-12-01 07:39:25+00	C	0.2700	4795.28	1294.72	6090.00	2026-12-01 23:32:24.145135+00	0
-132119	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00002	2026-12-01 08:23:05+00	C	0.2700	3047.24	822.76	3870.00	2026-12-01 23:32:24.145135+00	0
-132120	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00003	2026-12-01 09:06:49+00	E	0.0000	1700.00	0.00	1700.00	2026-12-01 23:32:24.145135+00	0
-132121	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00004	2026-12-01 09:56:57+00	C	0.2700	236.22	63.78	300.00	2026-12-01 23:32:24.145135+00	0
-132122	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00004	2026-12-01 09:56:57+00	E	0.0000	50.00	0.00	50.00	2026-12-01 23:32:24.145135+00	1
-132123	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00005	2026-12-01 10:17:39+00	A	0.0500	1380.95	69.05	1450.00	2026-12-01 23:32:24.145135+00	0
-132124	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00006	2026-12-01 10:23:17+00	C	0.2700	1641.73	443.27	2085.00	2026-12-01 23:32:24.145135+00	0
 141979	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00034	2026-12-09 14:39:53+00	C	0.2700	-3018.11	-814.89	-3833.00	2026-12-10 20:38:14.783995+00	3
 141980	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00035	2026-12-09 15:30:33+00	C	0.2700	4484.25	1210.75	5695.00	2026-12-10 20:38:14.783995+00	0
 141981	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00035	2026-12-09 15:30:33+00	E	0.0000	350.00	0.00	350.00	2026-12-10 20:38:14.783995+00	1
@@ -19939,17 +20419,17 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 141987	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00004	2026-12-10 07:34:46+00	C	0.2700	236.22	63.78	300.00	2026-12-10 20:38:14.783995+00	0
 141988	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00004	2026-12-10 07:34:46+00	E	0.0000	50.00	0.00	50.00	2026-12-10 20:38:14.783995+00	1
 141989	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00004	2026-12-10 07:34:46+00	C	0.2700	188.98	51.02	240.00	2026-12-10 20:38:14.783995+00	2
-143194	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00010	2026-12-11 08:40:59+00	C	0.2700	1811.02	488.98	2300.00	2026-12-11 21:44:42.819712+00	0
-143195	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00011	2026-12-11 08:42:44+00	B	0.1800	3156.78	568.22	3725.00	2026-12-11 21:44:42.819712+00	0
-143196	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00012	2026-12-11 09:07:22+00	C	0.2700	897.64	242.36	1140.00	2026-12-11 21:44:42.819712+00	0
-143197	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00012	2026-12-11 09:07:22+00	A	0.0500	1428.57	71.43	1500.00	2026-12-11 21:44:42.819712+00	1
-143198	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00013	2026-12-11 09:08:33+00	B	0.1800	855.93	154.07	1010.00	2026-12-11 21:44:42.819712+00	0
-143220	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00032	2026-12-11 12:47:09+00	C	0.2700	6500.00	1755.00	8255.00	2026-12-11 21:44:42.819712+00	0
-143221	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00033	2026-12-11 12:59:01+00	C	0.2700	377.95	102.05	480.00	2026-12-11 21:44:42.819712+00	0
-132159	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00015	2026-12-01 13:53:33+00	C	0.2700	779.53	210.47	990.00	2026-12-01 23:32:24.145135+00	1
-132160	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00015	2026-12-01 13:53:33+00	A	0.0500	702.86	35.14	738.00	2026-12-01 23:32:24.145135+00	2
-132161	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00015	2026-12-01 13:53:33+00	C	0.2700	1181.10	318.90	1500.00	2026-12-01 23:32:24.145135+00	3
-132162	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00016	2026-12-01 14:00:52+00	C	0.2700	1653.54	446.46	2100.00	2026-12-01 23:32:24.145135+00	0
+132101	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00029	2026-11-30 15:43:16+00	A	0.0500	1934.29	96.71	2031.00	2026-12-01 23:32:23.542873+00	0
+132102	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00029	2026-11-30 15:43:16+00	C	0.2700	133.86	36.14	170.00	2026-12-01 23:32:23.542873+00	1
+132103	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00029	2026-11-30 15:43:16+00	C	0.2700	1291.34	348.66	1640.00	2026-12-01 23:32:23.542873+00	2
+132117	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00033	2026-11-30 16:30:54+00	C	0.2700	862.20	232.80	1095.00	2026-12-01 23:32:24.145135+00	2
+132118	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00001	2026-12-01 07:39:25+00	C	0.2700	4795.28	1294.72	6090.00	2026-12-01 23:32:24.145135+00	0
+132119	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00002	2026-12-01 08:23:05+00	C	0.2700	3047.24	822.76	3870.00	2026-12-01 23:32:24.145135+00	0
+132120	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00003	2026-12-01 09:06:49+00	E	0.0000	1700.00	0.00	1700.00	2026-12-01 23:32:24.145135+00	0
+132121	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00004	2026-12-01 09:56:57+00	C	0.2700	236.22	63.78	300.00	2026-12-01 23:32:24.145135+00	0
+132122	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00004	2026-12-01 09:56:57+00	E	0.0000	50.00	0.00	50.00	2026-12-01 23:32:24.145135+00	1
+132123	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00005	2026-12-01 10:17:39+00	A	0.0500	1380.95	69.05	1450.00	2026-12-01 23:32:24.145135+00	0
+132124	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00006	2026-12-01 10:23:17+00	C	0.2700	1641.73	443.27	2085.00	2026-12-01 23:32:24.145135+00	0
 133459	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00003	2026-12-02 07:27:55+00	C	0.2700	-1491.34	-402.66	-1894.00	2026-12-03 04:40:52.172247+00	3
 133460	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00004	2026-12-02 08:46:53+00	C	0.2700	2362.20	637.80	3000.00	2026-12-03 04:40:52.172247+00	0
 133463	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00006	2026-12-02 09:26:06+00	C	0.2700	251.97	68.03	320.00	2026-12-03 04:40:52.172247+00	1
@@ -19965,11 +20445,22 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 142025	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00032	2026-12-10 15:00:41+00	A	0.0500	7916.19	395.81	8312.00	2026-12-10 20:38:14.783995+00	0
 142026	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00033	2026-12-10 15:12:13+00	C	0.2700	5468.50	1476.50	6945.00	2026-12-10 20:38:14.783995+00	0
 142027	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00033	2026-12-10 15:12:13+00	A	0.0500	4761.90	238.10	5000.00	2026-12-10 20:38:14.783995+00	1
+132159	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00015	2026-12-01 13:53:33+00	C	0.2700	779.53	210.47	990.00	2026-12-01 23:32:24.145135+00	1
+132160	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00015	2026-12-01 13:53:33+00	A	0.0500	702.86	35.14	738.00	2026-12-01 23:32:24.145135+00	2
+132161	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00015	2026-12-01 13:53:33+00	C	0.2700	1181.10	318.90	1500.00	2026-12-01 23:32:24.145135+00	3
+132162	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00016	2026-12-01 14:00:52+00	C	0.2700	1653.54	446.46	2100.00	2026-12-01 23:32:24.145135+00	0
+143220	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00032	2026-12-11 12:47:09+00	C	0.2700	6500.00	1755.00	8255.00	2026-12-11 21:44:42.819712+00	0
+143221	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00033	2026-12-11 12:59:01+00	C	0.2700	377.95	102.05	480.00	2026-12-11 21:44:42.819712+00	0
 142028	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00034	2026-12-10 15:31:55+00	C	0.2700	1795.28	484.72	2280.00	2026-12-10 20:38:14.783995+00	0
 142029	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00035	2026-12-10 15:37:28+00	C	0.2700	1299.21	350.79	1650.00	2026-12-10 20:38:14.783995+00	0
 143184	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00001	2026-12-11 06:07:47+00	C	0.2700	1582.68	427.32	2010.00	2026-12-11 21:44:42.819712+00	0
 143185	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00002	2026-12-11 06:20:35+00	C	0.2700	942.52	254.48	1197.00	2026-12-11 21:44:42.819712+00	0
 143186	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00003	2026-12-11 06:43:40+00	C	0.2700	5896.85	1592.15	7489.00	2026-12-11 21:44:42.819712+00	0
+143194	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00010	2026-12-11 08:40:59+00	C	0.2700	1811.02	488.98	2300.00	2026-12-11 21:44:42.819712+00	0
+143195	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00011	2026-12-11 08:42:44+00	B	0.1800	3156.78	568.22	3725.00	2026-12-11 21:44:42.819712+00	0
+143196	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00012	2026-12-11 09:07:22+00	C	0.2700	897.64	242.36	1140.00	2026-12-11 21:44:42.819712+00	0
+143197	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00012	2026-12-11 09:07:22+00	A	0.0500	1428.57	71.43	1500.00	2026-12-11 21:44:42.819712+00	1
+143198	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00013	2026-12-11 09:08:33+00	B	0.1800	855.93	154.07	1010.00	2026-12-11 21:44:42.819712+00	0
 118574	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00001	2026-11-22 06:34:53+00	A	0.0500	309.52	15.48	325.00	2026-11-22 13:07:26.972892+00	1
 118575	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00001	2026-11-22 06:34:53+00	A	0.0500	1672.38	83.62	1756.00	2026-11-22 13:07:26.972892+00	2
 118576	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00001	2026-11-22 06:34:53+00	A	0.0500	1342.86	67.14	1410.00	2026-11-22 13:07:26.972892+00	3
@@ -19978,7 +20469,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 118604	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00007	2026-11-22 09:05:38+00	A	0.0500	642.86	32.14	675.00	2026-11-22 13:07:26.972892+00	3
 118605	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00008	2026-11-22 09:08:52+00	C	0.2700	1129.92	305.08	1435.00	2026-11-22 13:07:26.972892+00	0
 118606	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00008	2026-11-22 09:08:52+00	A	0.0500	809.52	40.48	850.00	2026-11-22 13:07:26.972892+00	1
-118607	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00008	2026-11-22 09:08:52+00	A	0.0500	1795.24	89.76	1885.00	2026-11-22 13:07:26.972892+00	2
 134777	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00021	2026-12-03 12:12:38+00	C	0.2700	2421.26	653.74	3075.00	2026-12-04 05:46:34.840074+00	0
 134786	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00029	2026-12-03 14:08:22+00	B	0.1800	5084.75	915.25	6000.00	2026-12-04 05:46:34.840074+00	0
 134787	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00030	2026-12-03 14:38:07+00	C	0.2700	5061.42	1366.58	6428.00	2026-12-04 05:46:34.840074+00	0
@@ -19987,14 +20477,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 134791	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00034	2026-12-03 15:13:04+00	C	0.2700	6983.46	1885.54	8869.00	2026-12-04 05:46:34.840074+00	0
 134792	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00035	2026-12-03 15:14:49+00	C	0.2700	996.06	268.94	1265.00	2026-12-04 05:46:34.840074+00	0
 134793	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00036	2026-12-03 15:21:12+00	A	0.0500	6257.14	312.86	6570.00	2026-12-04 05:46:34.840074+00	0
-120055	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	A	0.0500	665.71	33.29	699.00	2026-11-23 15:44:09.981832+00	5
-120056	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	C	0.2700	236.22	63.78	300.00	2026-11-23 15:44:09.981832+00	6
-120076	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	C	0.2700	1212.60	327.40	1540.00	2026-11-23 15:44:09.981832+00	26
-120077	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	C	0.2700	992.13	267.87	1260.00	2026-11-23 15:44:09.981832+00	27
-120078	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	A	0.0500	771.43	38.57	810.00	2026-11-23 15:44:09.981832+00	28
-120086	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00004	2026-11-23 07:36:09+00	C	0.2700	236.22	63.78	300.00	2026-11-23 15:44:09.981832+00	0
-120093	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00006	2026-11-23 07:58:52+00	C	0.2700	1401.57	378.43	1780.00	2026-11-23 15:44:09.981832+00	1
-120094	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00006	2026-11-23 07:58:52+00	A	0.0500	1541.90	77.10	1619.00	2026-11-23 15:44:09.981832+00	2
+118607	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00008	2026-11-22 09:08:52+00	A	0.0500	1795.24	89.76	1885.00	2026-11-22 13:07:26.972892+00	2
 143222	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00033	2026-12-11 12:59:01+00	E	0.0000	50.00	0.00	50.00	2026-12-11 21:44:42.819712+00	1
 143223	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00033	2026-12-11 12:59:01+00	C	0.2700	244.09	65.91	310.00	2026-12-11 21:44:42.819712+00	2
 143224	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00034	2026-12-11 13:12:55+00	C	0.2700	157.48	42.52	200.00	2026-12-11 21:44:42.819712+00	0
@@ -20003,6 +20486,14 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 143227	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00034	2026-12-11 13:12:55+00	E	0.0000	50.00	0.00	50.00	2026-12-11 21:44:42.819712+00	3
 143228	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00035	2026-12-11 13:15:44+00	C	0.2700	157.48	42.52	200.00	2026-12-11 21:44:42.819712+00	0
 143229	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00035	2026-12-11 13:15:44+00	E	0.0000	50.00	0.00	50.00	2026-12-11 21:44:42.819712+00	1
+120055	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	A	0.0500	665.71	33.29	699.00	2026-11-23 15:44:09.981832+00	5
+120056	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	C	0.2700	236.22	63.78	300.00	2026-11-23 15:44:09.981832+00	6
+120076	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	C	0.2700	1212.60	327.40	1540.00	2026-11-23 15:44:09.981832+00	26
+120077	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	C	0.2700	992.13	267.87	1260.00	2026-11-23 15:44:09.981832+00	27
+120078	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00001	2026-11-23 06:27:23+00	A	0.0500	771.43	38.57	810.00	2026-11-23 15:44:09.981832+00	28
+120086	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00004	2026-11-23 07:36:09+00	C	0.2700	236.22	63.78	300.00	2026-11-23 15:44:09.981832+00	0
+120093	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00006	2026-11-23 07:58:52+00	C	0.2700	1401.57	378.43	1780.00	2026-11-23 15:44:09.981832+00	1
+120094	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4103/00006	2026-11-23 07:58:52+00	A	0.0500	1541.90	77.10	1619.00	2026-11-23 15:44:09.981832+00	2
 143230	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00035	2026-12-11 13:15:44+00	C	0.2700	1283.46	346.54	1630.00	2026-12-11 21:44:42.819712+00	2
 144275	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00036	2026-12-11 13:54:09+00	A	0.0500	7323.81	366.19	7690.00	2026-12-12 20:28:13.004158+00	0
 144276	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00036	2026-12-11 13:54:09+00	A	0.0500	7142.86	357.14	7500.00	2026-12-12 20:28:13.004158+00	1
@@ -20026,6 +20517,15 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 130610	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00004	2026-11-30 07:23:13+00	C	0.2700	417.32	112.68	530.00	2026-11-30 16:38:38.989648+00	1
 130611	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00004	2026-11-30 07:23:13+00	A	0.0500	333.33	16.67	350.00	2026-11-30 16:38:38.989648+00	2
 130612	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00005	2026-11-30 07:25:47+00	C	0.2700	811.02	218.98	1030.00	2026-11-30 16:38:38.989648+00	0
+116965	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00043	2026-11-20 15:39:26+00	C	0.2700	236.22	63.78	300.00	2026-11-21 13:16:15.371735+00	2
+116977	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00046	2026-11-20 16:18:20+00	C	0.2700	1996.06	538.94	2535.00	2026-11-21 13:16:15.371735+00	0
+116980	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00001	2026-11-21 06:21:03+00	C	0.2700	4881.89	1318.11	6200.00	2026-11-21 13:16:15.371735+00	0
+116981	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	C	0.2700	637.80	172.20	810.00	2026-11-21 13:16:15.371735+00	0
+116982	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	C	0.2700	1299.21	350.79	1650.00	2026-11-21 13:16:15.371735+00	1
+116983	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	E	0.0000	100.00	0.00	100.00	2026-11-21 13:16:15.371735+00	2
+116984	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	C	0.2700	732.28	197.72	930.00	2026-11-21 13:16:15.371735+00	3
+116985	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	C	0.2700	972.44	262.56	1235.00	2026-11-21 13:16:15.371735+00	4
+116986	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	C	0.2700	744.09	200.91	945.00	2026-11-21 13:16:15.371735+00	5
 139476	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00013	2026-12-07 08:57:27+00	C	0.2700	451.97	122.03	574.00	2026-12-08 16:18:16.269278+00	3
 139477	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00013	2026-12-07 08:57:27+00	A	0.0500	714.29	35.71	750.00	2026-12-08 16:18:16.269278+00	4
 139478	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00013	2026-12-07 08:57:27+00	C	0.2700	724.41	195.59	920.00	2026-12-08 16:18:16.269278+00	5
@@ -20039,15 +20539,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 139486	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00018	2026-12-07 09:57:52+00	C	0.2700	708.66	191.34	900.00	2026-12-08 16:18:16.269278+00	1
 139487	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00019	2026-12-07 10:27:40+00	C	0.2700	145.67	39.33	185.00	2026-12-08 16:18:16.269278+00	0
 139488	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00019	2026-12-07 10:27:40+00	C	0.2700	629.92	170.08	800.00	2026-12-08 16:18:16.269278+00	1
-116965	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00043	2026-11-20 15:39:26+00	C	0.2700	236.22	63.78	300.00	2026-11-21 13:16:15.371735+00	2
-116977	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00046	2026-11-20 16:18:20+00	C	0.2700	1996.06	538.94	2535.00	2026-11-21 13:16:15.371735+00	0
-116980	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00001	2026-11-21 06:21:03+00	C	0.2700	4881.89	1318.11	6200.00	2026-11-21 13:16:15.371735+00	0
-116981	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	C	0.2700	637.80	172.20	810.00	2026-11-21 13:16:15.371735+00	0
-116982	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	C	0.2700	1299.21	350.79	1650.00	2026-11-21 13:16:15.371735+00	1
-116983	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	E	0.0000	100.00	0.00	100.00	2026-11-21 13:16:15.371735+00	2
-116984	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	C	0.2700	732.28	197.72	930.00	2026-11-21 13:16:15.371735+00	3
-116985	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	C	0.2700	972.44	262.56	1235.00	2026-11-21 13:16:15.371735+00	4
-116986	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00002	2026-11-21 06:27:38+00	C	0.2700	744.09	200.91	945.00	2026-11-21 13:16:15.371735+00	5
 144387	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00029	2026-12-12 11:07:12+00	C	0.2700	354.33	95.67	450.00	2026-12-12 20:28:13.004158+00	4
 144388	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00029	2026-12-12 11:07:12+00	E	0.0000	50.00	0.00	50.00	2026-12-12 20:28:13.004158+00	5
 144389	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00029	2026-12-12 11:07:12+00	A	0.0500	1376.19	68.81	1445.00	2026-12-12 20:28:13.004158+00	6
@@ -20244,6 +20735,7 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 126107	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00003	2026-11-27 07:57:59+00	C	0.2700	736.22	198.78	935.00	2026-11-27 14:45:57.802104+00	0
 126108	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00003	2026-11-27 07:57:59+00	C	0.2700	1180.31	318.69	1499.00	2026-11-27 14:45:57.802104+00	1
 126109	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00004	2026-11-27 08:25:02+00	C	0.2700	1988.19	536.81	2525.00	2026-11-27 14:45:57.802104+00	0
+146641	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00030	2026-12-14 12:05:11+00	C	0.2700	1173.23	316.77	1490.00	2026-12-14 22:01:33.430618+00	4
 124667	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00036	2026-11-25 15:35:12+00	C	0.2700	472.44	127.56	600.00	2026-11-26 14:47:25.081391+00	0
 124668	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00036	2026-11-25 15:35:12+00	E	0.0000	100.00	0.00	100.00	2026-11-26 14:47:25.081391+00	1
 124669	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00037	2026-11-25 16:33:59+00	C	0.2700	7629.92	2060.08	9690.00	2026-11-26 14:47:25.081391+00	0
@@ -20263,7 +20755,8 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 126080	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00027	2026-11-26 15:34:20+00	A	0.0500	1428.57	71.43	1500.00	2026-11-27 14:45:57.802104+00	0
 126081	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00028	2026-11-26 15:42:38+00	C	0.2700	1619.69	437.31	2057.00	2026-11-27 14:45:57.802104+00	0
 126082	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00029	2026-11-26 15:55:50+00	B	0.1800	4713.56	848.44	5562.00	2026-11-27 14:45:57.802104+00	0
-146641	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00030	2026-12-14 12:05:11+00	C	0.2700	1173.23	316.77	1490.00	2026-12-14 22:01:33.430618+00	4
+146653	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00032	2026-12-14 12:34:38+00	A	0.0500	-876.19	-43.81	-920.00	2026-12-14 22:01:33.430618+00	9
+146654	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00032	2026-12-14 12:34:38+00	A	0.0500	570.48	28.52	599.00	2026-12-14 22:01:33.430618+00	10
 146642	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00031	2026-12-14 12:31:46+00	C	0.2700	2507.87	677.13	3185.00	2026-12-14 22:01:33.430618+00	0
 146643	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00031	2026-12-14 12:31:46+00	C	0.2700	1543.31	416.69	1960.00	2026-12-14 22:01:33.430618+00	1
 146644	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00032	2026-12-14 12:34:38+00	C	0.2700	826.77	223.23	1050.00	2026-12-14 22:01:33.430618+00	0
@@ -20275,8 +20768,10 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 146650	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00032	2026-12-14 12:34:38+00	C	0.2700	1181.10	318.90	1500.00	2026-12-14 22:01:33.430618+00	6
 146651	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00032	2026-12-14 12:34:38+00	C	0.2700	-1181.10	-318.90	-1500.00	2026-12-14 22:01:33.430618+00	7
 146652	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00032	2026-12-14 12:34:38+00	A	0.0500	876.19	43.81	920.00	2026-12-14 22:01:33.430618+00	8
-146653	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00032	2026-12-14 12:34:38+00	A	0.0500	-876.19	-43.81	-920.00	2026-12-14 22:01:33.430618+00	9
-146654	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00032	2026-12-14 12:34:38+00	A	0.0500	570.48	28.52	599.00	2026-12-14 22:01:33.430618+00	10
+134773	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00017	2026-12-03 11:05:13+00	C	0.2700	3913.39	1056.61	4970.00	2026-12-04 05:46:34.840074+00	2
+134774	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00018	2026-12-03 11:07:22+00	C	0.2700	4220.47	1139.53	5360.00	2026-12-04 05:46:34.840074+00	0
+134775	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00019	2026-12-03 11:32:30+00	B	0.1800	436.44	78.56	515.00	2026-12-04 05:46:34.840074+00	0
+134776	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00020	2026-12-03 11:59:56+00	C	0.2700	1207.09	325.91	1533.00	2026-12-04 05:46:34.840074+00	0
 134794	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00037	2026-12-03 15:22:15+00	A	0.0500	7542.86	377.14	7920.00	2026-12-04 05:46:34.840074+00	0
 134795	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00038	2026-12-03 15:26:26+00	A	0.0500	8904.76	445.24	9350.00	2026-12-04 05:46:34.840074+00	0
 134796	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00039	2026-12-03 15:28:11+00	C	0.2700	2362.20	637.80	3000.00	2026-12-04 05:46:34.840074+00	0
@@ -20286,10 +20781,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 134800	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00043	2026-12-03 15:35:17+00	C	0.2700	4033.86	1089.14	5123.00	2026-12-04 05:46:34.840074+00	0
 134801	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00044	2026-12-03 16:18:02+00	B	0.1800	5838.98	1051.02	6890.00	2026-12-04 05:46:34.840074+00	0
 134802	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00045	2026-12-03 16:20:10+00	B	0.1800	2995.76	539.24	3535.00	2026-12-04 05:46:34.840074+00	0
-134773	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00017	2026-12-03 11:05:13+00	C	0.2700	3913.39	1056.61	4970.00	2026-12-04 05:46:34.840074+00	2
-134774	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00018	2026-12-03 11:07:22+00	C	0.2700	4220.47	1139.53	5360.00	2026-12-04 05:46:34.840074+00	0
-134775	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00019	2026-12-03 11:32:30+00	B	0.1800	436.44	78.56	515.00	2026-12-04 05:46:34.840074+00	0
-134776	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00020	2026-12-03 11:59:56+00	C	0.2700	1207.09	325.91	1533.00	2026-12-04 05:46:34.840074+00	0
 140769	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00012	2026-12-09 09:01:50+00	C	0.2700	2433.07	656.93	3090.00	2026-12-09 18:43:52.610239+00	1
 140770	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00012	2026-12-09 09:01:50+00	C	0.2700	2303.15	621.85	2925.00	2026-12-09 18:43:52.610239+00	2
 140771	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00012	2026-12-09 09:01:50+00	C	0.2700	3267.72	882.28	4150.00	2026-12-09 18:43:52.610239+00	3
@@ -20330,6 +20821,22 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 146674	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00038	2026-12-14 15:09:46+00	C	0.2700	803.15	216.85	1020.00	2026-12-14 22:01:33.430618+00	0
 146675	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00038	2026-12-14 15:09:46+00	A	0.0500	876.19	43.81	920.00	2026-12-14 22:01:33.430618+00	1
 146676	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00038	2026-12-14 15:09:46+00	C	0.2700	673.23	181.77	855.00	2026-12-14 22:01:33.430618+00	2
+133467	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00008	2026-12-02 11:25:18+00	C	0.2700	-4708.66	-1271.34	-5980.00	2026-12-03 04:40:52.172247+00	1
+133468	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00008	2026-12-02 11:25:18+00	C	0.2700	7311.02	1973.98	9285.00	2026-12-03 04:40:52.172247+00	2
+133469	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00009	2026-12-02 11:33:42+00	C	0.2700	2157.48	582.52	2740.00	2026-12-03 04:40:52.172247+00	0
+133470	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00009	2026-12-02 11:33:42+00	B	0.1800	0.85	0.15	1.00	2026-12-03 04:40:52.172247+00	1
+133471	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00009	2026-12-02 11:33:42+00	C	0.2700	1055.12	284.88	1340.00	2026-12-03 04:40:52.172247+00	2
+133472	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00010	2026-12-02 11:36:54+00	C	0.2700	1968.50	531.50	2500.00	2026-12-03 04:40:52.172247+00	0
+133473	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00011	2026-12-02 11:38:34+00	A	0.0500	6380.95	319.05	6700.00	2026-12-03 04:40:52.172247+00	0
+133474	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00012	2026-12-02 11:40:44+00	C	0.2700	472.44	127.56	600.00	2026-12-03 04:40:52.172247+00	0
+133475	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00012	2026-12-02 11:40:44+00	E	0.0000	100.00	0.00	100.00	2026-12-03 04:40:52.172247+00	1
+133476	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00013	2026-12-02 12:36:53+00	C	0.2700	456.69	123.31	580.00	2026-12-03 04:40:52.172247+00	0
+133497	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00019	2026-12-02 14:06:07+00	C	0.2700	1259.84	340.16	1600.00	2026-12-03 04:40:52.172247+00	0
+133498	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00019	2026-12-02 14:06:07+00	E	0.0000	100.00	0.00	100.00	2026-12-03 04:40:52.172247+00	1
+133499	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00020	2026-12-02 15:00:02+00	C	0.2700	1507.87	407.13	1915.00	2026-12-03 04:40:52.172247+00	0
+133500	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00020	2026-12-02 15:00:02+00	A	0.0500	697.14	34.86	732.00	2026-12-03 04:40:52.172247+00	1
+133501	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00021	2026-12-02 15:01:58+00	A	0.0500	2347.62	117.38	2465.00	2026-12-03 04:40:52.172247+00	0
+134765	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00011	2026-12-03 10:17:56+00	B	0.1800	7262.71	1307.29	8570.00	2026-12-04 05:46:34.840074+00	0
 132125	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00007	2026-12-01 11:04:45+00	B	0.1800	1707.63	307.37	2015.00	2026-12-01 23:32:24.145135+00	0
 132126	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00008	2026-12-01 11:26:30+00	C	0.2700	472.44	127.56	600.00	2026-12-01 23:32:24.145135+00	0
 132127	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00008	2026-12-01 11:26:30+00	C	0.2700	362.20	97.80	460.00	2026-12-01 23:32:24.145135+00	1
@@ -20355,121 +20862,6 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 132156	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00013	2026-12-01 13:43:05+00	C	0.2700	2229.13	601.87	2831.00	2026-12-01 23:32:24.145135+00	0
 132157	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00014	2026-12-01 13:50:14+00	A	0.0500	719.05	35.95	755.00	2026-12-01 23:32:24.145135+00	0
 132158	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00015	2026-12-01 13:53:33+00	C	0.2700	645.67	174.33	820.00	2026-12-01 23:32:24.145135+00	0
-133467	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00008	2026-12-02 11:25:18+00	C	0.2700	-4708.66	-1271.34	-5980.00	2026-12-03 04:40:52.172247+00	1
-133468	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00008	2026-12-02 11:25:18+00	C	0.2700	7311.02	1973.98	9285.00	2026-12-03 04:40:52.172247+00	2
-133469	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00009	2026-12-02 11:33:42+00	C	0.2700	2157.48	582.52	2740.00	2026-12-03 04:40:52.172247+00	0
-133470	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00009	2026-12-02 11:33:42+00	B	0.1800	0.85	0.15	1.00	2026-12-03 04:40:52.172247+00	1
-133471	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00009	2026-12-02 11:33:42+00	C	0.2700	1055.12	284.88	1340.00	2026-12-03 04:40:52.172247+00	2
-133472	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00010	2026-12-02 11:36:54+00	C	0.2700	1968.50	531.50	2500.00	2026-12-03 04:40:52.172247+00	0
-133473	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00011	2026-12-02 11:38:34+00	A	0.0500	6380.95	319.05	6700.00	2026-12-03 04:40:52.172247+00	0
-133474	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00012	2026-12-02 11:40:44+00	C	0.2700	472.44	127.56	600.00	2026-12-03 04:40:52.172247+00	0
-133475	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00012	2026-12-02 11:40:44+00	E	0.0000	100.00	0.00	100.00	2026-12-03 04:40:52.172247+00	1
-133476	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00013	2026-12-02 12:36:53+00	C	0.2700	456.69	123.31	580.00	2026-12-03 04:40:52.172247+00	0
-133497	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00019	2026-12-02 14:06:07+00	C	0.2700	1259.84	340.16	1600.00	2026-12-03 04:40:52.172247+00	0
-133498	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00019	2026-12-02 14:06:07+00	E	0.0000	100.00	0.00	100.00	2026-12-03 04:40:52.172247+00	1
-133499	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00020	2026-12-02 15:00:02+00	C	0.2700	1507.87	407.13	1915.00	2026-12-03 04:40:52.172247+00	0
-133500	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00020	2026-12-02 15:00:02+00	A	0.0500	697.14	34.86	732.00	2026-12-03 04:40:52.172247+00	1
-133501	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00021	2026-12-02 15:01:58+00	A	0.0500	2347.62	117.38	2465.00	2026-12-03 04:40:52.172247+00	0
-134765	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00011	2026-12-03 10:17:56+00	B	0.1800	7262.71	1307.29	8570.00	2026-12-04 05:46:34.840074+00	0
-134766	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00012	2026-12-03 10:19:41+00	B	0.1800	1909.32	343.68	2253.00	2026-12-04 05:46:34.840074+00	0
-135956	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00005	2026-12-04 07:52:37+00	C	0.2700	1255.91	339.09	1595.00	2026-12-05 14:03:26.335696+00	2
-136006	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00043	2026-12-04 15:11:34+00	C	0.2700	188.98	51.02	240.00	2026-12-05 14:03:26.335696+00	2
-136007	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00043	2026-12-04 15:11:34+00	E	0.0000	50.00	0.00	50.00	2026-12-05 14:03:26.335696+00	3
-136008	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00044	2026-12-04 15:22:13+00	C	0.2700	2696.85	728.15	3425.00	2026-12-05 14:03:26.335696+00	0
-136009	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00045	2026-12-04 15:26:25+00	C	0.2700	1314.96	355.04	1670.00	2026-12-05 14:03:26.335696+00	0
-136010	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00046	2026-12-04 15:29:27+00	C	0.2700	2645.67	714.33	3360.00	2026-12-05 14:03:26.335696+00	0
-136011	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00047	2026-12-04 15:55:28+00	B	0.1800	3666.95	660.05	4327.00	2026-12-05 14:03:26.335696+00	0
-136012	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00048	2026-12-04 16:27:11+00	A	0.0500	952.38	47.62	1000.00	2026-12-05 14:03:26.335696+00	0
-136013	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00049	2026-12-04 16:46:13+00	A	0.0500	9523.81	476.19	10000.00	2026-12-05 14:03:26.335696+00	0
-136048	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00011	2026-12-05 09:17:57+00	C	0.2700	1259.84	340.16	1600.00	2026-12-05 14:03:26.335696+00	0
-136049	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00011	2026-12-05 09:17:57+00	E	0.0000	100.00	0.00	100.00	2026-12-05 14:03:26.335696+00	1
-136070	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	669.29	180.71	850.00	2026-12-05 14:03:26.335696+00	1
-136071	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	669.29	180.71	850.00	2026-12-05 14:03:26.335696+00	2
-136072	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	A	0.0500	1142.86	57.14	1200.00	2026-12-05 14:03:26.335696+00	3
-136073	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	362.20	97.80	460.00	2026-12-05 14:03:26.335696+00	4
-136074	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	362.20	97.80	460.00	2026-12-05 14:03:26.335696+00	5
-136075	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	708.66	191.34	900.00	2026-12-05 14:03:26.335696+00	6
-136076	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	425.20	114.80	540.00	2026-12-05 14:03:26.335696+00	7
-136077	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	425.20	114.80	540.00	2026-12-05 14:03:26.335696+00	8
-136078	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	322.83	87.17	410.00	2026-12-05 14:03:26.335696+00	9
-136079	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	322.83	87.17	410.00	2026-12-05 14:03:26.335696+00	10
-136080	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	1574.80	425.20	2000.00	2026-12-05 14:03:26.335696+00	11
-136083	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	C	0.2700	452.76	122.24	575.00	2026-12-05 14:03:26.335696+00	14
-136084	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00021	2026-12-05 10:00:38+00	C	0.2700	236.22	63.78	300.00	2026-12-05 14:03:26.335696+00	0
-138424	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00006	2026-12-07 07:18:26+00	C	0.2700	1129.92	305.08	1435.00	2026-12-07 16:43:40.206132+00	0
-138425	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00007	2026-12-07 07:34:15+00	C	0.2700	1448.82	391.18	1840.00	2026-12-07 16:43:40.206132+00	0
-138426	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00007	2026-12-07 07:34:15+00	A	0.0500	1180.95	59.05	1240.00	2026-12-07 16:43:40.206132+00	1
-138427	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00007	2026-12-07 07:34:15+00	C	0.2700	1618.11	436.89	2055.00	2026-12-07 16:43:40.206132+00	2
-138428	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00007	2026-12-07 07:34:15+00	A	0.0500	1785.71	89.29	1875.00	2026-12-07 16:43:40.206132+00	3
-139452	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00008	2026-12-07 08:05:01+00	C	0.2700	800.79	216.21	1017.00	2026-12-08 16:18:16.269278+00	3
-139453	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	2039.37	550.63	2590.00	2026-12-08 16:18:16.269278+00	0
-139454	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	1500.00	405.00	1905.00	2026-12-08 16:18:16.269278+00	1
-139455	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	921.26	248.74	1170.00	2026-12-08 16:18:16.269278+00	2
-139456	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	700.79	189.21	890.00	2026-12-08 16:18:16.269278+00	3
-139457	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	C	0.2700	452.76	122.24	575.00	2026-12-08 16:18:16.269278+00	4
-139458	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	A	0.0500	547.62	27.38	575.00	2026-12-08 16:18:16.269278+00	5
-139468	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00011	2026-12-07 08:22:49+00	C	0.2700	2893.70	781.30	3675.00	2026-12-08 16:18:16.269278+00	0
-139469	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00012	2026-12-07 08:55:48+00	C	0.2700	648.03	174.97	823.00	2026-12-08 16:18:16.269278+00	0
-139491	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00020	2026-12-07 10:37:26+00	C	0.2700	937.01	252.99	1190.00	2026-12-08 16:18:16.269278+00	0
-139492	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00020	2026-12-07 10:37:26+00	A	0.0500	490.48	24.52	515.00	2026-12-08 16:18:16.269278+00	1
-139493	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00020	2026-12-07 10:37:26+00	C	0.2700	716.54	193.46	910.00	2026-12-08 16:18:16.269278+00	2
-139494	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00021	2026-12-07 10:49:56+00	C	0.2700	1671.65	451.35	2123.00	2026-12-08 16:18:16.269278+00	0
-139495	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00021	2026-12-07 10:49:56+00	C	0.2700	1151.97	311.03	1463.00	2026-12-08 16:18:16.269278+00	1
-139496	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00021	2026-12-07 10:49:56+00	A	0.0500	754.29	37.71	792.00	2026-12-08 16:18:16.269278+00	2
-139497	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00022	2026-12-07 10:51:25+00	C	0.2700	962.20	259.80	1222.00	2026-12-08 16:18:16.269278+00	0
-139498	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00022	2026-12-07 10:51:25+00	C	0.2700	354.33	95.67	450.00	2026-12-08 16:18:16.269278+00	1
-139499	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00022	2026-12-07 10:51:25+00	C	0.2700	629.92	170.08	800.00	2026-12-08 16:18:16.269278+00	2
-139503	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00024	2026-12-07 10:55:18+00	C	0.2700	758.27	204.73	963.00	2026-12-08 16:18:16.269278+00	0
-139504	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00024	2026-12-07 10:55:18+00	A	0.0500	1752.38	87.62	1840.00	2026-12-08 16:18:16.269278+00	1
-139505	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00025	2026-12-07 10:56:18+00	C	0.2700	415.75	112.25	528.00	2026-12-08 16:18:16.269278+00	0
-139506	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00025	2026-12-07 10:56:18+00	C	0.2700	775.59	209.41	985.00	2026-12-08 16:18:16.269278+00	1
-139507	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00025	2026-12-07 10:56:18+00	C	0.2700	1519.69	410.31	1930.00	2026-12-08 16:18:16.269278+00	2
-139508	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00025	2026-12-07 10:56:18+00	C	0.2700	551.18	148.82	700.00	2026-12-08 16:18:16.269278+00	3
-139511	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00026	2026-12-07 11:01:45+00	C	0.2700	845.67	228.33	1074.00	2026-12-08 16:18:16.269278+00	1
-139519	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00028	2026-12-07 11:49:15+00	C	0.2700	1588.19	428.81	2017.00	2026-12-08 16:18:16.269278+00	3
-139520	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00029	2026-12-07 12:19:54+00	C	0.2700	1397.64	377.36	1775.00	2026-12-08 16:18:16.269278+00	0
-139521	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00029	2026-12-07 12:19:54+00	C	0.2700	669.29	180.71	850.00	2026-12-08 16:18:16.269278+00	1
-139522	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00029	2026-12-07 12:19:54+00	C	0.2700	1551.18	418.82	1970.00	2026-12-08 16:18:16.269278+00	2
-139523	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00029	2026-12-07 12:19:54+00	C	0.2700	177.17	47.83	225.00	2026-12-08 16:18:16.269278+00	3
-139524	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00029	2026-12-07 12:19:54+00	E	0.0000	50.00	0.00	50.00	2026-12-08 16:18:16.269278+00	4
-139543	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	C	0.2700	314.96	85.04	400.00	2026-12-08 16:18:16.269278+00	0
-139546	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	A	0.0500	1380.95	69.05	1450.00	2026-12-08 16:18:16.269278+00	3
-139547	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	C	0.2700	904.72	244.28	1149.00	2026-12-08 16:18:16.269278+00	4
-139548	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	C	0.2700	648.82	175.18	824.00	2026-12-08 16:18:16.269278+00	5
-139551	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00037	2026-12-07 14:31:08+00	C	0.2700	454.33	122.67	577.00	2026-12-08 16:18:16.269278+00	1
-139552	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00037	2026-12-07 14:31:08+00	C	0.2700	389.76	105.24	495.00	2026-12-08 16:18:16.269278+00	2
-139553	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00037	2026-12-07 14:31:08+00	A	0.0500	1009.52	50.48	1060.00	2026-12-08 16:18:16.269278+00	3
-139554	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00038	2026-12-07 14:45:07+00	C	0.2700	1157.48	312.52	1470.00	2026-12-08 16:18:16.269278+00	0
-139555	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00038	2026-12-07 14:45:07+00	C	0.2700	370.08	99.92	470.00	2026-12-08 16:18:16.269278+00	1
-139556	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00038	2026-12-07 14:45:07+00	A	0.0500	304.76	15.24	320.00	2026-12-08 16:18:16.269278+00	2
-139557	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00039	2026-12-07 15:20:28+00	C	0.2700	354.33	95.67	450.00	2026-12-08 16:18:16.269278+00	0
-139558	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00039	2026-12-07 15:20:28+00	C	0.2700	413.39	111.61	525.00	2026-12-08 16:18:16.269278+00	1
-139559	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00039	2026-12-07 15:20:28+00	E	0.0000	100.00	0.00	100.00	2026-12-08 16:18:16.269278+00	2
-139560	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00040	2026-12-07 15:25:07+00	C	0.2700	661.42	178.58	840.00	2026-12-08 16:18:16.269278+00	0
-139561	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00041	2026-12-07 15:47:02+00	C	0.2700	594.49	160.51	755.00	2026-12-08 16:18:16.269278+00	0
-139562	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00041	2026-12-07 15:47:02+00	C	0.2700	803.15	216.85	1020.00	2026-12-08 16:18:16.269278+00	1
-139563	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00041	2026-12-07 15:47:02+00	C	0.2700	881.89	238.11	1120.00	2026-12-08 16:18:16.269278+00	2
-139564	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00041	2026-12-07 15:47:02+00	C	0.2700	658.27	177.73	836.00	2026-12-08 16:18:16.269278+00	3
-139565	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00042	2026-12-07 16:00:36+00	C	0.2700	385.83	104.17	490.00	2026-12-08 16:18:16.269278+00	0
-139569	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00003	2026-12-08 06:36:36+00	B	0.1800	1186.44	213.56	1400.00	2026-12-08 16:18:16.269278+00	0
-139570	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00004	2026-12-08 06:42:25+00	C	0.2700	236.22	63.78	300.00	2026-12-08 16:18:16.269278+00	0
-139571	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00004	2026-12-08 06:42:25+00	C	0.2700	188.98	51.02	240.00	2026-12-08 16:18:16.269278+00	1
-139572	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00004	2026-12-08 06:42:25+00	E	0.0000	50.00	0.00	50.00	2026-12-08 16:18:16.269278+00	2
-140674	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00026	2026-12-08 12:18:28+00	C	0.2700	787.40	212.60	1000.00	2026-12-09 18:43:52.610239+00	2
-140675	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00026	2026-12-08 12:18:28+00	C	0.2700	519.69	140.31	660.00	2026-12-09 18:43:52.610239+00	3
-140676	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	C	0.2700	1007.87	272.13	1280.00	2026-12-09 18:43:52.610239+00	0
-140677	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	C	0.2700	519.69	140.31	660.00	2026-12-09 18:43:52.610239+00	1
-140678	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	C	0.2700	1015.75	274.25	1290.00	2026-12-09 18:43:52.610239+00	2
-140679	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	C	0.2700	1700.79	459.21	2160.00	2026-12-09 18:43:52.610239+00	3
-140680	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	C	0.2700	775.59	209.41	985.00	2026-12-09 18:43:52.610239+00	4
-140681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	C	0.2700	500.00	135.00	635.00	2026-12-09 18:43:52.610239+00	5
-140682	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00027	2026-12-08 12:23:19+00	A	0.0500	1666.67	83.33	1750.00	2026-12-09 18:43:52.610239+00	6
-140683	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00028	2026-12-08 12:30:28+00	C	0.2700	917.32	247.68	1165.00	2026-12-09 18:43:52.610239+00	0
-140684	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00028	2026-12-08 12:30:28+00	C	0.2700	1169.29	315.71	1485.00	2026-12-09 18:43:52.610239+00	1
-140685	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00028	2026-12-08 12:30:28+00	C	0.2700	417.32	112.68	530.00	2026-12-09 18:43:52.610239+00	2
-140686	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00028	2026-12-08 12:30:28+00	C	0.2700	417.32	112.68	530.00	2026-12-09 18:43:52.610239+00	3
-140687	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00028	2026-12-08 12:30:28+00	C	0.2700	570.87	154.13	725.00	2026-12-09 18:43:52.610239+00	4
-140688	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00029	2026-12-08 12:45:46+00	C	0.2700	437.01	117.99	555.00	2026-12-09 18:43:52.610239+00	0
 140719	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00041	2026-12-08 15:32:09+00	C	0.2700	1637.80	442.20	2080.00	2026-12-09 18:43:52.610239+00	1
 140720	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00041	2026-12-08 15:32:09+00	C	0.2700	3149.61	850.39	4000.00	2026-12-09 18:43:52.610239+00	2
 140721	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00041	2026-12-08 15:32:09+00	C	0.2700	2551.18	688.82	3240.00	2026-12-09 18:43:52.610239+00	3
@@ -20500,310 +20892,14 @@ COPY public.opg_receipt_items (id, company_id, ap_number, receipt_number, transa
 140783	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00016	2026-12-09 10:44:38+00	C	0.2700	4122.05	1112.95	5235.00	2026-12-09 18:43:52.610239+00	0
 140784	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00016	2026-12-09 10:44:38+00	C	0.2700	1180.31	318.69	1499.00	2026-12-09 18:43:52.610239+00	1
 140785	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00016	2026-12-09 10:44:38+00	C	0.2700	649.61	175.39	825.00	2026-12-09 18:43:52.610239+00	2
-140789	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	C	0.2700	724.41	195.59	920.00	2026-12-09 18:43:52.610239+00	0
-140790	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	C	0.2700	185.04	49.96	235.00	2026-12-09 18:43:52.610239+00	1
-140791	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	C	0.2700	185.04	49.96	235.00	2026-12-09 18:43:52.610239+00	2
-140792	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	E	0.0000	100.00	0.00	100.00	2026-12-09 18:43:52.610239+00	3
-140793	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	C	0.2700	153.54	41.46	195.00	2026-12-09 18:43:52.610239+00	4
-140794	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	C	0.2700	208.66	56.34	265.00	2026-12-09 18:43:52.610239+00	5
-140795	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	A	0.0500	1000.00	50.00	1050.00	2026-12-09 18:43:52.610239+00	6
-140796	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00018	2026-12-09 11:00:44+00	A	0.0500	457.14	22.86	480.00	2026-12-09 18:43:52.610239+00	0
-140797	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00019	2026-12-09 11:35:26+00	C	0.2700	1259.06	339.94	1599.00	2026-12-09 18:43:52.610239+00	0
-140798	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00019	2026-12-09 11:35:26+00	C	0.2700	1220.47	329.53	1550.00	2026-12-09 18:43:52.610239+00	1
-140799	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00019	2026-12-09 11:35:26+00	C	0.2700	1180.31	318.69	1499.00	2026-12-09 18:43:52.610239+00	2
-140800	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00019	2026-12-09 11:35:26+00	C	0.2700	133.86	36.14	170.00	2026-12-09 18:43:52.610239+00	3
-140802	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	C	0.2700	2602.36	702.64	3305.00	2026-12-09 18:43:52.610239+00	1
-140803	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	C	0.2700	1476.38	398.62	1875.00	2026-12-09 18:43:52.610239+00	2
-140804	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	C	0.2700	767.72	207.28	975.00	2026-12-09 18:43:52.610239+00	3
-140805	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	C	0.2700	866.14	233.86	1100.00	2026-12-09 18:43:52.610239+00	4
-140806	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	C	0.2700	665.35	179.65	845.00	2026-12-09 18:43:52.610239+00	5
-141943	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00026	2026-12-09 13:37:52+00	C	0.2700	1547.24	417.76	1965.00	2026-12-10 20:38:14.783995+00	1
-141944	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00026	2026-12-09 13:37:52+00	C	0.2700	157.48	42.52	200.00	2026-12-10 20:38:14.783995+00	2
-141945	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00026	2026-12-09 13:37:52+00	E	0.0000	50.00	0.00	50.00	2026-12-10 20:38:14.783995+00	3
-141970	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00032	2026-12-09 14:34:50+00	C	0.2700	2838.58	766.42	3605.00	2026-12-10 20:38:14.783995+00	0
-141971	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00032	2026-12-09 14:34:50+00	C	0.2700	1960.63	529.37	2490.00	2026-12-10 20:38:14.783995+00	1
-141972	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00032	2026-12-09 14:34:50+00	C	0.2700	2685.04	724.96	3410.00	2026-12-10 20:38:14.783995+00	2
-141973	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00033	2026-12-09 14:37:06+00	C	0.2700	663.78	179.22	843.00	2026-12-10 20:38:14.783995+00	0
-141974	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00033	2026-12-09 14:37:06+00	C	0.2700	666.14	179.86	846.00	2026-12-10 20:38:14.783995+00	1
-141975	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00033	2026-12-09 14:37:06+00	C	0.2700	826.77	223.23	1050.00	2026-12-10 20:38:14.783995+00	2
-141976	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00034	2026-12-09 14:39:53+00	C	0.2700	2296.85	620.15	2917.00	2026-12-10 20:38:14.783995+00	0
-141977	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00034	2026-12-09 14:39:53+00	C	0.2700	-2296.85	-620.15	-2917.00	2026-12-10 20:38:14.783995+00	1
-141978	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00034	2026-12-09 14:39:53+00	C	0.2700	3018.11	814.89	3833.00	2026-12-10 20:38:14.783995+00	2
-141990	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00004	2026-12-10 07:34:46+00	E	0.0000	50.00	0.00	50.00	2026-12-10 20:38:14.783995+00	3
-141991	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00005	2026-12-10 08:09:02+00	E	0.0000	700.00	0.00	700.00	2026-12-10 20:38:14.783995+00	0
-141992	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00006	2026-12-10 08:21:08+00	B	0.1800	593.22	106.78	700.00	2026-12-10 20:38:14.783995+00	0
-141993	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00007	2026-12-10 08:31:41+00	E	0.0000	1350.00	0.00	1350.00	2026-12-10 20:38:14.783995+00	0
-141994	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00008	2026-12-10 08:49:42+00	C	0.2700	6179.53	1668.47	7848.00	2026-12-10 20:38:14.783995+00	0
-141995	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00009	2026-12-10 09:36:48+00	C	0.2700	1065.35	287.65	1353.00	2026-12-10 20:38:14.783995+00	0
-141996	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00010	2026-12-10 09:53:16+00	C	0.2700	5198.43	1403.57	6602.00	2026-12-10 20:38:14.783995+00	0
-141997	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00011	2026-12-10 09:54:26+00	A	0.0500	2590.48	129.52	2720.00	2026-12-10 20:38:14.783995+00	0
-141998	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00012	2026-12-10 10:14:40+00	C	0.2700	1133.86	306.14	1440.00	2026-12-10 20:38:14.783995+00	0
-141999	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00013	2026-12-10 10:27:50+00	A	0.0500	4380.95	219.05	4600.00	2026-12-10 20:38:14.783995+00	0
-142000	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00014	2026-12-10 10:32:42+00	B	0.1800	7728.81	1391.19	9120.00	2026-12-10 20:38:14.783995+00	0
-142001	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00015	2026-12-10 10:42:03+00	B	0.1800	3908.47	703.53	4612.00	2026-12-10 20:38:14.783995+00	0
-142002	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00016	2026-12-10 10:44:20+00	C	0.2700	3653.54	986.46	4640.00	2026-12-10 20:38:14.783995+00	0
-142003	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00017	2026-12-10 10:48:40+00	B	0.1800	2796.61	503.39	3300.00	2026-12-10 20:38:14.783995+00	0
-142004	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00018	2026-12-10 11:00:21+00	C	0.2700	3251.97	878.03	4130.00	2026-12-10 20:38:14.783995+00	0
-142005	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00019	2026-12-10 11:06:14+00	B	0.1800	5.93	1.07	7.00	2026-12-10 20:38:14.783995+00	0
-142006	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00019	2026-12-10 11:06:14+00	B	0.1800	-5.93	-1.07	-7.00	2026-12-10 20:38:14.783995+00	1
-142007	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00019	2026-12-10 11:06:14+00	C	0.2700	5811.81	1569.19	7381.00	2026-12-10 20:38:14.783995+00	2
-142008	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00020	2026-12-10 11:29:45+00	B	0.1800	4144.07	745.93	4890.00	2026-12-10 20:38:14.783995+00	0
-142009	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00021	2026-12-10 11:30:21+00	A	0.0500	1561.90	78.10	1640.00	2026-12-10 20:38:14.783995+00	0
-142010	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00022	2026-12-10 11:51:51+00	B	0.1800	2440.68	439.32	2880.00	2026-12-10 20:38:14.783995+00	0
-142011	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00023	2026-12-10 13:10:24+00	A	0.0500	3942.86	197.14	4140.00	2026-12-10 20:38:14.783995+00	0
-142012	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00024	2026-12-10 13:12:38+00	C	0.2700	4409.45	1190.55	5600.00	2026-12-10 20:38:14.783995+00	0
-142013	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00025	2026-12-10 13:53:06+00	C	0.2700	4414.17	1191.83	5606.00	2026-12-10 20:38:14.783995+00	0
-142014	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00025	2026-12-10 13:53:06+00	A	0.0500	4761.90	238.10	5000.00	2026-12-10 20:38:14.783995+00	1
-142015	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00026	2026-12-10 14:22:00+00	E	0.0000	1700.00	0.00	1700.00	2026-12-10 20:38:14.783995+00	0
-142016	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00027	2026-12-10 14:26:28+00	A	0.0500	876.19	43.81	920.00	2026-12-10 20:38:14.783995+00	0
-142018	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00027	2026-12-10 14:26:28+00	C	0.2700	472.44	127.56	600.00	2026-12-10 20:38:14.783995+00	2
-143213	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00027	2026-12-11 11:56:13+00	B	0.1800	6039.83	1087.17	7127.00	2026-12-11 21:44:42.819712+00	0
-143214	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00028	2026-12-11 12:17:52+00	B	0.1800	3474.58	625.42	4100.00	2026-12-11 21:44:42.819712+00	0
-143215	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00029	2026-12-11 12:19:02+00	C	0.2700	236.22	63.78	300.00	2026-12-11 21:44:42.819712+00	0
-143216	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00029	2026-12-11 12:19:02+00	E	0.0000	50.00	0.00	50.00	2026-12-11 21:44:42.819712+00	1
-144277	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00037	2026-12-11 13:59:49+00	C	0.2700	1362.20	367.80	1730.00	2026-12-12 20:28:13.004158+00	0
-144278	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00038	2026-12-11 14:00:15+00	C	0.2700	444.88	120.12	565.00	2026-12-12 20:28:13.004158+00	0
-144279	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00039	2026-12-11 14:22:26+00	C	0.2700	779.53	210.47	990.00	2026-12-12 20:28:13.004158+00	0
-144280	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00040	2026-12-11 15:38:55+00	C	0.2700	2538.58	685.42	3224.00	2026-12-12 20:28:13.004158+00	0
-144281	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00041	2026-12-11 15:40:50+00	B	0.1800	440.68	79.32	520.00	2026-12-12 20:28:13.004158+00	0
-144282	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00041	2026-12-11 15:40:50+00	B	0.1800	440.68	79.32	520.00	2026-12-12 20:28:13.004158+00	1
-144283	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00042	2026-12-11 15:53:28+00	B	0.1800	6678.81	1202.19	7881.00	2026-12-12 20:28:13.004158+00	0
-144284	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00043	2026-12-11 16:37:18+00	B	0.1800	6924.58	1246.42	8171.00	2026-12-12 20:28:13.004158+00	0
-144285	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00043	2026-12-11 16:37:18+00	A	0.0500	9523.81	476.19	10000.00	2026-12-12 20:28:13.004158+00	1
-144287	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	1364.57	368.43	1733.00	2026-12-12 20:28:13.004158+00	0
-144288	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	704.72	190.28	895.00	2026-12-12 20:28:13.004158+00	1
-144289	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	551.18	148.82	700.00	2026-12-12 20:28:13.004158+00	2
-144290	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	2066.14	557.86	2624.00	2026-12-12 20:28:13.004158+00	3
-144291	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	2688.98	726.02	3415.00	2026-12-12 20:28:13.004158+00	4
-144292	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	3779.53	1020.47	4800.00	2026-12-12 20:28:13.004158+00	5
-144293	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	A	0.0500	170.48	8.52	179.00	2026-12-12 20:28:13.004158+00	6
-144294	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	A	0.0500	170.48	8.52	179.00	2026-12-12 20:28:13.004158+00	7
-144295	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	C	0.2700	1127.56	304.44	1432.00	2026-12-12 20:28:13.004158+00	8
-144296	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00002	2026-12-12 06:59:09+00	C	0.2700	3511.81	948.19	4460.00	2026-12-12 20:28:13.004158+00	0
-144297	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00002	2026-12-12 06:59:09+00	A	0.0500	1723.81	86.19	1810.00	2026-12-12 20:28:13.004158+00	1
-144298	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00002	2026-12-12 06:59:09+00	C	0.2700	677.17	182.83	860.00	2026-12-12 20:28:13.004158+00	2
-144299	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00003	2026-12-12 07:01:54+00	C	0.2700	1913.39	516.61	2430.00	2026-12-12 20:28:13.004158+00	0
-144300	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00004	2026-12-12 07:04:19+00	C	0.2700	645.67	174.33	820.00	2026-12-12 20:28:13.004158+00	0
-144301	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00004	2026-12-12 07:04:19+00	C	0.2700	1889.76	510.24	2400.00	2026-12-12 20:28:13.004158+00	1
-144302	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00004	2026-12-12 07:04:19+00	C	0.2700	1724.41	465.59	2190.00	2026-12-12 20:28:13.004158+00	2
-144303	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00004	2026-12-12 07:04:19+00	C	0.2700	1027.56	277.44	1305.00	2026-12-12 20:28:13.004158+00	3
-144304	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00005	2026-12-12 07:06:55+00	C	0.2700	1783.46	481.54	2265.00	2026-12-12 20:28:13.004158+00	0
-144305	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00005	2026-12-12 07:06:55+00	C	0.2700	1976.38	533.62	2510.00	2026-12-12 20:28:13.004158+00	1
-144306	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00005	2026-12-12 07:06:55+00	A	0.0500	1885.71	94.29	1980.00	2026-12-12 20:28:13.004158+00	2
-144307	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00006	2026-12-12 07:14:18+00	C	0.2700	1508.66	407.34	1916.00	2026-12-12 20:28:13.004158+00	0
-144308	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00006	2026-12-12 07:14:18+00	C	0.2700	1251.97	338.03	1590.00	2026-12-12 20:28:13.004158+00	1
-144309	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00006	2026-12-12 07:14:18+00	C	0.2700	2181.10	588.90	2770.00	2026-12-12 20:28:13.004158+00	2
-144310	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00007	2026-12-12 07:46:44+00	C	0.2700	2417.32	652.68	3070.00	2026-12-12 20:28:13.004158+00	0
-144311	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00007	2026-12-12 07:46:44+00	C	0.2700	2468.50	666.50	3135.00	2026-12-12 20:28:13.004158+00	1
-144312	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00008	2026-12-12 07:56:02+00	C	0.2700	3881.89	1048.11	4930.00	2026-12-12 20:28:13.004158+00	0
-144313	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00009	2026-12-12 07:59:20+00	C	0.2700	177.17	47.83	225.00	2026-12-12 20:28:13.004158+00	0
-144314	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00009	2026-12-12 07:59:20+00	C	0.2700	236.22	63.78	300.00	2026-12-12 20:28:13.004158+00	1
-144315	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00009	2026-12-12 07:59:20+00	C	0.2700	354.33	95.67	450.00	2026-12-12 20:28:13.004158+00	2
-144316	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00009	2026-12-12 07:59:20+00	E	0.0000	150.00	0.00	150.00	2026-12-12 20:28:13.004158+00	3
-144317	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00010	2026-12-12 08:00:08+00	C	0.2700	619.69	167.31	787.00	2026-12-12 20:28:13.004158+00	0
-144318	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00010	2026-12-12 08:00:08+00	C	0.2700	590.55	159.45	750.00	2026-12-12 20:28:13.004158+00	1
-144319	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00011	2026-12-12 08:01:59+00	C	0.2700	791.34	213.66	1005.00	2026-12-12 20:28:13.004158+00	0
-144320	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00011	2026-12-12 08:01:59+00	C	0.2700	1573.23	424.77	1998.00	2026-12-12 20:28:13.004158+00	1
-144321	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00012	2026-12-12 08:04:11+00	C	0.2700	645.67	174.33	820.00	2026-12-12 20:28:13.004158+00	0
-144322	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00012	2026-12-12 08:04:11+00	C	0.2700	639.37	172.63	812.00	2026-12-12 20:28:13.004158+00	1
-144323	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00013	2026-12-12 08:29:08+00	C	0.2700	251.97	68.03	320.00	2026-12-12 20:28:13.004158+00	0
-144324	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00013	2026-12-12 08:29:08+00	C	0.2700	944.88	255.12	1200.00	2026-12-12 20:28:13.004158+00	1
-144325	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00013	2026-12-12 08:29:08+00	A	0.0500	319.05	15.95	335.00	2026-12-12 20:28:13.004158+00	2
-144326	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	C	0.2700	1495.28	403.72	1899.00	2026-12-12 20:28:13.004158+00	0
-144327	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	C	0.2700	1495.28	403.72	1899.00	2026-12-12 20:28:13.004158+00	1
-144328	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	A	0.0500	876.19	43.81	920.00	2026-12-12 20:28:13.004158+00	2
-144329	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	A	0.0500	876.19	43.81	920.00	2026-12-12 20:28:13.004158+00	3
-144330	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	E	0.0000	100.00	0.00	100.00	2026-12-12 20:28:13.004158+00	4
-144331	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	C	0.2700	1759.84	475.16	2235.00	2026-12-12 20:28:13.004158+00	5
-144332	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00015	2026-12-12 08:39:06+00	C	0.2700	1964.57	530.43	2495.00	2026-12-12 20:28:13.004158+00	0
-145474	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00006	2026-12-13 09:06:11+00	C	0.2700	1181.10	318.90	1500.00	2026-12-13 19:45:34.578824+00	0
-145475	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00006	2026-12-13 09:06:11+00	E	0.0000	250.00	0.00	250.00	2026-12-13 19:45:34.578824+00	1
-145476	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00007	2026-12-13 09:08:08+00	C	0.2700	1716.54	463.46	2180.00	2026-12-13 19:45:34.578824+00	0
-145477	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	C	0.2700	944.88	255.12	1200.00	2026-12-13 19:45:34.578824+00	0
-145478	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	A	0.0500	2628.57	131.43	2760.00	2026-12-13 19:45:34.578824+00	1
-145479	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	A	0.0500	304.76	15.24	320.00	2026-12-13 19:45:34.578824+00	2
-145480	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	A	0.0500	547.62	27.38	575.00	2026-12-13 19:45:34.578824+00	3
-145481	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	C	0.2700	1492.13	402.87	1895.00	2026-12-13 19:45:34.578824+00	4
-145482	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	A	0.0500	1460.00	73.00	1533.00	2026-12-13 19:45:34.578824+00	5
-145483	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	C	0.2700	786.61	212.39	999.00	2026-12-13 19:45:34.578824+00	6
-145484	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00009	2026-12-13 09:30:03+00	C	0.2700	3110.24	839.76	3950.00	2026-12-13 19:45:34.578824+00	0
-145485	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00009	2026-12-13 09:30:03+00	C	0.2700	5909.45	1595.55	7505.00	2026-12-13 19:45:34.578824+00	1
-145486	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00009	2026-12-13 09:30:03+00	C	0.2700	1220.47	329.53	1550.00	2026-12-13 19:45:34.578824+00	2
-145487	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00009	2026-12-13 09:30:03+00	C	0.2700	901.57	243.43	1145.00	2026-12-13 19:45:34.578824+00	3
-145488	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	C	0.2700	145.67	39.33	185.00	2026-12-13 19:45:34.578824+00	0
-145489	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	C	0.2700	145.67	39.33	185.00	2026-12-13 19:45:34.578824+00	1
-145490	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	E	0.0000	100.00	0.00	100.00	2026-12-13 19:45:34.578824+00	2
-145491	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	C	0.2700	618.11	166.89	785.00	2026-12-13 19:45:34.578824+00	3
-145492	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	C	0.2700	1495.28	403.72	1899.00	2026-12-13 19:45:34.578824+00	4
-145493	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	E	0.0000	50.00	0.00	50.00	2026-12-13 19:45:34.578824+00	5
-146568	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00001	2026-12-14 06:30:43+00	C	0.2700	2523.62	681.38	3205.00	2026-12-14 22:01:33.430618+00	0
-146569	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00001	2026-12-14 06:30:43+00	C	0.2700	141.73	38.27	180.00	2026-12-14 22:01:33.430618+00	1
-146570	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00001	2026-12-14 06:30:43+00	C	0.2700	141.73	38.27	180.00	2026-12-14 22:01:33.430618+00	2
-146571	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00001	2026-12-14 06:30:43+00	E	0.0000	100.00	0.00	100.00	2026-12-14 22:01:33.430618+00	3
-146572	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00001	2026-12-14 06:30:43+00	E	0.0000	1899.00	0.00	1899.00	2026-12-14 22:01:33.430618+00	4
-146578	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00003	2026-12-14 06:41:40+00	E	0.0000	50.00	0.00	50.00	2026-12-14 22:01:33.430618+00	1
-146579	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00004	2026-12-14 06:45:52+00	C	0.2700	1228.35	331.65	1560.00	2026-12-14 22:01:33.430618+00	0
-146580	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00004	2026-12-14 06:45:52+00	A	0.0500	1780.95	89.05	1870.00	2026-12-14 22:01:33.430618+00	1
-146581	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00004	2026-12-14 06:45:52+00	A	0.0500	1747.62	87.38	1835.00	2026-12-14 22:01:33.430618+00	2
-146582	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00005	2026-12-14 06:55:50+00	A	0.0500	833.33	41.67	875.00	2026-12-14 22:01:33.430618+00	0
-146583	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00006	2026-12-14 06:57:46+00	C	0.2700	236.22	63.78	300.00	2026-12-14 22:01:33.430618+00	0
-146584	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00006	2026-12-14 06:57:46+00	E	0.0000	50.00	0.00	50.00	2026-12-14 22:01:33.430618+00	1
-146585	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00006	2026-12-14 06:57:46+00	C	0.2700	203.94	55.06	259.00	2026-12-14 22:01:33.430618+00	2
-146586	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00007	2026-12-14 07:07:57+00	C	0.2700	3354.33	905.67	4260.00	2026-12-14 22:01:33.430618+00	0
-146587	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00007	2026-12-14 07:07:57+00	C	0.2700	1669.29	450.71	2120.00	2026-12-14 22:01:33.430618+00	1
-146588	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00007	2026-12-14 07:07:57+00	C	0.2700	2282.68	616.32	2899.00	2026-12-14 22:01:33.430618+00	2
-146589	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00008	2026-12-14 07:10:52+00	C	0.2700	614.17	165.83	780.00	2026-12-14 22:01:33.430618+00	0
-146590	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00008	2026-12-14 07:10:52+00	C	0.2700	442.52	119.48	562.00	2026-12-14 22:01:33.430618+00	1
-146591	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00008	2026-12-14 07:10:52+00	C	0.2700	854.33	230.67	1085.00	2026-12-14 22:01:33.430618+00	2
-146592	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00009	2026-12-14 07:12:03+00	C	0.2700	551.18	148.82	700.00	2026-12-14 22:01:33.430618+00	0
-146593	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00009	2026-12-14 07:12:03+00	E	0.0000	100.00	0.00	100.00	2026-12-14 22:01:33.430618+00	1
-146594	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00009	2026-12-14 07:12:03+00	C	0.2700	1789.76	483.24	2273.00	2026-12-14 22:01:33.430618+00	2
-146595	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00010	2026-12-14 07:26:23+00	C	0.2700	1984.25	535.75	2520.00	2026-12-14 22:01:33.430618+00	0
-146596	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00011	2026-12-14 07:32:49+00	C	0.2700	1685.04	454.96	2140.00	2026-12-14 22:01:33.430618+00	0
-146597	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00012	2026-12-14 08:32:05+00	C	0.2700	3090.55	834.45	3925.00	2026-12-14 22:01:33.430618+00	0
-146598	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00013	2026-12-14 08:34:41+00	C	0.2700	1889.76	510.24	2400.00	2026-12-14 22:01:33.430618+00	0
-146599	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00013	2026-12-14 08:34:41+00	C	0.2700	866.14	233.86	1100.00	2026-12-14 22:01:33.430618+00	1
-146620	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00021	2026-12-14 10:20:00+00	A	0.0500	944.76	47.24	992.00	2026-12-14 22:01:33.430618+00	4
-146621	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00022	2026-12-14 11:00:38+00	C	0.2700	1535.43	414.57	1950.00	2026-12-14 22:01:33.430618+00	0
-146622	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00022	2026-12-14 11:00:38+00	C	0.2700	933.07	251.93	1185.00	2026-12-14 22:01:33.430618+00	1
-146623	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00022	2026-12-14 11:00:38+00	C	0.2700	1101.57	297.43	1399.00	2026-12-14 22:01:33.430618+00	2
-146624	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00022	2026-12-14 11:00:38+00	A	0.0500	333.33	16.67	350.00	2026-12-14 22:01:33.430618+00	3
-146625	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00023	2026-12-14 11:05:13+00	C	0.2700	287.40	77.60	365.00	2026-12-14 22:01:33.430618+00	0
-146626	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00023	2026-12-14 11:05:13+00	E	0.0000	50.00	0.00	50.00	2026-12-14 22:01:33.430618+00	1
-146627	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00023	2026-12-14 11:05:13+00	C	0.2700	4408.66	1190.34	5599.00	2026-12-14 22:01:33.430618+00	2
-146628	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00024	2026-12-14 11:09:09+00	A	0.0500	719.05	35.95	755.00	2026-12-14 22:01:33.430618+00	0
-146629	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00025	2026-12-14 11:15:41+00	B	0.1800	1211.86	218.14	1430.00	2026-12-14 22:01:33.430618+00	0
-146630	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00026	2026-12-14 11:28:09+00	A	0.0500	8404.76	420.24	8825.00	2026-12-14 22:01:33.430618+00	0
-146631	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00027	2026-12-14 11:29:49+00	C	0.2700	1149.61	310.39	1460.00	2026-12-14 22:01:33.430618+00	0
-146632	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00028	2026-12-14 11:36:49+00	C	0.2700	5811.02	1568.98	7380.00	2026-12-14 22:01:33.430618+00	0
-146633	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00029	2026-12-14 12:01:49+00	C	0.2700	3047.24	822.76	3870.00	2026-12-14 22:01:33.430618+00	0
-146634	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00029	2026-12-14 12:01:49+00	C	0.2700	681.10	183.90	865.00	2026-12-14 22:01:33.430618+00	1
-146635	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00029	2026-12-14 12:01:49+00	C	0.2700	407.09	109.91	517.00	2026-12-14 22:01:33.430618+00	2
-146636	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00029	2026-12-14 12:01:49+00	C	0.2700	422.05	113.95	536.00	2026-12-14 22:01:33.430618+00	3
-146637	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00030	2026-12-14 12:05:11+00	C	0.2700	3267.72	882.28	4150.00	2026-12-14 22:01:33.430618+00	0
-146638	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00030	2026-12-14 12:05:11+00	C	0.2700	2003.94	541.06	2545.00	2026-12-14 22:01:33.430618+00	1
-146639	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00030	2026-12-14 12:05:11+00	A	0.0500	1757.14	87.86	1845.00	2026-12-14 22:01:33.430618+00	2
-146640	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00030	2026-12-14 12:05:11+00	C	0.2700	1846.46	498.54	2345.00	2026-12-14 22:01:33.430618+00	3
 146655	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00032	2026-12-14 12:34:38+00	A	0.0500	-570.48	-28.52	-599.00	2026-12-14 22:01:33.430618+00	11
 146677	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00038	2026-12-14 15:09:46+00	C	0.2700	533.07	143.93	677.00	2026-12-14 22:01:33.430618+00	3
-146678	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00038	2026-12-14 15:09:46+00	A	0.0500	593.33	29.67	623.00	2026-12-14 22:01:33.430618+00	4
-146679	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00038	2026-12-14 15:09:46+00	A	0.0500	547.62	27.38	575.00	2026-12-14 22:01:33.430618+00	5
-146680	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00038	2026-12-14 15:09:46+00	A	0.0500	261.90	13.10	275.00	2026-12-14 22:01:33.430618+00	6
-146681	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00039	2026-12-14 15:22:19+00	C	0.2700	2417.32	652.68	3070.00	2026-12-14 22:01:33.430618+00	0
-146682	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00040	2026-12-14 15:25:06+00	C	0.2700	133.86	36.14	170.00	2026-12-14 22:01:33.430618+00	0
-146696	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	A	0.0500	1233.33	61.67	1295.00	2026-12-14 22:01:33.430618+00	4
-146697	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	C	0.2700	830.71	224.29	1055.00	2026-12-14 22:01:33.430618+00	5
-146698	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	C	0.2700	2000.00	540.00	2540.00	2026-12-14 22:01:33.430618+00	6
-146699	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	A	0.0500	1819.05	90.95	1910.00	2026-12-14 22:01:33.430618+00	7
-146700	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	A	0.0500	523.81	26.19	550.00	2026-12-14 22:01:33.430618+00	8
-146701	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00044	2026-12-14 15:50:22+00	C	0.2700	3661.42	988.58	4650.00	2026-12-14 22:01:33.430618+00	0
-146702	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00045	2026-12-14 15:53:25+00	C	0.2700	641.73	173.27	815.00	2026-12-14 22:01:33.430618+00	0
-146703	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00045	2026-12-14 15:53:25+00	C	0.2700	613.39	165.61	779.00	2026-12-14 22:01:33.430618+00	1
-146704	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00045	2026-12-14 15:53:25+00	C	0.2700	799.21	215.79	1015.00	2026-12-14 22:01:33.430618+00	2
-146705	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00045	2026-12-14 15:53:25+00	C	0.2700	968.50	261.50	1230.00	2026-12-14 22:01:33.430618+00	3
-146706	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	C	0.2700	1181.10	318.90	1500.00	2026-12-14 22:01:33.430618+00	0
-146707	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	C	0.2700	417.32	112.68	530.00	2026-12-14 22:01:33.430618+00	1
-146708	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	E	0.0000	250.00	0.00	250.00	2026-12-14 22:01:33.430618+00	2
-146709	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	A	0.0500	919.05	45.95	965.00	2026-12-14 22:01:33.430618+00	3
-146710	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	C	0.2700	440.16	118.84	559.00	2026-12-14 22:01:33.430618+00	4
-146711	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	A	0.0500	876.19	43.81	920.00	2026-12-14 22:01:33.430618+00	5
-146712	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00047	2026-12-14 16:29:15+00	C	0.2700	1468.50	396.50	1865.00	2026-12-14 22:01:33.430618+00	0
-146713	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00047	2026-12-14 16:29:15+00	C	0.2700	1220.47	329.53	1550.00	2026-12-14 22:01:33.430618+00	1
-146714	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00047	2026-12-14 16:29:15+00	A	0.0500	1949.52	97.48	2047.00	2026-12-14 22:01:33.430618+00	2
-146715	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00047	2026-12-14 16:29:15+00	C	0.2700	354.33	95.67	450.00	2026-12-14 22:01:33.430618+00	3
-146716	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00047	2026-12-14 16:29:15+00	E	0.0000	50.00	0.00	50.00	2026-12-14 22:01:33.430618+00	4
-147834	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00001	2026-12-15 06:40:25+00	C	0.2700	551.18	148.82	700.00	2026-12-16 00:57:03.253104+00	0
-147835	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00002	2026-12-15 06:45:39+00	C	0.2700	519.69	140.31	660.00	2026-12-16 00:57:03.253104+00	0
-147836	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00003	2026-12-15 07:01:33+00	B	0.1800	1993.22	358.78	2352.00	2026-12-16 00:57:03.253104+00	0
-147837	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00004	2026-12-15 07:45:01+00	C	0.2700	4355.12	1175.88	5531.00	2026-12-16 00:57:03.253104+00	0
-147838	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00004	2026-12-15 07:45:01+00	A	0.0500	4761.90	238.10	5000.00	2026-12-16 00:57:03.253104+00	1
-147839	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00005	2026-12-15 07:45:43+00	C	0.2700	1181.10	318.90	1500.00	2026-12-16 00:57:03.253104+00	0
-147840	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00006	2026-12-15 08:08:11+00	A	0.0500	4433.33	221.67	4655.00	2026-12-16 00:57:03.253104+00	0
-147841	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00007	2026-12-15 08:40:00+00	C	0.2700	39.37	10.63	50.00	2026-12-16 00:57:03.253104+00	0
-147842	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00008	2026-12-15 09:06:06+00	C	0.2700	1444.88	390.12	1835.00	2026-12-16 00:57:03.253104+00	0
-147843	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00009	2026-12-15 09:26:03+00	C	0.2700	1193.70	322.30	1516.00	2026-12-16 00:57:03.253104+00	0
-147844	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00010	2026-12-15 09:30:59+00	B	0.1800	4872.88	877.12	5750.00	2026-12-16 00:57:03.253104+00	0
-147845	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00010	2026-12-15 09:30:59+00	A	0.0500	4761.90	238.10	5000.00	2026-12-16 00:57:03.253104+00	1
-147846	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00011	2026-12-15 09:33:26+00	C	0.2700	2822.83	762.17	3585.00	2026-12-16 00:57:03.253104+00	0
-147847	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00012	2026-12-15 09:49:57+00	C	0.2700	639.37	172.63	812.00	2026-12-16 00:57:03.253104+00	0
-147848	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00013	2026-12-15 09:53:24+00	A	0.0500	4285.71	214.29	4500.00	2026-12-16 00:57:03.253104+00	0
-147849	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00014	2026-12-15 09:56:10+00	B	0.1800	5016.95	903.05	5920.00	2026-12-16 00:57:03.253104+00	0
-147850	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00014	2026-12-15 09:56:10+00	C	0.2700	3937.01	1062.99	5000.00	2026-12-16 00:57:03.253104+00	1
-147851	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00015	2026-12-15 10:13:13+00	C	0.2700	751.18	202.82	954.00	2026-12-16 00:57:03.253104+00	0
-147852	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00015	2026-12-15 10:13:13+00	C	0.2700	2318.90	626.10	2945.00	2026-12-16 00:57:03.253104+00	1
-147853	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00015	2026-12-15 10:13:13+00	C	0.2700	2785.83	752.17	3538.00	2026-12-16 00:57:03.253104+00	2
-147854	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00015	2026-12-15 10:13:13+00	C	0.2700	766.14	206.86	973.00	2026-12-16 00:57:03.253104+00	3
-147855	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00016	2026-12-15 10:16:59+00	C	0.2700	6009.45	1622.55	7632.00	2026-12-16 00:57:03.253104+00	0
-147856	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00016	2026-12-15 10:16:59+00	B	0.1800	5932.20	1067.80	7000.00	2026-12-16 00:57:03.253104+00	1
-147857	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00017	2026-12-15 10:48:12+00	C	0.2700	1641.73	443.27	2085.00	2026-12-16 00:57:03.253104+00	0
-147858	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00018	2026-12-15 10:54:41+00	C	0.2700	2347.24	633.76	2981.00	2026-12-16 00:57:03.253104+00	0
-147859	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00019	2026-12-15 11:01:47+00	A	0.0500	1042.86	52.14	1095.00	2026-12-16 00:57:03.253104+00	0
-147860	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00020	2026-12-15 11:53:12+00	C	0.2700	3897.64	1052.36	4950.00	2026-12-16 00:57:03.253104+00	0
-147861	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00020	2026-12-15 11:53:12+00	C	0.2700	2292.91	619.09	2912.00	2026-12-16 00:57:03.253104+00	1
-147862	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00020	2026-12-15 11:53:12+00	C	0.2700	818.90	221.10	1040.00	2026-12-16 00:57:03.253104+00	2
-147863	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00021	2026-12-15 12:21:23+00	C	0.2700	488.19	131.81	620.00	2026-12-16 00:57:03.253104+00	0
-147864	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00021	2026-12-15 12:21:23+00	C	0.2700	1771.65	478.35	2250.00	2026-12-16 00:57:03.253104+00	1
-147865	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00022	2026-12-15 12:25:09+00	C	0.2700	933.07	251.93	1185.00	2026-12-16 00:57:03.253104+00	0
-147866	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00022	2026-12-15 12:25:09+00	C	0.2700	4228.35	1141.65	5370.00	2026-12-16 00:57:03.253104+00	1
-147867	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	C	0.2700	1033.07	278.93	1312.00	2026-12-16 00:57:03.253104+00	0
-147868	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	A	0.0500	914.29	45.71	960.00	2026-12-16 00:57:03.253104+00	1
-147869	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	A	0.0500	3504.76	175.24	3680.00	2026-12-16 00:57:03.253104+00	2
 147870	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	C	0.2700	1495.28	403.72	1899.00	2026-12-16 00:57:03.253104+00	3
 147871	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	C	0.2700	1259.84	340.16	1600.00	2026-12-16 00:57:03.253104+00	4
 147872	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	E	0.0000	100.00	0.00	100.00	2026-12-16 00:57:03.253104+00	5
 147873	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	C	0.2700	1220.47	329.53	1550.00	2026-12-16 00:57:03.253104+00	6
 147874	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	C	0.2700	956.69	258.31	1215.00	2026-12-16 00:57:03.253104+00	7
 147875	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	C	0.2700	707.87	191.13	899.00	2026-12-16 00:57:03.253104+00	8
-147876	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00024	2026-12-15 13:11:03+00	C	0.2700	818.90	221.10	1040.00	2026-12-16 00:57:03.253104+00	0
-147877	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00024	2026-12-15 13:11:03+00	C	0.2700	1456.69	393.31	1850.00	2026-12-16 00:57:03.253104+00	1
-147878	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00025	2026-12-15 13:14:24+00	C	0.2700	834.65	225.35	1060.00	2026-12-16 00:57:03.253104+00	0
-147879	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00025	2026-12-15 13:14:24+00	C	0.2700	879.53	237.47	1117.00	2026-12-16 00:57:03.253104+00	1
-147880	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00026	2026-12-15 13:15:25+00	C	0.2700	511.81	138.19	650.00	2026-12-16 00:57:03.253104+00	0
-147881	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00026	2026-12-15 13:15:25+00	E	0.0000	100.00	0.00	100.00	2026-12-16 00:57:03.253104+00	1
-147882	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00027	2026-12-15 13:37:21+00	C	0.2700	1181.10	318.90	1500.00	2026-12-16 00:57:03.253104+00	0
-147883	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00028	2026-12-15 13:43:52+00	C	0.2700	716.54	193.46	910.00	2026-12-16 00:57:03.253104+00	0
-147884	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00028	2026-12-15 13:43:52+00	C	0.2700	460.63	124.37	585.00	2026-12-16 00:57:03.253104+00	1
-147885	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00029	2026-12-15 13:57:22+00	C	0.2700	629.92	170.08	800.00	2026-12-16 00:57:03.253104+00	0
-147886	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00029	2026-12-15 13:57:22+00	E	0.0000	50.00	0.00	50.00	2026-12-16 00:57:03.253104+00	1
-147887	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00030	2026-12-15 14:00:16+00	A	0.0500	2628.57	131.43	2760.00	2026-12-16 00:57:03.253104+00	0
-147888	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00030	2026-12-15 14:00:16+00	A	0.0500	856.19	42.81	899.00	2026-12-16 00:57:03.253104+00	1
-147889	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00030	2026-12-15 14:00:16+00	A	0.0500	3267.62	163.38	3431.00	2026-12-16 00:57:03.253104+00	2
-147890	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	C	0.2700	2716.54	733.46	3450.00	2026-12-16 00:57:03.253104+00	0
-147891	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	C	0.2700	287.40	77.60	365.00	2026-12-16 00:57:03.253104+00	1
-147892	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	C	0.2700	287.40	77.60	365.00	2026-12-16 00:57:03.253104+00	2
-147893	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	E	0.0000	100.00	0.00	100.00	2026-12-16 00:57:03.253104+00	3
-147894	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	C	0.2700	1385.83	374.17	1760.00	2026-12-16 00:57:03.253104+00	4
-147895	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	C	0.2700	2606.30	703.70	3310.00	2026-12-16 00:57:03.253104+00	5
-147896	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	A	0.0500	1752.38	87.62	1840.00	2026-12-16 00:57:03.253104+00	6
-147897	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	A	0.0500	161.90	8.10	170.00	2026-12-16 00:57:03.253104+00	7
-147898	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00032	2026-12-15 14:35:28+00	C	0.2700	1181.10	318.90	1500.00	2026-12-16 00:57:03.253104+00	0
-147899	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00032	2026-12-15 14:35:28+00	A	0.0500	2952.38	147.62	3100.00	2026-12-16 00:57:03.253104+00	1
-147900	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00032	2026-12-15 14:35:28+00	C	0.2700	212.60	57.40	270.00	2026-12-16 00:57:03.253104+00	2
-147901	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00032	2026-12-15 14:35:28+00	A	0.0500	500.00	25.00	525.00	2026-12-16 00:57:03.253104+00	3
-147902	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00033	2026-12-15 14:43:36+00	C	0.2700	456.69	123.31	580.00	2026-12-16 00:57:03.253104+00	0
-147903	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00033	2026-12-15 14:43:36+00	C	0.2700	740.16	199.84	940.00	2026-12-16 00:57:03.253104+00	1
-147904	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00033	2026-12-15 14:43:36+00	C	0.2700	1220.47	329.53	1550.00	2026-12-16 00:57:03.253104+00	2
-147905	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00033	2026-12-15 14:43:36+00	A	0.0500	633.33	31.67	665.00	2026-12-16 00:57:03.253104+00	3
-147906	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00034	2026-12-15 15:18:25+00	C	0.2700	740.16	199.84	940.00	2026-12-16 00:57:03.253104+00	0
-147907	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00034	2026-12-15 15:18:25+00	A	0.0500	490.48	24.52	515.00	2026-12-16 00:57:03.253104+00	1
-147908	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00035	2026-12-15 15:19:52+00	C	0.2700	275.59	74.41	350.00	2026-12-16 00:57:03.253104+00	0
-147909	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00035	2026-12-15 15:19:52+00	C	0.2700	1944.88	525.12	2470.00	2026-12-16 00:57:03.253104+00	1
-147910	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00035	2026-12-15 15:19:52+00	A	0.0500	714.29	35.71	750.00	2026-12-16 00:57:03.253104+00	2
-147911	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00035	2026-12-15 15:19:52+00	C	0.2700	1259.84	340.16	1600.00	2026-12-16 00:57:03.253104+00	3
-147912	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00036	2026-12-15 15:24:23+00	C	0.2700	666.93	180.07	847.00	2026-12-16 00:57:03.253104+00	0
-147913	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00036	2026-12-15 15:24:23+00	C	0.2700	533.07	143.93	677.00	2026-12-16 00:57:03.253104+00	1
-147914	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00037	2026-12-15 15:33:07+00	C	0.2700	6771.65	1828.35	8600.00	2026-12-16 00:57:03.253104+00	0
-147915	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00038	2026-12-15 15:46:12+00	C	0.2700	611.81	165.19	777.00	2026-12-16 00:57:03.253104+00	0
-147916	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00038	2026-12-15 15:46:12+00	C	0.2700	755.91	204.09	960.00	2026-12-16 00:57:03.253104+00	1
-147917	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00038	2026-12-15 15:46:12+00	C	0.2700	870.08	234.92	1105.00	2026-12-16 00:57:03.253104+00	2
-147918	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00039	2026-12-15 15:50:08+00	C	0.2700	7874.02	2125.98	10000.00	2026-12-16 00:57:03.253104+00	0
-147919	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00039	2026-12-15 15:50:08+00	C	0.2700	2334.65	630.35	2965.00	2026-12-16 00:57:03.253104+00	1
-147920	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00040	2026-12-15 16:38:08+00	C	0.2700	716.54	193.46	910.00	2026-12-16 00:57:03.253104+00	0
-147921	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00040	2026-12-15 16:38:08+00	C	0.2700	1023.62	276.38	1300.00	2026-12-16 00:57:03.253104+00	1
-147922	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00040	2026-12-15 16:38:08+00	E	0.0000	50.00	0.00	50.00	2026-12-16 00:57:03.253104+00	2
-147923	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00040	2026-12-15 16:38:08+00	A	0.0500	714.29	35.71	750.00	2026-12-16 00:57:03.253104+00	3
-147924	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00041	2026-12-15 16:41:48+00	C	0.2700	1039.37	280.63	1320.00	2026-12-16 00:57:03.253104+00	0
-147925	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00041	2026-12-15 16:41:48+00	C	0.2700	366.14	98.86	465.00	2026-12-16 00:57:03.253104+00	1
 \.
 
 
@@ -22692,7 +22788,38 @@ e584c744-3a0e-4306-9111-4c38f497c47d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 c891ff08-1ea8-45ac-b51f-6b2ce2cb9862	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00006	2026-11-22 08:59:24+00	Bankkártya	5110
 93916061-9ba1-437a-a859-471e0b251422	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00007	2026-11-22 09:05:38+00	Bankkártya	4495
 d3725d6d-7341-46ad-bb80-cf28769735f9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00008	2026-11-22 09:08:52+00	Bankkártya	4170
+81bb3e71-7640-4eaf-9e56-482d8ad4095a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00001	2026-12-03 06:14:44+00	Bankkártya	8580
+686a67e1-32d6-4427-857b-3b84ceb6b0d5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00002	2026-12-03 07:44:39+00	Bankkártya	3920
+45faa8ec-84cc-493b-8e41-22c030d35c01	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00012	2026-12-03 10:19:41+00	Bankkártya	2253
+eae7dd72-efec-46ce-a46b-eea37663e5f9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00013	2026-12-03 10:20:15+00	Bankkártya	575
+b60f4553-2381-4f18-a3b1-7e133b6766ee	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00014	2026-12-03 10:36:17+00	Bankkártya	973
+895b33e9-562d-40cf-87f6-f524c516173c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00015	2026-12-03 10:54:17+00	Bankkártya	8558
 e4ada3b6-50c4-4cf7-bf61-6bedb8a29440	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00004	2026-12-01 09:56:57+00	Készpénz	350
+6275faed-3adf-4e76-b67e-d9e4450fae4c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00032	2026-12-03 15:01:41+00	Bankkártya	5497
+c537cae2-3647-4b94-ac10-a684f7249cb7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00033	2026-12-03 15:01:44+00	Bankkártya	5000
+2de56dd5-5341-4ae4-a25d-e13c0811b456	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00042	2026-12-03 15:32:12+00	Bankkártya	1280
+54992010-2ed1-4e63-9d03-75194de295cc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00043	2026-12-03 15:35:17+00	Bankkártya	5123
+c03c4c16-2832-44ac-bf56-99720eade983	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00044	2026-12-03 16:18:02+00	Bankkártya	6890
+eb174182-22d1-4edf-ac38-d8b06a717ab9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00045	2026-12-03 16:20:10+00	Bankkártya	3535
+a643109c-2704-4053-8e19-8f77de5ab409	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00046	2026-12-03 16:38:48+00	Bankkártya	27
+c083cd94-3b1d-41d0-99ef-52d73408b76a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00001	2026-12-04 06:16:16+00	Bankkártya	1300
+d1563543-8761-4df6-b26e-94bfec7c6fad	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00002	2026-12-04 06:49:19+00	Bankkártya	3942
+88fa710c-ae9e-4007-b726-2bf9f8a389a7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00003	2026-12-04 07:03:06+00	Bankkártya	3932
+9f38335f-b4b5-444b-ba04-c82e88506698	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00004	2026-12-04 07:05:42+00	Bankkártya	2004
+6f41745b-82e7-4c0e-a8a5-60d29c695627	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00006	2026-12-04 08:07:17+00	Bankkártya	1825
+12de15cc-5c17-40ed-b038-cda0fedf6acf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00007	2026-12-04 08:09:52+00	Bankkártya	3652
+512cc329-3352-4b70-90c3-26b1d86a3ac1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00008	2026-12-04 08:17:38+00	Bankkártya	1841
+9aac3642-2ef6-48d7-807e-bfd192d0040d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00009	2026-12-04 08:25:57+00	Bankkártya	6183
+02bf4683-fbed-4a22-ae68-9a2269dfb572	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00010	2026-12-04 08:36:50+00	Bankkártya	3560
+3d36a65e-fa9e-4581-aad0-153de5af906d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00011	2026-12-04 08:37:34+00	Bankkártya	3320
+8913f6a7-3da5-44d3-adcc-e33425285e61	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00017	2026-12-04 09:36:57+00	Bankkártya	1480
+95a306be-3fe1-4107-a95a-8907fab78426	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00019	2026-12-04 09:51:52+00	Bankkártya	2165
+892eb3f7-e4bc-4c96-956f-1a569e647be6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00020	2026-12-04 10:10:19+00	Bankkártya	1530
+d46df3cb-aeda-4c36-993d-ad76570253af	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00021	2026-12-04 10:28:03+00	Bankkártya	2000
+1241d21a-01e0-4b78-b5fb-aa1184ea954d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00022	2026-12-04 10:41:22+00	Bankkártya	5617
+07ab618a-2441-4540-9187-f5ab0dea3dc1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00023	2026-12-04 10:42:23+00	Bankkártya	4705
+837a1f1d-2df5-4911-a10e-43e9fd74850f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00024	2026-12-04 10:42:53+00	Bankkártya	1930
+d5cc0659-52b7-40db-8941-42c1805c860e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00025	2026-12-04 10:45:46+00	Bankkártya	12193
 e37b825a-299c-46d3-aab1-a3bc0048b678	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4042/00017	2026-09-24 11:12:34+00	Bankkártya	3813
 0d05b5d2-2bf5-4538-9a7c-0949cf40daf6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4042/00027	2026-09-24 13:24:51+00	Bankkártya	9345
 a072789f-a27c-4a25-b59d-4a2152e789df	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4042/00028	2026-09-24 13:59:50+00	Bankkártya	4845
@@ -22749,6 +22876,10 @@ d094c542-dbc9-41cb-badf-72c951cdb173	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 2197a678-5dd8-473e-afdc-5f9591e30bdf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4043/00041	2026-09-25 15:16:21+00	Bankkártya	1099
 154f3ad0-1c70-4e85-892a-6f116f4a9fdd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4046/00001	2026-09-28 05:26:48+00	Készpénz	450
 d4874f11-a66d-4c01-ad69-b47c7fe5763b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4046/00002	2026-09-28 05:48:46+00	Bankkártya	11089
+a721d520-69e7-4b27-9cca-2ab47fd72114	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00026	2026-12-04 11:20:30+00	Bankkártya	525
+2c6c7c47-1165-4b9f-bf9a-8739acdd8b3b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00027	2026-12-04 11:20:56+00	Bankkártya	415
+a4a7b78c-b581-4888-8f21-9a0cfaafaed0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00028	2026-12-04 11:38:00+00	Bankkártya	6331
+c5ff9a3c-7707-48dd-af17-586348eca796	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00029	2026-12-04 11:42:32+00	Bankkártya	515
 316f2e7b-e8cf-4ce4-af9d-ea0b6431ac95	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4034/00013	2026-09-16 11:26:30+00	Készpénz	8180
 147f047a-775b-422b-ad72-24a08242f0ae	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4034/00014	2026-09-16 11:42:58+00	Bankkártya	6544
 52bd38e3-ddb4-4ccd-a596-dc8284d2a9d4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4034/00015	2026-09-16 11:49:39+00	Bankkártya	1040
@@ -22770,6 +22901,10 @@ e2c6a41c-5e99-4bcf-abb0-2228938dc671	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 a61365a0-9472-469c-83b4-10db2ff13316	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4035/00018	2026-09-17 09:27:51+00	Bankkártya	2425
 436b3b50-faff-4ff3-a838-6bf467f01fbc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4035/00019	2026-09-17 09:35:15+00	Bankkártya	3945
 11480dc5-0316-461f-b178-f21dc910a3a2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4035/00020	2026-09-17 10:38:01+00	Bankkártya	2900
+32217afd-f7b7-4469-b6bb-017f49948b71	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00030	2026-12-04 11:55:29+00	Bankkártya	1000
+a3077279-8650-4099-9e29-2ab9937ea983	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00031	2026-12-04 11:55:42+00	Bankkártya	250
+1b3711d6-0606-4896-ba2e-a4054cc1edb8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00032	2026-12-04 12:27:44+00	Készpénz	2135
+46041b8c-931d-44c5-b4b6-b5132799996b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00033	2026-12-04 12:32:36+00	Bankkártya	8198
 adbc6488-c100-495d-84ea-8b756f9a478c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4044/00019	2026-09-26 09:38:45+00	Bankkártya	3523
 59cbc949-3818-4644-b1dd-833f617098ca	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4044/00020	2026-09-26 09:49:30+00	Készpénz	5600
 d4d57abb-17a3-451c-b11f-fcdc51294191	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4044/00021	2026-09-26 09:56:23+00	Bankkártya	2365
@@ -22784,6 +22919,12 @@ a894f581-5c88-40cc-8200-a508e3ed9308	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 a244922e-f907-40b9-b380-27eb1fbd49c3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4054/00023	2026-10-06 14:49:42+00	Bankkártya	1759
 1da3300d-e97f-44c3-9fa1-a4510cd3c238	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4054/00024	2026-10-06 15:01:58+00	Bankkártya	4170
 c2273b47-4a7f-4cc6-86de-8f488969792e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4054/00025	2026-10-06 15:18:23+00	Bankkártya	1205
+f2dee41a-3f8a-4e45-995d-019975682a51	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00034	2026-12-04 12:34:38+00	Bankkártya	3030
+3905ae0a-20cf-476c-94d5-d4d26ffdfdd4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00035	2026-12-04 12:49:33+00	Bankkártya	4091
+68330d78-3af7-401b-8509-289130dbc86f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00036	2026-12-04 13:27:39+00	Bankkártya	2350
+f506e7ec-8614-43a5-9c80-3dad81f0cc7c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00040	2026-12-04 14:24:29+00	Bankkártya	7817
+5ac99db4-f0e6-4ca6-b0ef-e4cfc675923c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00041	2026-12-04 14:40:44+00	Bankkártya	4100
+e2cb3443-214e-45d4-91d6-5b0b082a4632	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00042	2026-12-04 14:56:47+00	Bankkártya	1250
 30a5d677-856a-4118-bc58-76ea59715265	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4046/00021	2026-09-28 12:03:07+00	Bankkártya	912
 01896815-ca8c-479a-8c96-5a933fe57a3c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4046/00022	2026-09-28 12:08:35+00	Bankkártya	3090
 0adc0092-61e7-4966-a254-4395cd2204cc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4046/00023	2026-09-28 12:24:25+00	Bankkártya	7779
@@ -22833,6 +22974,10 @@ a14a3dd8-e6f3-4341-a7a9-ea10b69977a2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 bf8cfabd-ce88-4764-8d27-b822a7e71b6d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4068/00027	2026-10-19 15:38:07+00	Bankkártya	5720
 95ebb886-9e3b-4ceb-904c-65da0276c477	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4068/00028	2026-10-19 15:48:46+00	Bankkártya	675
 c949418a-fa6a-4cf1-a88c-4bfdb5c9a905	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4069/00001	2026-10-20 05:39:27+00	Bankkártya	13592
+65064c47-dcdf-4581-b345-6a5de2c238cc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00043	2026-12-04 15:11:34+00	Bankkártya	640
+6a7a2f98-999c-43c0-8db6-0a9fdf85d93c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00044	2026-12-04 15:22:13+00	Bankkártya	3425
+ad4cee7a-793e-4143-b206-c0f8d8896061	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00045	2026-12-04 15:26:25+00	Bankkártya	1670
+35390b7e-28b7-49b6-8872-6c15145b0edd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00046	2026-12-04 15:29:27+00	Bankkártya	3360
 b8e64f07-d61e-4fdb-b61f-c7c75b6d131d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00003	2026-11-02 07:02:44+00	Készpénz	910
 d85c390b-87c7-44df-b728-085c8b1cecfe	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4081/00004	2026-11-02 07:41:02+00	Bankkártya	1855
 29215545-e2a1-4c43-bb6b-3882a0e29a82	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00012	2026-11-07 08:41:54+00	Bankkártya	2375
@@ -22840,6 +22985,9 @@ d85c390b-87c7-44df-b728-085c8b1cecfe	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 f554e044-aa37-4035-9a0a-43c1c3060cd4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00014	2026-11-07 08:58:14+00	Bankkártya	12261
 aee81909-ea92-4f00-9e63-7c1c09129be8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00015	2026-11-07 09:07:06+00	Bankkártya	2080
 a8b96e6a-3260-4303-9023-afec17743b95	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00010	2026-11-11 09:54:46+00	Készpénz	3000
+7e6f6bd4-b507-4738-8ef8-733c7e4ced98	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00047	2026-12-04 15:55:28+00	Bankkártya	4327
+b895d600-d10c-4a02-b21b-820c8b97915e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00048	2026-12-04 16:27:11+00	Bankkártya	1000
+86061dab-5d07-4202-aae8-71a59fcf9c59	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00049	2026-12-04 16:46:13+00	Bankkártya	23446
 768f3ea5-76fb-47e5-b0fb-fcb7630a8afe	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00020	2026-11-25 10:47:26+00	Készpénz	0
 df216cbc-6a92-422f-88b8-adb711093dae	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00018	2026-11-13 11:36:51+00	Bankkártya	1410
 ed4435d4-61a7-4461-bce1-5b5c5a411f6d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4093/00019	2026-11-13 11:54:10+00	Készpénz	1550
@@ -22884,6 +23032,11 @@ f6a10ed5-6be0-4188-8603-2e2cca09f4d4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 b93b641b-5464-4e38-a31a-e7045fec6cc8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00006	2026-11-03 09:19:33+00	Bankkártya	1335
 64a6c8a8-46f5-4ece-bf97-69dca3ca0e7a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00007	2026-11-03 10:00:48+00	Bankkártya	4150
 82601ca2-f3be-4d52-abe4-e9ecfea90fcd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00008	2026-11-03 11:01:46+00	Bankkártya	5000
+77fcfa8d-6fc4-48f9-917c-b669dfef825f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00001	2026-12-05 07:18:07+00	Bankkártya	4155
+2421bc26-e070-45c2-8568-23a43f708fd5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00002	2026-12-05 07:40:23+00	Bankkártya	4102
+3f3924dd-b787-48d7-be0c-a301443a4951	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00003	2026-12-05 07:47:40+00	Bankkártya	8720
+1906fe52-75f7-4f08-8159-8f7b0a4a798c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00004	2026-12-07 07:02:53+00	Bankkártya	4470
+11033d53-b996-4f73-b9d0-1cd822555190	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00005	2026-12-07 07:05:51+00	Bankkártya	1600
 ffc4c914-04ea-4f66-89a4-296cca416d43	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4070/00022	2026-10-21 11:35:22+00	Bankkártya	3001
 b0b44e05-b89e-4add-b7c6-10fac8b14376	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4070/00023	2026-10-21 11:42:57+00	Készpénz	1125
 d4c3cb3d-05e4-4f72-8312-97bac509ffcc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4070/00024	2026-10-21 12:17:45+00	Bankkártya	5440
@@ -22903,7 +23056,12 @@ dd202168-9046-4e98-ab22-3b5a21baf13f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 49823470-5d8f-47d6-9cb2-f68f610f4804	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4070/00029	2026-10-21 13:38:28+00	Bankkártya	2503
 a4060169-1f86-4773-a2f1-8dcfd4dfa73d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4070/00030	2026-10-21 13:46:27+00	Bankkártya	2952
 6950c92e-759d-42c7-a177-6087500006d1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4070/00031	2026-10-21 14:20:31+00	Bankkártya	9139
+18a595b3-ef38-46cc-8d10-7ca742e39e15	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00006	2026-12-07 07:18:26+00	Bankkártya	1435
 31283c2b-6d08-4412-bae3-988d589d00c5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4055/00007	2026-10-07 08:47:07+00	Bankkártya	2040
+b32c0a4e-e9e3-4c3e-afa9-6a3ae796400f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00007	2026-12-07 07:34:15+00	Bankkártya	10250
+a5cc76ee-5332-4f18-a58b-6af42b4b0978	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00008	2026-12-07 08:05:01+00	Bankkártya	3067
+f27cc07c-7507-483c-991e-09c45cbda71b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	Bankkártya	15290
+9d471fd5-99f1-4922-89ac-f4c14a1c475b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00020	2026-12-07 10:37:26+00	Készpénz	2615
 ef4422c9-e2ff-4391-9635-7502f7c3123c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4046/00003	2026-09-28 07:13:41+00	Bankkártya	8148
 8fdfa9ce-0d1b-4067-a3e5-83f3e4f5cf22	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4046/00004	2026-09-28 07:15:48+00	Bankkártya	4047
 1a032df6-bfb9-479d-afd6-1d5117615206	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4046/00005	2026-09-28 08:27:20+00	Bankkártya	2500
@@ -22944,6 +23102,34 @@ dff478af-050c-4b2f-b405-151e52cbc6ba	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 2efef883-60b0-4756-ae3c-51038d3a1625	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00010	2026-10-08 08:46:09+00	Bankkártya	6808
 a60bbd28-6163-408c-a4e2-e0352589b029	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00011	2026-10-08 08:57:19+00	Bankkártya	2665
 7de47c92-e0c3-4b6b-aaad-b45be41b7782	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00012	2026-10-08 09:04:19+00	Készpénz	4945
+601bc1a6-4819-479d-9a4e-a594c5eaaaa4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00021	2026-12-07 10:49:56+00	Készpénz	4380
+ae7e7a78-644a-4deb-bc96-a89eaef486ca	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00022	2026-12-07 10:51:25+00	Bankkártya	4071
+65943fa3-8e94-472b-851c-8401c8df6c26	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00023	2026-12-07 10:53:32+00	Bankkártya	905
+04ad9422-7972-449c-8178-46d5106a9c03	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00024	2026-12-07 10:55:18+00	Bankkártya	2803
+4d698c22-50de-4a18-9398-d5d5568a0a46	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00026	2026-12-07 11:01:45+00	Bankkártya	5554
+1ff413bc-c2ad-4c07-a17a-cf19bcac5611	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00027	2026-12-07 11:38:51+00	Bankkártya	2140
+36b3769c-020a-4cc3-9717-26a732d9c1b3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00028	2026-12-07 11:49:15+00	Bankkártya	8630
+bab476e3-cab9-4626-8081-e7083a1fa1ee	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00029	2026-12-07 12:19:54+00	Készpénz	5040
+534cdadb-89f3-4f04-b816-b7875217442d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00030	2026-12-07 12:34:11+00	Bankkártya	2045
+c630adb7-8188-4cbd-9554-efc364a08999	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00031	2026-12-07 13:04:46+00	Bankkártya	1100
+e605de7b-428c-4b49-b678-c5dfd3b0afc1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00032	2026-12-07 13:36:05+00	Bankkártya	4280
+dabad3b5-cb78-408b-8211-9e6e10a52c91	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00033	2026-12-07 13:44:05+00	Bankkártya	1670
+35f3115e-a65c-49eb-9cf4-72d2898e91e8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00011	2026-12-09 08:40:05+00	Bankkártya	1550
+f4d5d97e-3180-4e99-b3d7-c05b1da4273f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00012	2026-12-09 09:01:50+00	Bankkártya	13710
+135694b3-fcdf-4997-b8b0-6121b9beb5b1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00013	2026-12-09 09:15:41+00	Bankkártya	885
+b07adc6c-8798-4241-94e3-12b44815a275	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00014	2026-12-09 09:23:00+00	Bankkártya	8487
+7e918b4d-8300-431c-95cf-c9fbbc50b035	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00015	2026-12-09 09:59:18+00	Készpénz	13490
+1ae150b9-c65e-4813-9cbb-2e9b85a7730c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00016	2026-12-09 10:44:38+00	Bankkártya	11184
+93c8a68c-7306-4079-a027-8017aaf3c32f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	Bankkártya	3000
+0b9671e9-7b48-4995-93c1-56b7e94dc17a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00018	2026-12-09 11:00:44+00	Bankkártya	480
+b92e462a-2e6b-44d5-a296-a02cf1ec8106	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00019	2026-12-09 11:35:26+00	Bankkártya	4818
+9d8ed6e0-8697-4b82-ad9f-43c4e8d2f003	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	Készpénz	11730
+799d08e5-bfb4-4cdd-a852-e8c29e60371f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00021	2026-12-09 11:54:25+00	Bankkártya	4130
+0a443f0b-bccb-4d15-befd-719a60fa1cf2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00022	2026-12-09 12:16:10+00	Bankkártya	5235
+5a073d2e-296d-4783-a024-ce6c177f54da	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00023	2026-12-09 13:00:08+00	EGYEB-UTALVÁNY	2675
+fe5206f9-ba78-49d2-9c25-8cfbf885f735	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00024	2026-12-09 13:26:52+00	Bankkártya	985
+58d1fb3e-9e32-411a-b1a1-f96b5d628688	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00025	2026-12-09 13:32:32+00	Bankkártya	6000
+a8a1383e-3143-4169-8f37-3684604e6020	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00026	2026-12-09 13:37:52+00	Bankkártya	3820
 52afeeca-948c-4932-a841-0e2c592da3c8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00013	2026-10-08 09:09:56+00	Bankkártya	500
 ee4a5ce0-765b-4211-b630-f99593dcbd85	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4052/00006	2026-10-04 07:51:34+00	Bankkártya	2968
 10263c68-54dc-49fb-8077-f1b06e44a5a7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4052/00007	2026-10-04 08:35:08+00	Bankkártya	6980
@@ -22959,6 +23145,7 @@ f9d0177a-2e92-421d-92e9-79653e9c6534	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 527afe52-bb25-47ca-a26b-aaf0e7b1c1d0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4053/00030	2026-10-05 15:17:05+00	Bankkártya	3365
 3d021609-0354-4c5d-b7a0-e218f0d189ac	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00016	2026-10-08 09:42:56+00	Készpénz	1895
 7809c946-5a58-46b9-82f4-9b77377417b9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00017	2026-10-08 09:45:06+00	Készpénz	4130
+e2d8557d-1003-43a6-91cf-cdac7fca9dd0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00025	2026-12-07 10:56:18+00	Készpénz	5155
 530e5397-545c-45b2-9ad1-25f56fbaed95	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00022	2026-10-24 08:41:36+00	Bankkártya	2390
 a37791b8-1ad9-4f98-a1b9-d0c9f2363163	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00023	2026-10-24 08:47:34+00	Bankkártya	10045
 9a3cc704-ae6c-498b-afaa-0017d4244487	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00024	2026-10-24 08:50:11+00	Bankkártya	4046
@@ -22972,6 +23159,23 @@ e5078748-1842-446c-9211-b834d3fbdc84	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 e62c6f8d-3910-4ffe-a011-bdc155dc9986	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00032	2026-10-24 09:51:41+00	Készpénz	9900
 b8967543-005f-4f97-805e-20100096a5bf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00033	2026-10-24 09:57:14+00	Készpénz	1500
 76145c07-e758-4ff9-9675-3b5d89d3a496	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00035	2026-10-24 10:23:42+00	Készpénz	4620
+e942ed84-7ab3-46a1-8ed5-5e1cff631b29	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00027	2026-12-09 13:44:53+00	Bankkártya	18993
+207da06e-d46c-454b-a9e6-a9ebd5e71d87	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00032	2026-12-09 14:34:50+00	Bankkártya	9505
+ba2dce0d-592a-4895-9441-b3be9a39d3c8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00033	2026-12-09 14:37:06+00	Bankkártya	2739
+a88e5527-1d1a-46b5-afd3-11852e044730	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00034	2026-12-09 14:39:53+00	Készpénz	0
+3e8126bb-d854-4553-98ce-6f125e89bf07	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00035	2026-12-09 15:30:33+00	Bankkártya	6045
+e0084d95-e735-4e91-ac40-e9271295c149	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00036	2026-12-09 15:37:35+00	Bankkártya	1790
+f8c8a404-878b-4b39-9d52-edc90ff49074	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00001	2026-12-10 06:26:51+00	Bankkártya	12150
+cb2c8c3e-dd7c-460a-b8c7-68fe91501e01	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00002	2026-12-10 07:11:50+00	Bankkártya	650
+f1952920-aa67-4a00-a64c-93cdd80c2c58	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00003	2026-12-10 07:22:52+00	Bankkártya	1750
+15de5a2b-1131-42eb-95cb-e00a9d8e00c6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00004	2026-12-10 07:34:46+00	Bankkártya	640
+d14e43c3-4a02-4485-a52e-9a2f9f4aa85b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00005	2026-12-10 08:09:02+00	Bankkártya	700
+c974db8c-fdf9-4a94-aae9-e603bbf40d8d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00006	2026-12-10 08:21:08+00	Bankkártya	700
+87268c05-12cb-4a64-bc50-ed0b300cfbad	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00007	2026-12-10 08:31:41+00	Bankkártya	1350
+67abd756-e543-4ad2-b9b6-914803f24848	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00008	2026-12-10 08:49:42+00	Bankkártya	7848
+5d1220b8-be38-43a3-ab0d-d7dac6c1c9a3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00009	2026-12-10 09:36:48+00	Bankkártya	1353
+2597f679-561c-4492-b00c-743dfb68603c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00012	2026-12-10 10:14:40+00	Bankkártya	1440
+e27cdc89-a861-46b0-91cf-a81608883c9c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00013	2026-12-10 10:27:50+00	Bankkártya	4600
 6f9e48ce-bcb4-4ebb-9877-d57df4e5be73	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4056/00018	2026-10-08 09:47:02+00	Bankkártya	1217
 7cc20720-1b3c-4447-9e5b-2851ef92f69a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00031	2026-10-26 13:29:16+00	Bankkártya	2400
 b5250857-d4fa-4ec6-aa4a-f64f6cb1c8b8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00032	2026-10-26 14:01:59+00	Bankkártya	1305
@@ -22986,7 +23190,15 @@ bd19e9c5-4421-4899-abf1-b55f4e8dfff6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 ab26f5ea-c780-4b15-9a62-72f2d2b0589e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00041	2026-10-26 15:46:23+00	Bankkártya	2825
 7bb3c0ea-708b-4ea6-8d92-92c316f66971	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00042	2026-10-26 16:06:42+00	Bankkártya	1240
 a198034b-e1f7-4331-89a5-040ec15904df	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4075/00043	2026-10-26 16:06:49+00	Bankkártya	1950
-e2d8557d-1003-43a6-91cf-cdac7fca9dd0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00025	2026-12-07 10:56:18+00	Készpénz	5155
+e6313df6-44cd-4062-8e2e-d493e2fd2d94	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00014	2026-12-10 10:32:42+00	Bankkártya	9120
+6490dd07-3f8a-487a-95e7-8fb1bcce79b1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00015	2026-12-10 10:42:03+00	Bankkártya	4612
+40778ab9-2bc6-47fe-8be6-c1080b09d95d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00016	2026-12-10 10:44:20+00	Bankkártya	4640
+1dcaeabc-902b-46cf-9f6e-dd743471844f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00017	2026-12-10 10:48:40+00	Bankkártya	3300
+0325d6b5-a9ce-473b-b019-a1bbeb70bb6c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00018	2026-12-10 11:00:21+00	Bankkártya	4130
+10bfb62f-56db-47cc-ac6c-e3b77444bbfe	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00019	2026-12-10 11:06:14+00	Bankkártya	7381
+69934296-d32d-456a-b38b-725d8eb5231c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00020	2026-12-10 11:29:45+00	Bankkártya	4890
+58e70c5a-0ada-4f94-855a-9c62c7e57024	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00021	2026-12-10 11:30:21+00	Bankkártya	1640
+2e83eda4-127f-44d7-9187-44350ce69949	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00039	2026-12-10 16:31:24+00	Bankkártya	2930
 05f50d9b-9f38-4623-aae1-7abce75e2dc1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4048/00007	2026-09-30 07:42:19+00	Készpénz	3990
 db81a6ca-a6d5-4060-9457-c6b034d69c2e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4048/00008	2026-09-30 08:00:25+00	Bankkártya	10515
 fa2fa722-fbea-4632-a422-432205a5571f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4048/00009	2026-09-30 08:41:42+00	Bankkártya	5601
@@ -23110,9 +23322,20 @@ b9441281-d30e-4138-a488-6d3d3e89fde7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 8d03553b-1bca-4902-9887-f415e9b0b867	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00040	2026-11-06 13:42:42+00	Bankkártya	592
 f233c176-aaf0-4ab6-a07e-8823d37b0ea4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00041	2026-11-06 13:43:42+00	EGYEB-UTALVÁNY	6850
 97bde06a-3164-43e6-88cb-93e7213ef7c5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00042	2026-11-06 13:48:34+00	Bankkártya	7097
+b767fed8-1ded-4199-9e04-d47c3e557aba	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00002	2026-12-11 06:20:35+00	Bankkártya	1197
 8375167c-9de8-43f2-a52e-add945ef1b8b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4080/00026	2026-10-31 10:38:14+00	Bankkártya	2840
+3f485df2-c9f3-427b-a44f-c2a5b73127c1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00003	2026-12-11 06:43:40+00	Bankkártya	14489
+7f6135e7-1e5e-4bb5-8965-892dbe852cd5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00004	2026-12-11 06:49:19+00	Bankkártya	640
 683f22b3-c69f-4142-824e-48af1cd57941	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00046	2026-10-28 15:19:36+00	Készpénz	1885
 c2db8d7d-3bb2-4e59-a6b2-9e90f0dd5f15	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00047	2026-10-28 15:26:17+00	Bankkártya	1510
+c1f53f68-4393-4544-bdde-1212c7818aa7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00005	2026-12-11 07:08:56+00	Bankkártya	7737
+ca1876b2-46f6-47d1-9248-62db665f4072	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00006	2026-12-11 07:11:22+00	Bankkártya	9890
+0ff184fd-7285-48e0-9791-a463152da80f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00007	2026-12-11 07:26:37+00	Bankkártya	4870
+dccafaba-24ef-43e5-9ce1-c61efd00f7b3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00008	2026-12-11 08:15:08+00	Bankkártya	4544
+141fc620-7b8a-487e-a891-e832a07c8407	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00010	2026-12-11 08:40:59+00	Bankkártya	2300
+d9530d78-112c-49b9-8258-5cfb81f7d357	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00011	2026-12-11 08:42:44+00	Bankkártya	3725
+aaa604b1-84b2-4233-8c1b-a504b6a3d738	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00012	2026-12-11 09:07:22+00	Bankkártya	2640
+d38655fb-aa38-46a3-91a5-e4a48c66830d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00013	2026-12-11 09:08:33+00	Bankkártya	1010
 d7077934-8560-4ed3-99c0-a26efa2855a3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4050/00050	2026-10-02 15:23:01+00	Bankkártya	3430
 8ce53c01-e404-46fd-ac16-37d3f0788952	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4061/00014	2026-10-13 10:30:30+00	Bankkártya	3350
 0452c412-6f14-4648-bd1c-75c9e961b77b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4061/00015	2026-10-13 10:40:38+00	Bankkártya	700
@@ -23310,7 +23533,17 @@ c94b1675-acbc-4208-b96b-056a77921041	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 6a2f45f0-4e8b-4db2-ae6e-a416439faedd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4069/00045	2026-10-20 15:54:19+00	Bankkártya	636
 04e66455-365b-479b-a2c9-522675e58fdc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4069/00046	2026-10-20 15:56:33+00	Bankkártya	4860
 543a844d-440a-42d6-baec-acfb28ed3aea	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00005	2026-12-04 07:52:37+00	Készpénz	5660
+1f9e8611-476b-4671-980c-376ba01f6db3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00014	2026-12-11 09:14:37+00	Bankkártya	970
+2725fbb8-b508-4a8a-9594-28d040266fe6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00015	2026-12-11 09:39:10+00	Bankkártya	4766
+5e759064-1af7-4e31-bc84-64ca1b37eef5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00016	2026-12-11 09:52:16+00	Bankkártya	2210
+03e9856d-362f-456f-9d6c-04dcdec01f4f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00017	2026-12-11 10:27:30+00	Bankkártya	2342
+46e06c36-4d31-4ad6-ba1d-15501dbfaa08	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00018	2026-12-11 10:40:46+00	Bankkártya	1239
+ce5bafd7-68b1-498f-bc0a-de9b9bda461a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00019	2026-12-11 11:00:07+00	Bankkártya	3876
+38c99a36-1846-4f7f-b552-0c6820414796	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00020	2026-12-11 11:06:01+00	Bankkártya	2935
+7ff5b2f3-bb46-48c1-ba5b-1b9b98b0dbdf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00022	2026-12-11 11:26:22+00	Bankkártya	7991
+a2376473-cae8-468b-8d40-e1ef2c6f6cfd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00023	2026-12-11 11:26:59+00	Bankkártya	1630
 73b7666f-2824-4770-98e7-d40b3ee69c05	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4071/00003	2026-10-22 06:31:29+00	Készpénz	1960
+e75bd8c7-c805-49c7-834c-e3df7ae9a2a2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00024	2026-12-11 11:29:32+00	Bankkártya	4982
 eaa865d4-452d-4d20-bb3c-8eb83c5a2638	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4063/00045	2026-10-15 15:25:10+00	Bankkártya	1150
 1dcf5238-5af9-435f-a740-3aaeaed797ed	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4064/00001	2026-10-16 05:11:46+00	Bankkártya	5325
 c7837df2-a78b-4640-92de-2e0aad15ae34	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4069/00034	2026-10-20 13:36:34+00	Készpénz	4690
@@ -23328,6 +23561,7 @@ e43cd146-e049-497d-a5e9-ca7f8bc4d0d7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 f16a5c69-0f1e-47d4-a779-eaf9f1e33494	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4054/00011	2026-10-06 10:13:42+00	Bankkártya	1040
 5dfb6828-4419-4d8d-a1d4-a08c65bae46a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4054/00012	2026-10-06 10:29:54+00	Készpénz	1340
 021307a1-f96a-4b78-bbe6-648aef15659f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4054/00016	2026-10-06 13:09:12+00	Bankkártya	3335
+f87d69aa-6558-42de-b32a-7161ed77c5e0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00025	2026-12-11 11:33:02+00	Bankkártya	10232
 c10f5844-66d2-4ce3-ac3a-4dddb03a2f18	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4054/00013	2026-10-06 10:31:53+00	Bankkártya	890
 5655367e-a9ba-4b24-bac7-ce5d91ed297a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4054/00014	2026-10-06 11:19:31+00	Bankkártya	2654
 ed59d903-2f41-4651-a01b-1faae2eb9977	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4054/00015	2026-10-06 11:21:41+00	Készpénz	6595
@@ -23336,6 +23570,23 @@ ed59d903-2f41-4651-a01b-1faae2eb9977	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 e7dae70e-b697-40ec-b682-5fa15527fe4d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4053/00008	2026-10-05 09:14:23+00	Készpénz	5615
 e06d7358-8fbd-4c8a-9911-ab8c69d32661	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4053/00009	2026-10-05 09:31:14+00	Bankkártya	2205
 7bf22ef0-3763-42ad-abb9-d76cf1471910	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00029	2026-11-19 14:46:31+00	Készpénz	745
+bdddee14-bef8-4bc6-9ddd-3fa77173b673	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00026	2026-12-11 11:52:45+00	Bankkártya	9445
+66f0b410-8829-4d61-82cd-7e15f284890a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00027	2026-12-11 11:56:13+00	Bankkártya	7127
+f8a9697b-f0cb-4b51-8dd3-da98a1e8023e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00028	2026-12-11 12:17:52+00	Bankkártya	4100
+a25c376d-dcba-43dd-b9fb-ea0265fc58af	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00029	2026-12-11 12:19:02+00	Bankkártya	2349
+d87b3f46-941c-4d22-8bae-ce89bfac91ef	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00030	2026-12-11 12:33:45+00	Bankkártya	3910
+1ce2437a-903b-4789-b0f4-77a3c5b2237a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00031	2026-12-11 12:36:26+00	Bankkártya	1981
+39a34052-227c-45a8-a4a0-271ea1109137	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00032	2026-12-11 12:47:09+00	Bankkártya	8255
+457153cd-46e5-48f5-ae4e-00830dcc24fe	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00033	2026-12-11 12:59:01+00	Készpénz	840
+8b010b5a-36d8-4b41-b226-a40b22677c94	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00034	2026-12-11 13:12:55+00	Készpénz	750
+92fd668b-2254-40c1-967c-1e199fc7273e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00003	2026-12-12 07:01:54+00	Bankkártya	2430
+a7a8d646-ae7b-4935-aca9-95dbea90d0df	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00004	2026-12-12 07:04:19+00	Bankkártya	6715
+6a6f2ab8-f371-4093-9b32-638b24ae8af5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00005	2026-12-12 07:06:55+00	Bankkártya	6755
+be8d9ef1-296d-4ebc-9c7b-e71266e139f0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00006	2026-12-12 07:14:18+00	Bankkártya	6276
+64ec6500-2f74-439b-9532-c40a4c3479b4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00007	2026-12-12 07:46:44+00	Készpénz	6205
+72708af0-e647-4194-a7d4-4f5276d2ee0d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00008	2026-12-12 07:56:02+00	Bankkártya	4930
+35fd5211-8425-4399-aba5-8133e7b163dc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00009	2026-12-12 07:59:20+00	Bankkártya	1125
+df3bfa09-dc82-4c24-95af-59448f92f83e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00010	2026-12-12 08:00:08+00	Bankkártya	1537
 3e957ae7-4aaf-45f8-be53-b2e6b6ee9afe	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00007	2026-11-05 09:30:07+00	Bankkártya	3145
 2e7a4c1a-0127-4201-a57f-bd55a855c45e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00008	2026-11-05 09:33:50+00	Bankkártya	13667
 79ed5617-7919-48a0-8609-1de2f691e9ea	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00009	2026-11-05 09:52:41+00	Bankkártya	11050
@@ -23351,6 +23602,18 @@ cfdef074-2e97-4437-bfae-40be209ba8a8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 73ec687e-9d4c-410b-b6a6-a5817e4d89df	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4071/00014	2026-10-22 08:52:50+00	Készpénz	5320
 c077f6e5-336b-4d3e-83b5-c4301837366f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4071/00031	2026-10-22 13:20:04+00	Készpénz	5360
 16e94a8b-c6a7-4c49-af38-0cb382e7b988	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4071/00032	2026-10-22 13:23:53+00	Bankkártya	1623
+7cbf9bf5-6f4b-4c43-90e3-7650b8963a5d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00011	2026-12-12 08:01:59+00	Bankkártya	3003
+e5761c2c-1016-4b53-b864-823bb55d5e1b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00012	2026-12-12 08:04:11+00	Bankkártya	1632
+4673238c-fa18-4b3d-baf4-7299949f05ba	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00013	2026-12-12 08:29:08+00	Készpénz	1855
+ecb11f72-7cc3-4125-9ffe-83646bf77065	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	Bankkártya	7973
+80eaeb81-9422-4385-8593-e27d7682b256	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00015	2026-12-12 08:39:06+00	Bankkártya	3442
+0139199a-6496-471a-8edf-3b154be673dc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00016	2026-12-12 08:39:28+00	Bankkártya	5670
+97745609-8e61-4546-a018-06c40eef23c4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00017	2026-12-12 08:42:18+00	Bankkártya	20910
+7f441b0a-1f5b-454c-a8ad-ccfebe9a73dd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00018	2026-12-12 08:44:58+00	Bankkártya	21854
+3057c462-b6ca-4927-843d-feb3fe7cfaef	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00019	2026-12-12 09:08:38+00	Bankkártya	6692
+595d2ec7-05e6-428a-93c0-356bbd9c1ccb	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00020	2026-12-12 09:47:20+00	Bankkártya	2990
+eef2edc5-5be8-4ac4-bf4a-ef157e053d2b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00021	2026-12-12 09:49:00+00	Bankkártya	2080
+a06c6435-1d27-4d95-b735-c932740b672d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00022	2026-12-12 09:58:02+00	Készpénz	2645
 a6457314-f6b7-43be-877d-10d42f9b1c7e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4066/00001	2026-10-17 05:29:05+00	Készpénz	4980
 a64bf079-11fd-43b9-9b8a-c118d8a19ecd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4066/00002	2026-10-17 05:58:35+00	Bankkártya	13504
 fa5d9d27-d843-4621-b866-96b1875a14a1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4066/00003	2026-10-17 06:06:46+00	Készpénz	1305
@@ -23371,6 +23634,32 @@ db17c319-678b-4f33-883f-d73ec10daa90	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 6004db29-0b74-4704-b8a8-37aab4160c72	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00038	2026-12-04 13:54:38+00	Bankkártya	700
 31bd17d1-4c02-43a5-959a-a5d842a0ee34	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00039	2026-12-04 14:21:37+00	Bankkártya	15749
 aefac469-1b4e-4412-8d6c-b408f83da5b6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00001	2026-12-11 06:07:47+00	Bankkártya	2010
+5a4947d5-f1b9-4c5e-91e7-3373441065f6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00023	2026-12-12 10:04:13+00	Bankkártya	4215
+86c69559-2701-4ccb-bfb9-de7ffb2bc013	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00024	2026-12-12 10:23:06+00	Bankkártya	7470
+d141f621-4278-4987-993f-2b1c54f3f526	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00025	2026-12-12 10:28:08+00	Bankkártya	3140
+100859f9-da64-4f37-807c-6016cba2099a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00026	2026-12-12 10:28:16+00	Bankkártya	2225
+05639409-90bc-499d-877a-29fe5e1ef251	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00027	2026-12-12 10:56:51+00	Bankkártya	9059
+6f6d6685-bb25-4195-b266-68ce196c0ca8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00028	2026-12-12 11:03:34+00	Bankkártya	17990
+f9a89f86-0649-479b-8e38-87e912dbd3b8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00029	2026-12-12 11:07:12+00	Bankkártya	6695
+76714ff4-0a81-434a-a66b-6ae6f25e0727	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00030	2026-12-12 11:22:48+00	Bankkártya	11290
+5adc4217-91d5-4c26-8a84-8106e35fa8c1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00031	2026-12-12 11:38:11+00	Készpénz	1990
+fc49d928-e22d-4816-996c-0b5a5b66e574	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00032	2026-12-12 11:49:32+00	Készpénz	4825
+87010532-8817-4430-8a7d-b928ce6b3427	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00001	2026-12-13 06:26:16+00	Bankkártya	7345
+66e5468c-3760-4575-b741-3c277c965081	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00002	2026-12-13 07:30:49+00	Bankkártya	4690
+6d9c21fa-b79b-47ae-b2db-2c6888c3fc69	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00003	2026-12-13 08:32:50+00	Bankkártya	6500
+84b4984b-1b3c-4eb4-8d62-e827d07de3ea	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00004	2026-12-13 08:56:51+00	Bankkártya	3450
+59d5041a-c3b0-47f2-b147-72fc7cfdd768	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00005	2026-12-13 09:02:20+00	Bankkártya	2250
+5e60b095-9987-48b4-8714-8faaa662c6cc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00006	2026-12-13 09:06:11+00	Bankkártya	1750
+db6d8bb4-b3e1-441d-b1dc-1a0216bdca67	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00007	2026-12-13 09:08:08+00	Bankkártya	2180
+be1aae5a-e1f2-4ec2-9b98-331fb5f5a0c4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	Bankkártya	9282
+34e91d45-2c0c-4da7-b361-541590d729ce	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00009	2026-12-13 09:30:03+00	Bankkártya	14150
+20032dc5-02f0-46f5-8248-b67647aa3252	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	Bankkártya	3204
+e6656b71-aa0b-498a-8cb9-04071430db09	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00001	2026-12-14 06:30:43+00	Bankkártya	5614
+204849d0-db80-4959-b6ea-8d8c9bf6884b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00002	2026-12-14 06:33:51+00	Készpénz	1200
+cd2005c9-9ea1-42b7-aca5-9d9b2455373e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00003	2026-12-14 06:41:40+00	Bankkártya	250
+6cf77949-c155-42a7-bdce-c5aef99e7f99	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00004	2026-12-14 06:45:52+00	Bankkártya	5265
+bd0ae4d8-0e87-4c23-badc-cb034e9bd472	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00005	2026-12-14 06:55:50+00	Bankkártya	875
+578de9a1-17dd-4dc6-ab3e-3760f251d909	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00006	2026-12-14 06:57:46+00	Bankkártya	609
 201b58d9-dfae-4b66-a83f-86a300f3a09c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00015	2026-11-30 10:26:18+00	Bankkártya	4960
 4ee56293-2cf6-4922-9215-9400c31eab12	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00016	2026-11-30 10:52:57+00	Bankkártya	1420
 9124bb54-7350-4dcf-b665-e402c4aa5f21	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00017	2026-11-30 11:08:39+00	Készpénz	2960
@@ -23386,6 +23675,11 @@ d22896cf-e8ef-4baf-a9a0-ef531b6b7b1f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 445260b9-5de8-4595-aabb-a7abdb5b90a0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00027	2026-11-30 14:53:51+00	Bankkártya	2170
 0ff40b16-8095-48fc-93b5-6fb690d83995	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00028	2026-11-30 15:18:04+00	Bankkártya	4280
 c0f40cd1-cde2-447a-b0a3-e9f8305109ec	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00029	2026-11-30 15:43:16+00	Bankkártya	6309
+bfa48118-afe8-4b70-838c-b14601597516	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00007	2026-12-14 07:07:57+00	Bankkártya	9279
+2bc23772-a1ae-4470-abf1-53f117797ed3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00008	2026-12-14 07:10:52+00	Bankkártya	2427
+05f44f1f-3398-467f-918c-d9efb297475e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00009	2026-12-14 07:12:03+00	Készpénz	3075
+3cd34c98-2352-4d8f-a9af-91fb8e2993b0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00010	2026-12-14 07:26:23+00	Bankkártya	2520
+e94bc3d2-0f63-4a82-bfe3-f3762b17df51	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00011	2026-12-14 07:32:49+00	Bankkártya	2140
 8119b79b-d948-4134-9ab5-1640b52d5f4f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4057/00033	2026-10-09 14:44:46+00	Bankkártya	5920
 d635b7ae-d3c4-47e1-a0b2-9b5e8a0be53c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4057/00037	2026-10-09 15:25:25+00	Bankkártya	900
 e1c727ce-50fb-45a8-bfc7-f3b7d393c839	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4058/00001	2026-10-10 05:40:30+00	Bankkártya	3230
@@ -23557,7 +23851,22 @@ d5244ab2-45d1-4b21-a63f-9c08987a269d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 b16c324a-96bb-4985-8158-ea1dded1a818	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4070/00039	2026-10-21 14:56:21+00	Bankkártya	3490
 601aacaf-b7e8-4776-8bae-e13c6b93d9aa	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4070/00041	2026-10-21 15:38:25+00	Bankkártya	5060
 6f2a5d6e-a30e-4494-8d82-72b55bcb2153	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4070/00042	2026-10-21 15:45:33+00	Bankkártya	2558
+a4b03c6c-356b-4115-aa1a-7a5074d93f85	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00012	2026-12-14 08:32:05+00	Bankkártya	3925
 56ced3c6-822f-43f9-bd27-ec07fa65a507	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4071/00001	2026-10-22 06:12:53+00	Bankkártya	3280
+e85db522-524e-4a26-b182-8aa2c006b647	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00013	2026-12-14 08:34:41+00	Készpénz	3550
+e110c8a6-08fd-4759-a6cb-501f5d31223c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00014	2026-12-14 08:47:40+00	Bankkártya	1140
+3a9e1f18-5209-4d66-8a96-98884af861b8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00015	2026-12-14 08:56:29+00	Bankkártya	4839
+f1367656-1523-400a-96d3-db6e09eec81b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00016	2026-12-14 09:12:48+00	Bankkártya	8425
+24062132-08f5-44d8-a8a8-211409d9fe93	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00017	2026-12-14 09:24:04+00	Bankkártya	875
+200326b6-94d6-4261-a0e9-6045405c5f4d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00018	2026-12-14 09:26:03+00	Bankkártya	1700
+007c5779-e891-409c-8c51-eb6d681d87b3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00019	2026-12-14 09:37:43+00	Bankkártya	2660
+06ff78cc-4d1a-4cf1-846d-a5c6922715a2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00020	2026-12-14 09:46:25+00	Készpénz	750
+99c12567-73ba-41a6-b7f4-f6d429bc1b92	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00021	2026-12-14 10:20:00+00	Bankkártya	6412
+fa7aafdc-f45b-432f-9057-28974f568392	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00022	2026-12-14 11:00:38+00	Bankkártya	4884
+109ec463-bdaa-4e70-9a07-1265e26b3ca8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00023	2026-12-14 11:05:13+00	Bankkártya	6014
+c6dc581a-4086-4e67-ba35-51fd93588de1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00024	2026-12-14 11:09:09+00	Bankkártya	755
+26d259f5-e870-4172-9545-f41e93098cc8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00025	2026-12-14 11:15:41+00	Bankkártya	1430
+397a98f0-c364-49c1-a5cd-0abd804eaaca	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00026	2026-12-14 11:28:09+00	Bankkártya	8825
 ee2f683f-a222-4bd8-a790-537bb20a010d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4088/00009	2026-11-08 09:09:53+00	Bankkártya	2150
 eb301d44-24a4-45e5-aa72-11a8c5905640	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00001	2026-11-09 06:11:59+00	Bankkártya	1050
 01a9a1c1-8687-4be1-900f-492bba7a1b93	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00002	2026-11-09 06:51:07+00	Bankkártya	4150
@@ -23575,6 +23884,11 @@ f88a7bc8-c10d-4691-9a9a-f29224b17edb	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 600961ed-c720-4bbe-bdce-2612f66e84f4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00013	2026-11-09 11:04:44+00	Bankkártya	1700
 915c4338-651c-471d-820a-c4920f45745c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00014	2026-11-09 11:11:10+00	Bankkártya	4700
 455c0237-dcdb-4b84-8c11-0f328f11b6e0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00015	2026-11-09 11:41:47+00	Bankkártya	1905
+7a297731-b2fc-4139-ac29-8f022d4bf2ce	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00027	2026-12-14 11:29:49+00	Bankkártya	1460
+064ab8be-9db9-41c2-a2b1-5371d22ae78f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00028	2026-12-14 11:36:49+00	Bankkártya	7380
+36894fab-8612-427e-aaf7-155a83bd4ad6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00029	2026-12-14 12:01:49+00	Készpénz	5790
+e9f2ef86-5b25-41aa-bfc9-1d1ddea9e902	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00030	2026-12-14 12:05:11+00	Bankkártya	12375
+d17ae2c0-523f-4707-8f1c-68f9e4567c34	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00031	2026-12-14 12:31:46+00	Készpénz	5145
 efc3031d-f099-4c3a-912c-1d1c9ed004d0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4066/00020	2026-10-17 08:14:52+00	Készpénz	13150
 6e727ea4-5f57-4dde-a2df-70750afc5c32	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4066/00021	2026-10-17 08:20:51+00	Bankkártya	11300
 3adf7632-6e10-466e-b77b-5c72ff1e5292	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4066/00022	2026-10-17 08:38:59+00	Bankkártya	2670
@@ -23683,6 +23997,8 @@ d77b598c-fb61-4f8a-a400-64b4bfe18e46	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 848dd6f4-9a2e-42c7-a1e0-6db234d458a0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4086/00054	2026-11-06 16:14:17+00	Bankkártya	5840
 60c6355e-a297-4d1d-8a97-b8d397e92d8b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00032	2026-11-24 16:19:27+00	Bankkártya	2170
 0154c862-4978-484e-bfb0-d39574004ec6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00033	2026-11-24 16:39:43+00	Bankkártya	11195
+5bbb2a56-ac1c-441c-9727-2612db8f1135	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00032	2026-12-14 12:34:38+00	Készpénz	0
+0fdd8d90-c325-48a7-9a9a-a28a17092dcd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00033	2026-12-14 12:44:43+00	Bankkártya	1893
 1f321c9d-817a-47de-b015-ecf2885b47f4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00002	2026-10-24 06:41:43+00	Készpénz	6145
 42f380b3-5246-4c1a-80fd-1007e530f8d5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00003	2026-10-24 07:01:23+00	Bankkártya	10910
 02af7308-04e7-4e35-a79b-2db7fc5a2e7a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00004	2026-10-24 07:10:55+00	Bankkártya	1515
@@ -23703,6 +24019,12 @@ d1ec8a5e-55bc-4cc4-9089-1d29f315e967	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 a93a2ed0-8454-426d-a45e-ec06682365b1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4082/00030	2026-11-02 16:20:06+00	Bankkártya	1520
 9d82b13f-8635-464b-8b70-f66479bc62d8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00001	2026-11-03 06:43:44+00	Bankkártya	7617
 907f5631-9a4d-4e52-96ab-b55ba850d07d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4083/00002	2026-11-03 06:54:21+00	Bankkártya	4640
+c89b4f2c-0bdc-43c4-91bc-d7b6b560d48d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00034	2026-12-14 13:11:27+00	Bankkártya	7395
+6f16e909-95bb-492c-9840-11ffe7af9bbc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00035	2026-12-14 13:32:17+00	Bankkártya	2210
+dbcde62c-f546-4def-94ac-45e0787f4f84	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00036	2026-12-14 13:45:04+00	Bankkártya	1855
+bd038f9d-e50e-419f-b59b-12e8029deaef	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00037	2026-12-14 15:02:18+00	Bankkártya	3377
+52f87cca-ef22-47a2-aa07-ed41e42553a9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00038	2026-12-14 15:09:46+00	Bankkártya	4945
+92740a2f-1b63-4779-91bb-d6aef1cd4cf1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00039	2026-12-14 15:22:19+00	Bankkártya	3070
 b1244785-6930-4988-9863-81cc835a4d3a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00001	2026-11-25 06:42:38+00	Készpénz	12545
 dcac044a-ef2a-4264-b338-5d7b41a18401	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00002	2026-11-25 06:46:36+00	Bankkártya	2510
 04b52c50-a9dd-47e6-a902-ff6fb335e56f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4072/00001	2026-10-23 05:48:15+00	Bankkártya	9695
@@ -23730,6 +24052,8 @@ f95593e7-4c4a-4ee4-bc28-89b81a7dac4a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 de05c9a9-e5ac-4743-b72e-1e317a3ce4ef	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4087/00031	2026-11-07 11:41:53+00	Bankkártya	5599
 98a94e23-8319-4a47-b84c-c27c2862174d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00022	2026-11-18 13:22:32+00	Készpénz	20930
 82070c16-3194-474d-a554-890aea01ba14	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00023	2026-11-18 13:45:40+00	Bankkártya	6690
+6399a5bc-9a3d-4086-83a6-e503f1fad346	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00040	2026-12-14 15:25:06+00	Bankkártya	1740
+5a325750-fce4-4dbc-91c4-92d7dc12b2a8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00041	2026-12-14 15:29:08+00	Bankkártya	4480
 012bb80e-d9f7-4b27-a125-a42b5f930164	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00024	2026-11-18 14:05:06+00	Bankkártya	8242
 bc9be3f7-dfc6-4f43-9bf8-a96b6bdb5edc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00025	2026-11-18 14:35:29+00	Bankkártya	7900
 8a8e059a-dadc-4e9b-88cd-34aedcbce37a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4089/00026	2026-11-09 16:16:19+00	Bankkártya	19694
@@ -23795,12 +24119,31 @@ b8409d0b-4214-4360-9d37-d753303cebbf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 9d52afab-c912-48b7-a4c2-edcf67f15235	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4076/00028	2026-10-27 15:59:18+00	Bankkártya	4658
 6355f4c9-a999-459d-9058-832508249356	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4076/00029	2026-10-27 16:15:22+00	Bankkártya	2460
 0db679c7-3088-41e1-8c30-1790f3fa0c27	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4076/00030	2026-10-27 16:46:05+00	Bankkártya	3160
+6a39f339-b6bc-4ebb-87e7-92f72804c314	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00042	2026-12-14 15:35:25+00	Bankkártya	9482
+5ad36e2b-20e9-455e-aa9c-3dfe73f206c6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	Bankkártya	13558
+46766b13-182f-41c1-a257-bcb828d36e24	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00044	2026-12-14 15:50:22+00	Bankkártya	4650
+c0cf885d-ef65-4d1d-a2d3-f6d6af7ac692	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00045	2026-12-14 15:53:25+00	Készpénz	3840
+b04ae472-6230-48b6-848d-af8bfb5b38fb	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	Bankkártya	4724
+b08e6831-37d8-48d0-b2b1-438a6ddeb07d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00047	2026-12-14 16:29:15+00	Bankkártya	5962
 39c86e67-fd5d-4069-ada6-5af5e8e642d9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00028	2026-11-18 14:54:20+00	Készpénz	2700
 85cec2c7-1a90-4133-a28c-2fd2a3b21190	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00029	2026-11-18 14:56:58+00	Készpénz	0
 dfc9a349-e1ee-4a24-a1d8-221380ff3153	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00030	2026-11-18 15:03:04+00	Készpénz	1050
 d0df0c49-e4c1-4906-a24e-4a31c1ead0f3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00031	2026-11-18 16:14:12+00	Bankkártya	3070
 1076dd9b-71ed-4529-8e8d-71113f5cd2c3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00032	2026-11-18 16:18:51+00	Bankkártya	3728
 5e950f7a-204e-4293-a165-fefd2b95eb04	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00033	2026-11-18 16:29:04+00	Bankkártya	5333
+68781158-257a-4f7f-975a-14ceb62bfb61	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00001	2026-12-15 06:40:25+00	Bankkártya	700
+42ca6a3c-dfa8-4578-bfcf-74583c320a63	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00002	2026-12-15 06:45:39+00	Bankkártya	660
+33ece638-abbe-4c7d-bdfa-ac4b2ddfb22f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00003	2026-12-15 07:01:33+00	Bankkártya	2352
+9689c3c7-134a-44a3-8072-b64ccdf6e690	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00004	2026-12-15 07:45:01+00	Bankkártya	10531
+866638aa-7dc9-464b-9849-0f5ca84fd150	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00005	2026-12-15 07:45:43+00	Bankkártya	1500
+3da56dc7-b71b-4762-b90e-4d7c03e00808	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00006	2026-12-15 08:08:11+00	Bankkártya	4655
+67bf676a-ac95-4b0e-a894-8f0f8e7ec989	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00007	2026-12-15 08:40:00+00	Bankkártya	50
+c8010abf-96be-42cd-8730-e7477eb62ab1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00008	2026-12-15 09:06:06+00	Bankkártya	1835
+6405bd0c-0547-4aa8-b7e0-cd2cfc368f9d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00009	2026-12-15 09:26:03+00	Bankkártya	1516
+af243ea6-fb8c-4f0d-a34e-aec90d6614e4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00010	2026-12-15 09:30:59+00	Bankkártya	10750
+efcfe3d8-eced-49e4-8b1e-acdaeafafc9b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00011	2026-12-15 09:33:26+00	Készpénz	3585
+1fb4713b-fd8d-4f58-9e3e-aa5f7100d17a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00012	2026-12-15 09:49:57+00	Bankkártya	812
+d61cc377-00e5-4d8f-b070-f92f6a0561ba	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00013	2026-12-15 09:53:24+00	Bankkártya	4500
 10d649b6-fdc8-4ec8-b7c9-2a5750a45cda	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00034	2026-11-18 16:42:02+00	Bankkártya	6847
 a2053ce3-6ccf-485f-acaa-d8242f3b22f0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00035	2026-11-18 16:49:44+00	Bankkártya	3155
 46aaa13f-8228-4184-8386-026ace9ff84a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00036	2026-11-18 16:50:28+00	Bankkártya	3902
@@ -23809,6 +24152,7 @@ a2053ce3-6ccf-485f-acaa-d8242f3b22f0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 6a70c193-bf53-4ef3-b4c2-aa3b8073760e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00002	2026-11-19 06:37:04+00	Bankkártya	3280
 aa36c539-e682-41d6-ad29-77767388a7a4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00011	2026-11-19 09:37:26+00	Bankkártya	15934
 fb862faf-11e5-4f38-b416-9ba2f0cec51c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00012	2026-11-19 09:51:00+00	Bankkártya	6150
+474ed4c0-1855-40f0-a736-3b20b7603490	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00014	2026-12-15 09:56:10+00	Bankkártya	10920
 72fda84f-6e76-4a1a-89e4-b6a9a433449a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00002	2026-10-28 06:43:07+00	Készpénz	3510
 c54ab1d9-6be5-47f8-a652-3db973c0b770	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4077/00003	2026-10-28 07:12:45+00	Bankkártya	8354
 b239c254-0ad1-441f-b187-436372b75e36	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00022	2026-11-19 13:20:20+00	Bankkártya	850
@@ -23839,6 +24183,8 @@ d59d6acf-7c2d-4999-8957-a929420b869d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 3e720e6d-a247-471d-bde8-206bacb6e99d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00035	2026-11-20 14:54:17+00	Bankkártya	2125
 bbdb7e89-40c9-45c2-b21e-6e2f288bdd09	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00036	2026-11-20 15:00:55+00	Készpénz	2300
 4227cfa8-e4ac-4ab5-abc6-006f86bce6c8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00034	2026-11-19 16:19:19+00	Bankkártya	8850
+39e10ca9-7a48-4fe3-9b40-100b5507aab4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00015	2026-12-15 10:13:13+00	Bankkártya	8410
+17fc0c1e-5d52-482c-831f-628b634eca98	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00016	2026-12-15 10:16:59+00	Bankkártya	14632
 c76e00e0-fe1c-49be-a865-a2fc7736cf5d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00013	2026-10-24 07:50:10+00	Bankkártya	1980
 4a66ef2c-c591-4b2c-93c0-0f1cbd3be0f9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00014	2026-10-24 07:53:18+00	Bankkártya	10354
 71f8a2cc-50c9-4c9a-8986-1fe26ad56746	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4073/00015	2026-10-24 08:03:47+00	Bankkártya	9142
@@ -23875,6 +24221,7 @@ e78e0d93-512c-4cff-bff2-8210069076b3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 1014ecda-3b71-4af2-9c8e-48961a69a71f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00005	2026-10-29 08:11:07+00	Készpénz	6990
 51f8f6d3-8dd4-4482-8730-acadc8a5c3f2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00006	2026-10-29 08:24:40+00	Bankkártya	4763
 69b1663c-4357-4bcf-842b-ff5da946bfb8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00007	2026-10-29 08:39:14+00	Készpénz	3150
+585d068c-e0ca-4e3b-a7b5-db7dafd176cd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00017	2026-12-15 10:48:12+00	Bankkártya	2085
 60569e90-97b8-457d-bbbf-b706ee8676b7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00008	2026-10-29 08:54:12+00	Bankkártya	11831
 1beaecb6-a6a9-4050-bb96-51efa69924bc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00009	2026-10-29 09:16:37+00	Bankkártya	2100
 83417c92-7f2d-455a-805b-f404cbdf35fe	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00010	2026-10-29 09:17:42+00	Bankkártya	6840
@@ -23887,11 +24234,36 @@ b7df06f3-5700-4a22-a1d0-baf7c100be00	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 54bc7fdb-eeec-49a8-8857-a545a83f96ff	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00020	2026-10-29 11:11:52+00	Bankkártya	11395
 09f7be33-c317-4f4d-b0c0-beb213bcc670	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00021	2026-10-29 11:24:09+00	Készpénz	1550
 fe393178-ae55-4ce3-9102-e3bf01b61705	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00022	2026-10-29 11:50:07+00	Bankkártya	1510
+9fd58806-14e5-4e0a-9fb5-d3e07b890bcc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00018	2026-12-15 10:54:41+00	Bankkártya	2981
 47eddf84-1934-463b-893d-7cea63f1dac1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00003	2026-11-16 07:05:47+00	Készpénz	3315
 f06d3907-18c6-4610-b5f4-f56a11c3301e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00004	2026-11-16 07:45:28+00	Bankkártya	660
 85bff510-dec3-4066-812c-f2e57a7e05aa	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00005	2026-11-16 09:16:14+00	Bankkártya	8188
 bc280c99-dfc7-4523-8728-3b3e95d4141e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00010	2026-12-10 09:53:16+00	Bankkártya	6602
 0701fce3-47e2-4b43-8982-e288c24e45c5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00011	2026-12-10 09:54:26+00	Bankkártya	2720
+8c280791-7196-4d24-abc4-f31d1d1378a0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00019	2026-12-15 11:01:47+00	Bankkártya	1095
+f2478bf4-30d9-49f2-9256-7e4e224fda40	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00020	2026-12-15 11:53:12+00	Bankkártya	8902
+356d53ff-58a0-4214-a82e-ce7a16935ba8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00021	2026-12-15 12:21:23+00	Készpénz	2870
+68be799b-d89c-419e-8c11-cdcd3f4833a8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00022	2026-12-15 12:25:09+00	Bankkártya	6555
+755673d9-e1e6-45ca-94bd-77f094fcfab3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	Bankkártya	13215
+dbdb735b-0577-43e0-a77d-9e81bc00509e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00024	2026-12-15 13:11:03+00	Készpénz	2890
+e1aa73b7-ed7f-4b4f-a337-cc49b591c186	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00025	2026-12-15 13:14:24+00	Bankkártya	2177
+94cee45e-8374-4de0-9349-fd3f275daa5e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00026	2026-12-15 13:15:25+00	Bankkártya	750
+4a293174-000b-40b9-b8cd-fd25d039fd95	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00027	2026-12-15 13:37:21+00	Bankkártya	1500
+dea274a1-4030-494d-b9ea-1ab0f1d383a7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00028	2026-12-15 13:43:52+00	Készpénz	1495
+067d7f01-3225-4e59-ac6b-b201d2b660d8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00029	2026-12-15 13:57:22+00	Készpénz	850
+aafbf1b7-af85-4f8d-9c3f-0447ba7030b1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00001	2026-12-16 06:26:10+00	Készpénz	660
+ea2982c2-ed15-4b5d-a478-2ce49149a0e6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00002	2026-12-16 06:26:28+00	Készpénz	660
+c7a1e3df-a745-4f95-bb68-9aab0c22d851	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00003	2026-12-16 06:40:53+00	Bankkártya	2160
+66619210-e589-4a10-ac21-d4075d7a29ea	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00004	2026-12-16 06:45:44+00	Bankkártya	8690
+ea7173a2-6d15-432b-a757-6c5cc58fbfcf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00005	2026-12-16 06:53:42+00	Bankkártya	14040
+c6f5f949-368c-4bd3-abea-b396d23dce14	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00006	2026-12-16 07:03:07+00	Bankkártya	6085
+c9fa0e6e-d719-45d1-abb4-85e9a8f2e57f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00007	2026-12-16 07:03:16+00	Bankkártya	1000
+51c57972-2bf5-4f99-a85c-b207ee99adfd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00008	2026-12-16 07:07:16+00	Készpénz	4425
+902797e6-e69d-43a6-b247-77b009b119ad	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00009	2026-12-16 07:10:05+00	Készpénz	3485
+843a7153-2ed5-469c-84ff-70c1d2d3f4fc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00010	2026-12-16 07:52:20+00	Bankkártya	3115
+2a413fa5-e84c-41b1-a7ba-fc472f6071cb	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00011	2026-12-16 08:07:47+00	Készpénz	3285
+5eff39c7-63a3-40ed-958c-fe86fd67a0d1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00012	2026-12-16 08:28:35+00	Bankkártya	700
+c8a47842-dd47-4cb8-867c-7f0cf27b39f8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00013	2026-12-16 08:30:42+00	Bankkártya	800
 2a848084-706f-4ad6-aa71-409fd2170788	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00005	2026-11-10 08:09:54+00	Bankkártya	12522
 6f90dec9-6ba9-4a53-a69a-a82dc5cb4453	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00006	2026-11-10 08:36:08+00	Bankkártya	2740
 d6746826-2832-46ee-98e3-cc5c5e385f37	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00007	2026-11-10 08:37:49+00	Bankkártya	5940
@@ -23926,16 +24298,18 @@ d63c4885-7d4e-44e7-b5ff-d44199d6c5ce	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 66e947b2-c9e6-4e52-a155-2f16d19cdccf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00036	2026-11-10 16:10:02+00	Bankkártya	3136
 1548c575-2111-48d4-b928-3e99c75cc3ce	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4078/00030	2026-10-29 14:01:14+00	Készpénz	4600
 b1732643-1d55-4946-93d6-4ed9796e77f8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4090/00037	2026-11-10 16:13:29+00	Bankkártya	3215
+065beb4c-e840-4a72-a05f-1c508fafb2a8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00014	2026-12-16 08:36:45+00	Bankkártya	4500
+3aa5c10c-c370-4c44-a1a0-d053ce166646	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00015	2026-12-16 08:39:35+00	Bankkártya	21611
+0453eb54-78ee-433c-8898-afb9258e7e4e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00016	2026-12-16 08:50:32+00	Bankkártya	7935
+3796a85d-3c42-45b2-93ed-768d1ce49193	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00017	2026-12-16 08:52:37+00	Készpénz	3635
+52d3a7a3-08c6-4c7e-a450-b10466bb7f3a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00018	2026-12-16 08:54:32+00	Bankkártya	5968
 3e1f553b-3aea-4f56-bcf8-07fdb2f1dcc9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00012	2026-11-18 09:30:36+00	Készpénz	5965
 7d248a51-d40a-43b8-94ae-df3d37391127	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00013	2026-11-18 09:36:50+00	Készpénz	14540
 f7c99f72-02c8-4728-88bf-49d2017e3c59	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4098/00016	2026-11-18 10:22:35+00	Készpénz	3180
 f11a2823-db1c-4c07-8159-5c7abfbc5335	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00032	2026-11-21 10:55:49+00	Bankkártya	4450
 b29547a6-d6ab-440f-89c3-0e392403d531	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00033	2026-11-21 11:39:08+00	Bankkártya	2941
-59d5041a-c3b0-47f2-b147-72fc7cfdd768	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00005	2026-12-13 09:02:20+00	Bankkártya	2250
 ce306ad1-5869-42b3-8c72-19d07eb29687	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4102/00001	2026-11-22 06:34:53+00	Készpénz	3570
 f783bc57-42f3-4992-b135-4494c66c47b8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00035	2026-11-27 14:07:28+00	Bankkártya	1945
-5e60b095-9987-48b4-8714-8faaa662c6cc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00006	2026-12-13 09:06:11+00	Bankkártya	1750
-db6d8bb4-b3e1-441d-b1dc-1a0216bdca67	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00007	2026-12-13 09:08:08+00	Bankkártya	2180
 7b36e37b-c8a3-4c80-8731-d4604a9f2e01	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00011	2026-11-30 09:06:34+00	Bankkártya	4705
 060c07ae-21d7-4291-8b43-f22511151855	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00012	2026-11-30 09:10:24+00	Bankkártya	12148
 9252269c-0464-45d6-9858-b9658321de53	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00010	2026-12-07 08:18:26+00	Bankkártya	2842
@@ -23944,18 +24318,6 @@ db6d8bb4-b3e1-441d-b1dc-1a0216bdca67	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 003c55f6-bc5a-4293-9ddb-8690d75ddd53	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00013	2026-12-07 08:57:27+00	Bankkártya	5639
 245c79a9-d732-4263-a341-80b8d8c33a85	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00014	2026-12-07 09:21:43+00	Bankkártya	1765
 1a9a4656-ae70-42fb-b973-234bee1a31e6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00015	2026-12-07 09:22:36+00	Bankkártya	1140
-827166b0-0694-4705-bad3-3d9a79bdd334	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00016	2026-12-07 09:25:11+00	Bankkártya	4227
-0054d15f-0dd8-4cfa-ae45-166116d42f37	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00017	2026-12-07 09:49:25+00	Bankkártya	2500
-c44ad390-03f7-40aa-a03c-1701cae5ddc1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00018	2026-12-07 09:57:52+00	Bankkártya	1370
-265177f9-b570-4bb9-9947-20c04454db3a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00019	2026-12-07 10:27:40+00	Készpénz	1600
-9d471fd5-99f1-4922-89ac-f4c14a1c475b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00020	2026-12-07 10:37:26+00	Készpénz	2615
-601bc1a6-4819-479d-9a4e-a594c5eaaaa4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00021	2026-12-07 10:49:56+00	Készpénz	4380
-ae7e7a78-644a-4deb-bc96-a89eaef486ca	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00022	2026-12-07 10:51:25+00	Bankkártya	4071
-65943fa3-8e94-472b-851c-8401c8df6c26	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00023	2026-12-07 10:53:32+00	Bankkártya	905
-04ad9422-7972-449c-8178-46d5106a9c03	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00024	2026-12-07 10:55:18+00	Bankkártya	2803
-4d698c22-50de-4a18-9398-d5d5568a0a46	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00026	2026-12-07 11:01:45+00	Bankkártya	5554
-1ff413bc-c2ad-4c07-a17a-cf19bcac5611	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00027	2026-12-07 11:38:51+00	Bankkártya	2140
-36b3769c-020a-4cc3-9717-26a732d9c1b3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00028	2026-12-07 11:49:15+00	Bankkártya	8630
 4ce597c1-26db-4757-bb9d-991bfc70457c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00001	2026-11-11 06:47:01+00	Bankkártya	12076
 a3e30b28-7427-48fc-851e-ff7342a2165e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00002	2026-11-11 08:03:09+00	Bankkártya	7075
 ef800aa7-f490-4de1-8999-389842aab890	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00003	2026-11-11 08:15:25+00	Bankkártya	2250
@@ -23978,14 +24340,10 @@ e88e0b77-9ed7-4a52-8bdb-e2b0a82546cb	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 bc6bc6b8-1d9d-42b1-bd2a-54b2621e0a00	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00022	2026-11-11 12:16:29+00	Készpénz	0
 91090a70-0522-43a5-b7ba-07266fe555f2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00023	2026-11-11 12:21:02+00	Készpénz	2945
 7ea35f8f-4e88-4f5f-8378-850766e833d1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4091/00024	2026-11-11 12:26:54+00	Bankkártya	13798
-bab476e3-cab9-4626-8081-e7083a1fa1ee	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00029	2026-12-07 12:19:54+00	Készpénz	5040
-534cdadb-89f3-4f04-b816-b7875217442d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00030	2026-12-07 12:34:11+00	Bankkártya	2045
-c630adb7-8188-4cbd-9554-efc364a08999	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00031	2026-12-07 13:04:46+00	Bankkártya	1100
-be1aae5a-e1f2-4ec2-9b98-331fb5f5a0c4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00008	2026-12-13 09:17:21+00	Bankkártya	9282
-e605de7b-428c-4b49-b678-c5dfd3b0afc1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00032	2026-12-07 13:36:05+00	Bankkártya	4280
-dabad3b5-cb78-408b-8211-9e6e10a52c91	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00033	2026-12-07 13:44:05+00	Bankkártya	1670
-34e91d45-2c0c-4da7-b361-541590d729ce	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00009	2026-12-13 09:30:03+00	Bankkártya	14150
-20032dc5-02f0-46f5-8248-b67647aa3252	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00010	2026-12-13 09:43:27+00	Bankkártya	3204
+827166b0-0694-4705-bad3-3d9a79bdd334	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00016	2026-12-07 09:25:11+00	Bankkártya	4227
+0054d15f-0dd8-4cfa-ae45-166116d42f37	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00017	2026-12-07 09:49:25+00	Bankkártya	2500
+c44ad390-03f7-40aa-a03c-1701cae5ddc1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00018	2026-12-07 09:57:52+00	Bankkártya	1370
+265177f9-b570-4bb9-9947-20c04454db3a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00019	2026-12-07 10:27:40+00	Készpénz	1600
 4263a86b-8302-48cf-b481-6dbebc3351de	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00001	2026-11-05 06:10:27+00	Bankkártya	6607
 e7b691d3-a81a-4919-87df-972b46852b42	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00002	2026-11-05 06:36:20+00	Bankkártya	29881
 55a96af4-03ad-41c1-a2cd-f0d988ccdd59	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00003	2026-11-05 08:01:54+00	Bankkártya	4470
@@ -24016,12 +24374,19 @@ acb1ff5c-d768-4eec-8b9d-fcd80f37d5aa	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 16eceffa-462b-4d00-8ebd-28571715ea90	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00039	2026-11-05 16:17:43+00	Bankkártya	1129
 4776be63-af58-4e65-b882-2460f2b4be5c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4085/00040	2026-11-05 16:31:13+00	Bankkártya	400
 1b339be2-ded3-4257-805e-979e798361cc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4101/00018	2026-11-21 08:51:54+00	Készpénz	0
+fef39788-6937-4f2a-acda-c4485224eebb	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00019	2026-12-16 09:08:08+00	Bankkártya	13650
 1cee51c0-a7ae-4bf6-a499-73e5ad1d1f3d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00017	2026-11-25 10:16:51+00	Készpénz	6040
+b8f9baf6-aa1e-4bd5-8220-7347840aec13	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00020	2026-12-16 09:22:20+00	Bankkártya	4751
 d6b9438d-262a-4fc0-9c54-b99aa3215752	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00001	2026-12-01 07:39:25+00	Bankkártya	6090
+ae02c871-9c70-4dec-9fb8-7febfec12e92	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00021	2026-12-16 09:31:16+00	Bankkártya	5671
 5c46f5d8-bb5f-4a73-b984-bf0cab48da6b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00002	2026-12-01 08:23:05+00	Bankkártya	3870
 d6264b0f-f1b5-4a6c-907b-215a26f6e5a8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00013	2026-11-30 09:18:26+00	Bankkártya	10020
 a3dd1c86-20d8-4671-8b77-c2a449ff989f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00014	2026-11-30 10:09:14+00	Bankkártya	1375
 23175f00-67e0-478d-9be8-44cb2402db54	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00030	2026-11-30 16:09:35+00	Bankkártya	2815
+f00231db-414b-4ad1-ad95-4e8cbf426eda	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00022	2026-12-16 09:35:32+00	Bankkártya	9379
+9fee1d27-38c4-417a-8925-a5ad33afb09a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00023	2026-12-16 09:51:14+00	Bankkártya	3792
+e0dcf6d9-6e71-4ed7-9d15-3cfe7c8d559f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00024	2026-12-16 09:57:35+00	Készpénz	1955
+3521e624-218f-411f-a738-d9adceca9d77	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4126/00025	2026-12-16 10:03:24+00	Készpénz	19095
 783f455e-5e5b-426c-9f39-8d8269fbf3ce	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00003	2026-12-01 09:06:49+00	Bankkártya	1700
 4f1b69b9-15ce-456b-96a0-f87515806d1f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00024	2026-11-04 13:27:30+00	Készpénz	1185
 7a6fcaba-e221-4715-aa18-1a2c7ac00268	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4084/00025	2026-11-04 13:40:53+00	Bankkártya	1160
@@ -24040,15 +24405,15 @@ a15acafd-581f-4280-9194-7ab4774e2f07	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 a1e0252a-f3d3-44f4-9e40-59e3ca4844ff	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00025	2026-11-14 11:00:59+00	Bankkártya	4568
 6f073030-343d-4657-b7c9-91443b4a9cee	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00036	2026-11-12 15:26:48+00	Bankkártya	4463
 617f507d-2f29-414a-8cee-f9e3a5f5162a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00037	2026-11-12 15:27:58+00	Bankkártya	1565
+0d6518e6-f7cc-4a16-ae47-b56c02510205	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00031	2026-11-30 16:25:29+00	Készpénz	3640
+aabac7e8-4f8a-4443-9b1a-184e98e346bf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00032	2026-11-30 16:29:27+00	Bankkártya	925
+e3e30b85-449c-4ab6-aa99-4d88dfe1f08c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00033	2026-11-30 16:30:54+00	Készpénz	3825
 47d49b9a-c917-4132-a331-69f6a843305c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00012	2026-12-04 08:41:50+00	Bankkártya	9471
 07320b38-367a-4d6d-8b3d-77da70d124cc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00013	2026-12-04 08:43:37+00	Bankkártya	350
 1901465b-041d-4614-bb30-51259c7f9d61	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00014	2026-12-04 08:49:28+00	Bankkártya	5500
 f45b8edd-f60c-4ff1-849d-d36d1e2c2cc1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00015	2026-12-04 09:03:15+00	Bankkártya	2620
 9156558a-12ce-4018-9192-857375c60ac2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00016	2026-12-04 09:24:16+00	Bankkártya	6381
 cac0727e-3030-4eaf-a308-ff7622731acf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00018	2026-12-04 09:45:21+00	Bankkártya	1265
-0d6518e6-f7cc-4a16-ae47-b56c02510205	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00031	2026-11-30 16:25:29+00	Készpénz	3640
-aabac7e8-4f8a-4443-9b1a-184e98e346bf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00032	2026-11-30 16:29:27+00	Bankkártya	925
-e3e30b85-449c-4ab6-aa99-4d88dfe1f08c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00033	2026-11-30 16:30:54+00	Készpénz	3825
 1e00299c-4ae5-4c05-af34-857abc5d6581	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00038	2026-11-12 15:31:34+00	Bankkártya	4790
 a6ac5e94-901f-453e-84ed-e4f0ee5c0ae8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00039	2026-11-12 15:40:54+00	Bankkártya	1500
 8c4af84f-fc70-4f87-9b88-e7d6f4228179	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4092/00040	2026-11-12 15:52:24+00	Bankkártya	1520
@@ -24310,11 +24675,15 @@ dcf59ca6-ccbf-4777-9c5e-ae0f33325ce5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 b025bb93-628e-447f-b8e0-db3ae4bbe834	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00025	2026-11-26 15:32:08+00	Bankkártya	1740
 9b2a09da-9b2b-44ee-a65b-1c4387a208ff	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00006	2026-11-25 08:26:49+00	Bankkártya	815
 c662e0c9-5452-43b2-b4d6-b0e8d29ebece	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00010	2026-11-25 09:17:56+00	Készpénz	0
-2e748776-236c-4b86-864b-41bc1839fc80	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00034	2026-12-07 13:48:12+00	Bankkártya	4625
 b46ed507-55e9-4da2-a878-ae655ddf65bf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00026	2026-11-26 15:33:43+00	Bankkártya	1210
 7cd94abd-4c35-4f8a-9580-d3647cdfb000	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00027	2026-11-26 15:34:20+00	Bankkártya	1500
 4da030bf-12dd-4505-8762-7ce6e7949bcb	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00028	2026-11-26 15:42:38+00	Bankkártya	2057
 108c8d35-7109-4350-a61e-01b3305daede	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00029	2026-11-26 15:55:50+00	Bankkártya	5562
+299cd2a8-5c7e-4290-b090-fbc4e39b8728	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00030	2026-11-26 16:38:26+00	Bankkártya	14544
+e7749488-905c-43b1-a451-05377a1aa45a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00031	2026-11-26 16:47:11+00	Bankkártya	15859
+27a41686-d6ca-43eb-b079-61bfc0f318e1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00001	2026-11-27 06:39:04+00	Készpénz	12075
+8ab33d68-ab19-4c9d-9a9c-647f064c7770	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00008	2026-11-27 08:52:49+00	Készpénz	820
+2e748776-236c-4b86-864b-41bc1839fc80	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00034	2026-12-07 13:48:12+00	Bankkártya	4625
 81c3c489-97fe-4bdd-b668-cf359522b5fd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00035	2026-12-07 13:49:41+00	Bankkártya	900
 73e36b81-bfb2-45ab-9c25-00dcc0963d11	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00036	2026-12-07 14:10:59+00	EGYEB-UTALVÁNY	4493
 2f0a96e9-40c7-420e-8b47-c7d742029f86	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00037	2026-12-07 14:31:08+00	Bankkártya	3077
@@ -24325,12 +24694,8 @@ b861da2f-e8f0-46c5-bfb8-cdb847716ce0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 1e4f2f58-94b9-47e0-afdb-56d0aa51baef	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00003	2026-12-08 06:36:36+00	Bankkártya	1400
 18e7aca4-c47c-41fa-908d-6f4e7b2e31e3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00004	2026-12-08 06:42:25+00	Bankkártya	640
 c1edec5a-b1c8-4846-8eef-404d2745d421	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00005	2026-12-08 08:13:42+00	Bankkártya	2092
-299cd2a8-5c7e-4290-b090-fbc4e39b8728	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00030	2026-11-26 16:38:26+00	Bankkártya	14544
-e7749488-905c-43b1-a451-05377a1aa45a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00031	2026-11-26 16:47:11+00	Bankkártya	15859
 a411d955-8ee6-42c2-820d-7280d65899a1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00006	2026-12-08 08:17:40+00	Bankkártya	3170
 681fdf54-3482-4afb-aedf-e893a2f6574a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00007	2026-12-08 08:25:25+00	Bankkártya	1960
-27a41686-d6ca-43eb-b079-61bfc0f318e1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00001	2026-11-27 06:39:04+00	Készpénz	12075
-8ab33d68-ab19-4c9d-9a9c-647f064c7770	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00008	2026-11-27 08:52:49+00	Készpénz	820
 90e373fa-0e73-47ab-9863-1afb463f3c71	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00008	2026-12-08 08:31:33+00	Bankkártya	5250
 d03783a6-c33c-474f-8fb0-016a16723c5f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00009	2026-12-08 08:39:03+00	Bankkártya	5175
 4a005c10-fb5c-4d2b-bfd7-f1d7f3957fac	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00010	2026-12-08 09:02:24+00	Bankkártya	22425
@@ -24366,16 +24731,9 @@ b9d97092-f6b9-4cb9-8863-44549ce089d8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 8303c01f-31de-4042-b9d5-be91d009bb39	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00026	2026-11-28 10:39:15+00	Készpénz	5410
 5db6cf39-4ba8-488d-87a0-6438e8de668d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00027	2026-11-28 10:44:04+00	Bankkártya	3275
 9e681d59-72bf-4495-94a1-3457d009aa55	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00028	2026-11-28 10:47:15+00	Készpénz	2680
+a7fe2e2a-09bf-4c15-9ef8-75e6b0304f2a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00008	2026-12-02 11:25:18+00	Bankkártya	9285
 de981c20-5772-4890-a2aa-d1991d5a0086	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00029	2026-11-27 13:22:44+00	Bankkártya	5565
 0417bd54-7f50-412e-a550-3bf0560287cd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00042	2026-11-27 14:50:12+00	Készpénz	0
-a7fe2e2a-09bf-4c15-9ef8-75e6b0304f2a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00008	2026-12-02 11:25:18+00	Bankkártya	9285
-c9caa024-241d-4bdf-a37c-40937fdcba50	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00009	2026-12-02 11:33:42+00	Bankkártya	4081
-d0696a4f-0e46-4b4b-836d-4d5a4ccadbfd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00010	2026-12-02 11:36:54+00	Bankkártya	2500
-d564094c-ad59-42f4-b801-23d2683eabf6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00011	2026-12-02 11:38:34+00	Bankkártya	6700
-d8e5be08-0579-418a-ac8c-94422dab9289	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00012	2026-12-02 11:40:44+00	Bankkártya	700
-597f0d8e-f394-4ca3-870a-a702c966f051	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00013	2026-12-02 12:36:53+00	Bankkártya	630
-83b3d500-a814-48df-a266-d3f37f17e91b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00014	2026-12-02 13:21:27+00	Bankkártya	6347
-5a1e298f-81ff-449a-baad-e3560f2eba87	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00015	2026-12-02 13:27:52+00	Bankkártya	635
 7839cfa2-9638-41e9-a44d-b00cdf5cd535	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00001	2026-11-20 06:40:13+00	Bankkártya	3780
 e1500763-0ded-44d7-a2d1-ebfc1887b440	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00002	2026-11-20 07:08:06+00	Készpénz	1150
 1e77b01d-9da3-4e72-9839-ab47425c3eb3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00003	2026-11-20 07:08:30+00	Bankkártya	5110
@@ -24385,8 +24743,13 @@ bb860ee9-caae-4ac9-99cc-b703df8b0a67	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 5658d485-bbc6-495a-85a9-ac2a004b5805	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00007	2026-11-20 07:49:18+00	Bankkártya	6820
 e3dd49ef-98b4-40b0-9b43-71d44f43fa86	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00008	2026-11-20 08:20:36+00	Bankkártya	1087
 bb00f2f7-8fe2-4953-81df-f8a9f656fd92	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00009	2026-11-20 08:55:35+00	Bankkártya	7390
-c8a9a515-176f-44ff-b00e-5eec51995b43	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00020	2026-12-08 11:00:26+00	Bankkártya	6243
-02947d80-ac9f-4044-945d-3b4a29766156	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00021	2026-12-08 11:02:44+00	Készpénz	535
+c9caa024-241d-4bdf-a37c-40937fdcba50	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00009	2026-12-02 11:33:42+00	Bankkártya	4081
+d0696a4f-0e46-4b4b-836d-4d5a4ccadbfd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00010	2026-12-02 11:36:54+00	Bankkártya	2500
+d564094c-ad59-42f4-b801-23d2683eabf6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00011	2026-12-02 11:38:34+00	Bankkártya	6700
+d8e5be08-0579-418a-ac8c-94422dab9289	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00012	2026-12-02 11:40:44+00	Bankkártya	700
+597f0d8e-f394-4ca3-870a-a702c966f051	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00013	2026-12-02 12:36:53+00	Bankkártya	630
+83b3d500-a814-48df-a266-d3f37f17e91b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00014	2026-12-02 13:21:27+00	Bankkártya	6347
+5a1e298f-81ff-449a-baad-e3560f2eba87	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00015	2026-12-02 13:27:52+00	Bankkártya	635
 398bbe38-edf7-4924-baa6-7d67e7891640	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00003	2026-11-19 06:49:50+00	Bankkártya	1376
 abe6cf08-b52e-4917-a5da-06846aeca6b8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00004	2026-11-19 06:55:33+00	Bankkártya	1623
 144b15bf-a08d-44ca-9deb-280b85302ec7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00005	2026-11-19 07:24:06+00	Bankkártya	7675
@@ -24395,9 +24758,12 @@ abe6cf08-b52e-4917-a5da-06846aeca6b8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 e0c49459-0dee-43db-84a3-5efe17035051	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00008	2026-11-19 07:59:45+00	Bankkártya	1690
 3a350f22-d575-44c6-aea1-0f477400d80c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00009	2026-11-19 08:15:28+00	Bankkártya	1090
 e7a31e40-b49d-4d3c-bfa1-e9c09ffee9f8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4099/00010	2026-11-19 08:59:01+00	Bankkártya	3310
+c8a9a515-176f-44ff-b00e-5eec51995b43	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00020	2026-12-08 11:00:26+00	Bankkártya	6243
+02947d80-ac9f-4044-945d-3b4a29766156	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00021	2026-12-08 11:02:44+00	Készpénz	535
 1996a640-b482-4e18-ba25-8a6bdb7f827a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00029	2026-11-28 11:23:15+00	Bankkártya	2200
 67243c2d-c17d-4c1f-a67d-f35be83e1cf1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00030	2026-11-28 11:40:05+00	Bankkártya	10050
 e0aafc8d-0093-4cd6-9057-528a033e6a21	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00031	2026-11-28 11:56:23+00	Bankkártya	4235
+2ca6d06d-e16f-431c-9e39-24021deebc17	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00029	2026-12-08 12:45:46+00	Bankkártya	555
 e38df1c4-7126-48ff-9a5e-b67c8559f36b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00005	2026-11-26 07:24:29+00	Bankkártya	11111
 a9118396-46a0-4e6f-9e0f-964f3cf9059f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00006	2026-11-26 08:08:30+00	Bankkártya	10123
 b412d146-0e98-4fd1-af35-4dde44358ddf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00007	2026-11-26 08:40:08+00	Bankkártya	812
@@ -24415,7 +24781,6 @@ bd988574-506c-41a5-bacf-f8c810749125	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 f0e711f1-1bce-404c-8b56-4f1e73b797b2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00019	2026-11-26 12:23:24+00	Bankkártya	4455
 3bc49d90-732b-4c66-a09d-b31cd2108c8b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00020	2026-11-26 12:27:30+00	Bankkártya	12402
 04ee281e-6a26-4edf-83c9-a62c69deff3a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4106/00021	2026-11-26 13:51:31+00	Bankkártya	8932
-2ca6d06d-e16f-431c-9e39-24021deebc17	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00029	2026-12-08 12:45:46+00	Bankkártya	555
 9ff18522-2b71-45f8-81eb-b9f783643a81	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00030	2026-12-08 12:48:16+00	Készpénz	6280
 0df094fd-dd3f-48f6-ba55-010d11ae5ade	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00031	2026-12-08 12:58:51+00	Bankkártya	3463
 5f680a71-401a-4c9b-983e-4ed7f337822f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00032	2026-12-08 13:01:39+00	Bankkártya	5030
@@ -24475,6 +24840,22 @@ db072540-6bce-4a1f-bb41-9bfc5bad76c1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 8efaec00-e6b2-49dd-824b-6e138cff531c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00010	2026-11-20 09:39:42+00	Bankkártya	5950
 aadf8084-828f-48f9-a475-206a8b36da1c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00011	2026-11-20 09:43:39+00	Bankkártya	1080
 fbfd1e13-bda5-4c18-93de-12b8aca2e852	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00012	2026-11-20 10:13:32+00	Bankkártya	8649
+8dc23511-6cb8-4c22-8499-80b3eb424660	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00003	2026-12-03 08:01:32+00	Bankkártya	3050
+8dd18092-b809-499b-8fd1-faa123216ad4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00004	2026-12-03 08:30:59+00	Bankkártya	7150
+c0cf90a0-1ec2-4f0a-995c-1a846e94abba	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00005	2026-12-03 08:35:48+00	Bankkártya	1250
+9f608702-ef89-49f9-af28-94d6da241919	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00006	2026-12-03 09:00:32+00	Készpénz	4080
+23ea4bda-9ffa-4592-8c1b-3bc394590988	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00007	2026-12-03 09:20:00+00	Bankkártya	9466
+9a495325-1e9b-477d-860f-14efff7919e6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00008	2026-12-03 09:23:21+00	Bankkártya	3414
+b06ed27e-8a53-496b-aff2-ee0681f14b85	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00009	2026-12-03 09:41:37+00	Bankkártya	18915
+10e0ed79-d323-41df-aee8-a0cf90587141	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00010	2026-12-03 09:50:31+00	Bankkártya	2566
+05efc063-3def-440f-b9c4-a4c1397cd47a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00011	2026-12-03 10:17:56+00	Bankkártya	8570
+9893c86b-f2d7-4c05-96ea-8fd5cd027b7c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00025	2026-11-20 13:17:54+00	Bankkártya	10890
+b2042b08-c27c-4b0a-86d6-4522be99af2c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00026	2026-11-20 13:22:37+00	Bankkártya	1750
+81943c76-2341-47a5-a662-56d50b188292	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00027	2026-11-20 13:23:57+00	Bankkártya	3860
+07c40dc5-4033-453e-bbfd-619d823981f1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00031	2026-11-20 14:08:39+00	Bankkártya	2661
+112e4b50-ce68-4826-8572-c7f3150f7882	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00032	2026-11-20 14:09:28+00	Bankkártya	1008
+89860d41-8094-44d3-b39f-ce6f663f597f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00033	2026-11-20 14:40:48+00	Bankkártya	750
+a9dd8fa2-6c23-4004-af42-5fe4a40b2115	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00034	2026-11-20 14:41:24+00	Bankkártya	23130
 df43cfb3-2d6b-4269-a17e-6a4f8273fa06	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00029	2026-12-10 14:33:29+00	Bankkártya	12785
 ef90af2c-04aa-4f83-90eb-999bc39dee84	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00030	2026-12-10 14:34:59+00	Bankkártya	956
 88107584-a076-4f8e-a22e-9f64d03c80e3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00031	2026-12-10 14:57:31+00	Bankkártya	11315
@@ -24483,16 +24864,6 @@ edd2a6d7-fa5c-47b1-9b57-4ca8ef8c5d92	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 52f45c8c-04de-40ff-8be5-bfd96d272fae	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00034	2026-12-10 15:31:55+00	Bankkártya	2280
 78b1ef9b-11ca-40b9-8834-9e3e341514e8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00035	2026-12-10 15:37:28+00	Bankkártya	2180
 17df195e-34e6-4ffa-889b-4b2849aa3a48	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00036	2026-12-10 15:37:48+00	Bankkártya	5750
-50ea574a-6c5a-4933-a8f5-072738f08a85	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00037	2026-12-10 15:42:21+00	Bankkártya	10294
-8dc23511-6cb8-4c22-8499-80b3eb424660	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00003	2026-12-03 08:01:32+00	Bankkártya	3050
-8dd18092-b809-499b-8fd1-faa123216ad4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00004	2026-12-03 08:30:59+00	Bankkártya	7150
-9893c86b-f2d7-4c05-96ea-8fd5cd027b7c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00025	2026-11-20 13:17:54+00	Bankkártya	10890
-b2042b08-c27c-4b0a-86d6-4522be99af2c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00026	2026-11-20 13:22:37+00	Bankkártya	1750
-81943c76-2341-47a5-a662-56d50b188292	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00027	2026-11-20 13:23:57+00	Bankkártya	3860
-07c40dc5-4033-453e-bbfd-619d823981f1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00031	2026-11-20 14:08:39+00	Bankkártya	2661
-112e4b50-ce68-4826-8572-c7f3150f7882	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00032	2026-11-20 14:09:28+00	Bankkártya	1008
-89860d41-8094-44d3-b39f-ce6f663f597f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00033	2026-11-20 14:40:48+00	Bankkártya	750
-a9dd8fa2-6c23-4004-af42-5fe4a40b2115	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00034	2026-11-20 14:41:24+00	Bankkártya	23130
 28580ba6-2975-4375-97f7-31b9756d2330	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00013	2026-11-20 10:14:27+00	Bankkártya	790
 4f1a7a65-8222-432e-a743-d170c881ea55	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00014	2026-11-20 10:34:44+00	Bankkártya	7470
 4e81bf4f-b7d4-4f6c-87ea-044a5e6399fb	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00015	2026-11-20 10:35:46+00	Bankkártya	1348
@@ -24505,17 +24876,23 @@ adc63f02-bdc8-44a5-afae-5af26690b484	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 676b986f-4c61-4e82-8f4b-83dad9e0783b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00022	2026-11-20 12:41:49+00	Bankkártya	1475
 fa483763-cc3d-4a62-a810-500fff6df699	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00023	2026-11-20 13:06:21+00	Bankkártya	10600
 13a46b21-8f2e-413e-a93b-ad40b5dfb413	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00024	2026-11-20 13:11:49+00	Bankkártya	1800
-c0cf90a0-1ec2-4f0a-995c-1a846e94abba	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00005	2026-12-03 08:35:48+00	Bankkártya	1250
-9f608702-ef89-49f9-af28-94d6da241919	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00006	2026-12-03 09:00:32+00	Készpénz	4080
-23ea4bda-9ffa-4592-8c1b-3bc394590988	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00007	2026-12-03 09:20:00+00	Bankkártya	9466
-9a495325-1e9b-477d-860f-14efff7919e6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00008	2026-12-03 09:23:21+00	Bankkártya	3414
-b06ed27e-8a53-496b-aff2-ee0681f14b85	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00009	2026-12-03 09:41:37+00	Bankkártya	18915
-10e0ed79-d323-41df-aee8-a0cf90587141	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00010	2026-12-03 09:50:31+00	Bankkártya	2566
-05efc063-3def-440f-b9c4-a4c1397cd47a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00011	2026-12-03 10:17:56+00	Bankkártya	8570
+50ea574a-6c5a-4933-a8f5-072738f08a85	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00037	2026-12-10 15:42:21+00	Bankkártya	10294
 1eac368c-1117-417b-bd44-95a50494c9c9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00009	2026-12-01 11:34:16+00	Bankkártya	9190
 69594d8d-ebe7-4b0e-8424-e457a52893d3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00010	2026-12-01 11:39:42+00	Készpénz	6595
+0692e2f1-f702-4033-8598-717250d12956	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00001	2026-12-02 06:42:32+00	Bankkártya	3000
+a9b8e02b-4c8e-43d8-bd9c-407f5a38f6d8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00002	2026-12-02 07:25:20+00	Bankkártya	1670
+60bef48a-8e80-42cf-b433-bbed95141664	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00003	2026-12-02 07:27:55+00	Készpénz	0
+97a33863-cac2-4dea-aeb9-c70a0b4ee780	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00004	2026-12-02 08:46:53+00	Készpénz	3000
+69e058a1-91aa-46a8-a3a9-50599a043dd9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00005	2026-12-02 08:49:53+00	Bankkártya	1500
+b09fb177-1bb0-4f52-b645-dc879a31b1f9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00006	2026-12-02 09:26:06+00	Bankkártya	2715
 a996d88f-5072-4214-865c-ec894f831799	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00001	2026-11-16 06:54:41+00	Bankkártya	12093
 cfb639e8-0719-4a26-9856-da9229c27321	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4096/00002	2026-11-16 07:01:26+00	Bankkártya	3390
+a559e645-b71f-417e-80a6-caae02aa3dd3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00007	2026-12-02 11:07:39+00	Bankkártya	2345
+7d19d8bd-e005-44f8-84cb-5f61c07f5c66	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00018	2026-12-02 14:04:20+00	Készpénz	2335
+8341d7e6-9b52-4231-901b-70a5ebb22a39	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00019	2026-12-02 14:06:07+00	Bankkártya	1700
+1da3b413-c7bf-4049-9d67-c89c5cf0dc09	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00020	2026-12-02 15:00:02+00	Bankkártya	2647
+19e322f5-52c4-4c17-b287-647c54806714	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00021	2026-12-02 15:01:58+00	Bankkártya	5705
+503bd31d-0a2d-4bf7-9f8e-0bb48ebbed93	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00021	2026-12-03 12:12:38+00	Bankkártya	3075
 df493ef8-5259-464e-ac1f-f59745aceed5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4095/00001	2026-11-15 06:00:25+00	Bankkártya	4350
 bf26a06b-8ff8-4bf7-b757-4646e2e27769	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4095/00002	2026-11-15 06:22:58+00	Bankkártya	9424
 718267df-4e67-4358-b833-57c73f615701	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4095/00003	2026-11-15 07:58:23+00	Bankkártya	1000
@@ -24525,9 +24902,12 @@ bc77f98e-a932-430a-b755-5854622d7305	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 81d08eb4-432c-4db1-8917-bbffb6a7a2b7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4095/00007	2026-11-15 08:58:12+00	Készpénz	2210
 03f4a827-1048-4b5d-ad14-cbf33484c716	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4095/00008	2026-11-15 09:04:54+00	Bankkártya	9135
 553ed222-6384-4d57-b077-7283f05558ac	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4095/00009	2026-11-15 09:07:10+00	Bankkártya	14424
+90be9669-ced9-4a75-9272-06229e706760	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00022	2026-12-03 12:44:17+00	Bankkártya	5835
 32c3d22c-d223-48eb-b480-2ad576078e5b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00026	2026-11-14 11:03:42+00	Bankkártya	850
 3b0fadd5-bab6-45c6-9a6e-624763206179	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00027	2026-11-14 11:18:40+00	Bankkártya	850
 fd67dd2c-4705-42bc-9ccb-ed68096c3599	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4094/00028	2026-11-14 11:50:06+00	Bankkártya	1050
+786ab505-c0fc-4ecb-a3af-9f1e369d2b03	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00023	2026-12-03 12:56:27+00	Bankkártya	1239
+7d1332dd-29fd-4c11-81d2-4658f9955ac5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00024	2026-12-03 13:18:16+00	Bankkártya	1036
 98fc32d6-87c8-4023-ac74-ff00ad5c43e5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00011	2026-12-01 12:22:40+00	Készpénz	3175
 36d64bd7-f970-4d36-bacf-dcd1bfad438b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00012	2026-12-01 13:10:47+00	Készpénz	2150
 6ce3b7de-8ae4-4587-b8d8-eb750c63521c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00013	2026-12-01 13:43:05+00	Készpénz	2830
@@ -24539,21 +24919,6 @@ afe00bfe-63f1-4314-8ff9-19ba054d5390	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 e1034293-cb08-49e8-a001-d715e07c90a1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00017	2026-12-01 14:22:58+00	Bankkártya	2835
 50f4b154-e51c-4724-98d2-012de7789390	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00018	2026-12-01 16:04:28+00	Bankkártya	1130
 f6ae6af1-e3be-4937-8899-7e43d1fbaa9e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00019	2026-12-01 16:09:38+00	Bankkártya	8429
-0692e2f1-f702-4033-8598-717250d12956	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00001	2026-12-02 06:42:32+00	Bankkártya	3000
-a9b8e02b-4c8e-43d8-bd9c-407f5a38f6d8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00002	2026-12-02 07:25:20+00	Bankkártya	1670
-60bef48a-8e80-42cf-b433-bbed95141664	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00003	2026-12-02 07:27:55+00	Készpénz	0
-97a33863-cac2-4dea-aeb9-c70a0b4ee780	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00004	2026-12-02 08:46:53+00	Készpénz	3000
-69e058a1-91aa-46a8-a3a9-50599a043dd9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00005	2026-12-02 08:49:53+00	Bankkártya	1500
-b09fb177-1bb0-4f52-b645-dc879a31b1f9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00006	2026-12-02 09:26:06+00	Bankkártya	2715
-a559e645-b71f-417e-80a6-caae02aa3dd3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00007	2026-12-02 11:07:39+00	Bankkártya	2345
-7d19d8bd-e005-44f8-84cb-5f61c07f5c66	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00018	2026-12-02 14:04:20+00	Készpénz	2335
-8341d7e6-9b52-4231-901b-70a5ebb22a39	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00019	2026-12-02 14:06:07+00	Bankkártya	1700
-1da3b413-c7bf-4049-9d67-c89c5cf0dc09	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00020	2026-12-02 15:00:02+00	Bankkártya	2647
-19e322f5-52c4-4c17-b287-647c54806714	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00021	2026-12-02 15:01:58+00	Bankkártya	5705
-503bd31d-0a2d-4bf7-9f8e-0bb48ebbed93	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00021	2026-12-03 12:12:38+00	Bankkártya	3075
-90be9669-ced9-4a75-9272-06229e706760	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00022	2026-12-03 12:44:17+00	Bankkártya	5835
-786ab505-c0fc-4ecb-a3af-9f1e369d2b03	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00023	2026-12-03 12:56:27+00	Bankkártya	1239
-7d1332dd-29fd-4c11-81d2-4658f9955ac5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00024	2026-12-03 13:18:16+00	Bankkártya	1036
 d2aa1958-073a-4174-b459-4bf31abc98e2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00037	2026-11-20 15:04:45+00	Bankkártya	6200
 f30bf962-0044-4da4-b3c1-03d2220c660c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00042	2026-11-20 15:08:33+00	Bankkártya	696
 ceae107e-168f-4c8f-bfa9-701185071ca5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4100/00043	2026-11-20 15:39:26+00	Bankkártya	1099
@@ -24607,6 +24972,12 @@ b16bf2df-96a6-4ec1-aefc-7fc1cb0b0cf1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 b6901bc5-e8ec-4421-9c93-c221b4817c54	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00015	2026-11-28 09:48:55+00	Bankkártya	3740
 dabecf24-6c0a-4292-9163-ab387adc89af	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00016	2026-11-28 09:56:09+00	Bankkártya	1525
 12d5a9ee-6164-483a-be3a-e1fcec0304e0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4108/00017	2026-11-28 09:57:14+00	Bankkártya	5372
+49e5778f-aaef-468d-bde5-ff1697e75c2e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00029	2026-11-25 14:13:44+00	Készpénz	5595
+53a0eebe-b908-45d8-a907-070346cc366b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00043	2026-11-27 14:52:44+00	Készpénz	9970
+fca0906f-6c2c-4199-ba66-045772fe7076	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00044	2026-11-27 14:53:31+00	Készpénz	12290
+f70ec57f-7901-43a8-aedd-33c2bc1af9c2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00045	2026-11-27 15:01:11+00	Készpénz	0
+45869726-d69a-4367-a498-aab5809996aa	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00046	2026-11-27 15:23:32+00	Bankkártya	640
+beae9f6f-5e39-430c-8184-bd4045138b5c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00047	2026-11-27 15:46:52+00	Készpénz	4315
 8d37ecc8-e4d2-45db-a0bc-dea8ba7ec3d6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00004	2026-12-05 07:55:19+00	Bankkártya	335
 371c7ec9-dfbb-4607-b1e0-7470762316ca	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00005	2026-12-05 08:29:45+00	Készpénz	4240
 d1b3dc91-8e49-4fab-a9f4-ddffee8e5cb2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00006	2026-12-05 08:34:47+00	Bankkártya	1905
@@ -24620,19 +24991,8 @@ de2b57cc-20c1-4a36-91d4-10ccbf8ead3c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 10c6fc20-b743-4843-b895-35dd6c0fabf6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00014	2026-12-05 09:39:57+00	Készpénz	3730
 ad3714d5-5e71-4989-ba20-9f9bf7f2de2b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00015	2026-12-05 09:42:00+00	Készpénz	2270
 9377599c-e84d-4f4b-956d-9c330fe93136	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00016	2026-12-05 09:43:37+00	Bankkártya	1280
-49e5778f-aaef-468d-bde5-ff1697e75c2e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4105/00029	2026-11-25 14:13:44+00	Készpénz	5595
-53a0eebe-b908-45d8-a907-070346cc366b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00043	2026-11-27 14:52:44+00	Készpénz	9970
-fca0906f-6c2c-4199-ba66-045772fe7076	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00044	2026-11-27 14:53:31+00	Készpénz	12290
-f70ec57f-7901-43a8-aedd-33c2bc1af9c2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00045	2026-11-27 15:01:11+00	Készpénz	0
-45869726-d69a-4367-a498-aab5809996aa	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00046	2026-11-27 15:23:32+00	Bankkártya	640
-beae9f6f-5e39-430c-8184-bd4045138b5c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00047	2026-11-27 15:46:52+00	Készpénz	4315
 6f5f0787-0e09-4b01-8a33-71026a686d31	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00017	2026-12-05 09:51:07+00	Bankkártya	3590
 e936967c-2321-492b-b1a4-63480c7a076a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00018	2026-12-05 09:51:51+00	Bankkártya	1325
-96ab7af1-7047-4dbf-a455-f7b723d27ef9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00019	2026-12-05 09:53:01+00	Bankkártya	1135
-fa49df08-c7eb-4d88-a1f9-1f83214c07e3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	Bankkártya	11695
-0a20b597-7c0d-4062-a239-6dc2c3be8aea	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00021	2026-12-05 10:00:38+00	Készpénz	350
-10a8ab14-1eae-473d-b8e1-c3989a605a06	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00022	2026-12-05 10:18:52+00	Készpénz	4380
-18a94e9f-2a44-4ad8-a5b7-98f86946d6f9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00023	2026-12-05 10:23:17+00	Bankkártya	7920
 c85adc8d-904f-4ae4-87a0-4caeb4b065c5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00011	2026-11-24 09:28:34+00	Bankkártya	4680
 d6a80d62-adba-4924-95ca-08ed3b5055d1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00012	2026-11-24 09:48:46+00	Bankkártya	6960
 75a13f4a-d96c-4667-90ea-c0ed7448528e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00013	2026-11-24 09:57:36+00	Bankkártya	1990
@@ -24646,6 +25006,11 @@ aa58aac4-4efe-47ba-b646-7662e02b7512	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 de30c6b2-e485-4add-bc37-353cce81aa09	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00025	2026-11-24 14:05:53+00	Bankkártya	9997
 34b49d42-7eaa-4028-b2fc-dcfc1263cb39	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00026	2026-11-24 14:40:01+00	Bankkártya	3339
 ae5e2861-04b0-41ba-9d85-91ace9cc6ffb	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4104/00027	2026-11-24 15:11:53+00	Bankkártya	960
+96ab7af1-7047-4dbf-a455-f7b723d27ef9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00019	2026-12-05 09:53:01+00	Bankkártya	1135
+fa49df08-c7eb-4d88-a1f9-1f83214c07e3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00020	2026-12-05 09:56:23+00	Bankkártya	11695
+0a20b597-7c0d-4062-a239-6dc2c3be8aea	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00021	2026-12-05 10:00:38+00	Készpénz	350
+10a8ab14-1eae-473d-b8e1-c3989a605a06	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00022	2026-12-05 10:18:52+00	Készpénz	4380
+18a94e9f-2a44-4ad8-a5b7-98f86946d6f9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00023	2026-12-05 10:23:17+00	Bankkártya	7920
 c2cb0147-5db8-4923-9e25-4f21d23dd637	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00016	2026-12-03 10:56:49+00	Bankkártya	2500
 442d79dc-1706-4bb3-bbbd-57e463f3d1cf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00017	2026-12-03 11:05:13+00	Bankkártya	4970
 e41a1c56-1b31-4d49-8486-b0584b1f7267	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00018	2026-12-03 11:07:22+00	Bankkártya	5360
@@ -24736,6 +25101,19 @@ bdb456f5-ce01-4406-bd50-b4eb3d7cfa88	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 3d5f1f20-dcf9-4be9-b9c4-c552aee66b31	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00008	2026-11-30 08:20:51+00	Bankkártya	5275
 b354e6a2-13ab-4891-81cf-0274b3b25f52	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00009	2026-11-30 08:35:58+00	Készpénz	5545
 0694a6aa-23f4-498e-ae9e-0b339ff657d7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4110/00010	2026-11-30 08:43:19+00	Készpénz	350
+c7ecba0d-6341-4f12-8b45-f653a3871046	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00028	2026-12-09 13:53:39+00	Bankkártya	465
+62b7ebab-4e28-47fb-b880-cba4d3c1d080	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00029	2026-12-09 13:58:20+00	Bankkártya	22963
+f4ba7562-686d-4f5f-9d9b-94af773913d4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00030	2026-12-09 14:30:47+00	Készpénz	2475
+bc1b06a1-e6b3-4ff1-9181-cdd1c8cb3e72	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00031	2026-12-09 14:31:53+00	Bankkártya	895
+6a4f0077-a263-4949-8415-10c4d62c328c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00037	2026-12-11 13:59:49+00	Bankkártya	1730
+ef232e70-11a7-473f-99e5-a7dd332b23dc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00038	2026-12-11 14:00:15+00	Bankkártya	565
+61432248-f2a3-4f3f-89eb-8550b5a7e61a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00039	2026-12-11 14:22:26+00	Bankkártya	990
+0a902cdf-1366-43aa-933d-8939b9dd95d0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00040	2026-12-11 15:38:55+00	Bankkártya	3224
+c722fba2-f9de-4426-b5d4-320242562f9e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00041	2026-12-11 15:40:50+00	Bankkártya	1040
+09a39fe4-ab1a-45c3-81be-b3e080762998	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00042	2026-12-11 15:53:28+00	Bankkártya	7881
+e47d8e28-020e-4299-b2cb-1765397063bf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00043	2026-12-11 16:37:18+00	Bankkártya	18171
+d3f6c6a8-dbb1-42a1-b294-78c4b7ab25bd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00044	2026-12-11 16:52:06+00	Bankkártya	4362
+6879fa71-271a-48fd-8cb6-79e17d948c0d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	Bankkártya	15957
 4bf18e39-b077-4163-837b-d917f83850e5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00027	2026-11-27 13:04:56+00	Bankkártya	1050
 c7ac584c-e3a3-4f00-80eb-2c6d6b62dfe0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00028	2026-11-27 13:10:07+00	Bankkártya	2965
 1671187c-42ba-4ed0-98dd-79e2e1670841	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4107/00030	2026-11-27 13:25:38+00	Készpénz	2685
@@ -24755,21 +25133,7 @@ e9396f22-f269-458d-9cfd-51109de0966c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 360ccc45-985a-430f-9d00-c82e8ff0f637	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00004	2026-11-29 09:30:17+00	Bankkártya	4320
 15533b88-d914-463c-b288-617d067b5faa	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00005	2026-11-29 09:43:11+00	Bankkártya	5293
 67ec1792-a18f-46a1-ac45-ca64a708d114	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4109/00006	2026-11-29 09:58:43+00	Bankkártya	2335
-c7ecba0d-6341-4f12-8b45-f653a3871046	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00028	2026-12-09 13:53:39+00	Bankkártya	465
-62b7ebab-4e28-47fb-b880-cba4d3c1d080	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00029	2026-12-09 13:58:20+00	Bankkártya	22963
-f4ba7562-686d-4f5f-9d9b-94af773913d4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00030	2026-12-09 14:30:47+00	Készpénz	2475
-bc1b06a1-e6b3-4ff1-9181-cdd1c8cb3e72	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00031	2026-12-09 14:31:53+00	Bankkártya	895
-6a4f0077-a263-4949-8415-10c4d62c328c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00037	2026-12-11 13:59:49+00	Bankkártya	1730
-ef232e70-11a7-473f-99e5-a7dd332b23dc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00038	2026-12-11 14:00:15+00	Bankkártya	565
-61432248-f2a3-4f3f-89eb-8550b5a7e61a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00039	2026-12-11 14:22:26+00	Bankkártya	990
-0a902cdf-1366-43aa-933d-8939b9dd95d0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00040	2026-12-11 15:38:55+00	Bankkártya	3224
-c722fba2-f9de-4426-b5d4-320242562f9e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00041	2026-12-11 15:40:50+00	Bankkártya	1040
-09a39fe4-ab1a-45c3-81be-b3e080762998	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00042	2026-12-11 15:53:28+00	Bankkártya	7881
-e47d8e28-020e-4299-b2cb-1765397063bf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00043	2026-12-11 16:37:18+00	Bankkártya	18171
-d3f6c6a8-dbb1-42a1-b294-78c4b7ab25bd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00044	2026-12-11 16:52:06+00	Bankkártya	4362
-6879fa71-271a-48fd-8cb6-79e17d948c0d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00001	2026-12-12 06:44:50+00	Bankkártya	15957
 2724f55e-81c0-44b5-a5df-16b34c93c0ab	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00002	2026-12-12 06:59:09+00	Bankkártya	7130
-b08e6831-37d8-48d0-b2b1-438a6ddeb07d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00047	2026-12-14 16:29:15+00	Bankkártya	5962
 5a15b69b-7c2c-439d-96a7-23e13f6718b2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00042	2026-12-07 16:00:36+00	Bankkártya	1230
 cfaf58a4-ba7e-42da-89e7-e64b0214e62c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00001	2026-12-08 06:25:39+00	Bankkártya	350
 78c2fbd5-3f8d-44d1-839b-68bf56ac6903	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00002	2026-12-08 06:35:40+00	Bankkártya	1337
@@ -24784,256 +25148,13 @@ a6dcf4e1-3c78-4d7e-ba40-0bf3916ddb50	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813
 be020602-b218-4d58-b390-a216ff19f698	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00042	2026-12-08 15:36:08+00	Bankkártya	3402
 1bbcc21f-920e-4448-a8ab-de9b49d54d01	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00043	2026-12-08 15:38:29+00	Bankkártya	1250
 962b5f18-ce28-4285-969d-68b8a1b20f53	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4118/00044	2026-12-08 16:08:46+00	Bankkártya	7525
-35f3115e-a65c-49eb-9cf4-72d2898e91e8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00011	2026-12-09 08:40:05+00	Bankkártya	1550
-f4d5d97e-3180-4e99-b3d7-c05b1da4273f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00012	2026-12-09 09:01:50+00	Bankkártya	13710
-135694b3-fcdf-4997-b8b0-6121b9beb5b1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00013	2026-12-09 09:15:41+00	Bankkártya	885
-b07adc6c-8798-4241-94e3-12b44815a275	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00014	2026-12-09 09:23:00+00	Bankkártya	8487
-7e918b4d-8300-431c-95cf-c9fbbc50b035	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00015	2026-12-09 09:59:18+00	Készpénz	13490
-1ae150b9-c65e-4813-9cbb-2e9b85a7730c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00016	2026-12-09 10:44:38+00	Bankkártya	11184
-93c8a68c-7306-4079-a027-8017aaf3c32f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00017	2026-12-09 10:57:22+00	Bankkártya	3000
-0b9671e9-7b48-4995-93c1-56b7e94dc17a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00018	2026-12-09 11:00:44+00	Bankkártya	480
-b92e462a-2e6b-44d5-a296-a02cf1ec8106	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00019	2026-12-09 11:35:26+00	Bankkártya	4818
-9d8ed6e0-8697-4b82-ad9f-43c4e8d2f003	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00020	2026-12-09 11:42:32+00	Készpénz	11730
-799d08e5-bfb4-4cdd-a852-e8c29e60371f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00021	2026-12-09 11:54:25+00	Bankkártya	4130
-0a443f0b-bccb-4d15-befd-719a60fa1cf2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00022	2026-12-09 12:16:10+00	Bankkártya	5235
-5a073d2e-296d-4783-a024-ce6c177f54da	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00023	2026-12-09 13:00:08+00	EGYEB-UTALVÁNY	2675
-fe5206f9-ba78-49d2-9c25-8cfbf885f735	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00024	2026-12-09 13:26:52+00	Bankkártya	985
-58d1fb3e-9e32-411a-b1a1-f96b5d628688	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00025	2026-12-09 13:32:32+00	Bankkártya	6000
-a8a1383e-3143-4169-8f37-3684604e6020	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00026	2026-12-09 13:37:52+00	Bankkártya	3820
-e942ed84-7ab3-46a1-8ed5-5e1cff631b29	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00027	2026-12-09 13:44:53+00	Bankkártya	18993
-207da06e-d46c-454b-a9e6-a9ebd5e71d87	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00032	2026-12-09 14:34:50+00	Bankkártya	9505
-ba2dce0d-592a-4895-9441-b3be9a39d3c8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00033	2026-12-09 14:37:06+00	Bankkártya	2739
-a88e5527-1d1a-46b5-afd3-11852e044730	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00034	2026-12-09 14:39:53+00	Készpénz	0
-3e8126bb-d854-4553-98ce-6f125e89bf07	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00035	2026-12-09 15:30:33+00	Bankkártya	6045
-e0084d95-e735-4e91-ac40-e9271295c149	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4119/00036	2026-12-09 15:37:35+00	Bankkártya	1790
-f8c8a404-878b-4b39-9d52-edc90ff49074	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00001	2026-12-10 06:26:51+00	Bankkártya	12150
-cb2c8c3e-dd7c-460a-b8c7-68fe91501e01	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00002	2026-12-10 07:11:50+00	Bankkártya	650
-f1952920-aa67-4a00-a64c-93cdd80c2c58	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00003	2026-12-10 07:22:52+00	Bankkártya	1750
-15de5a2b-1131-42eb-95cb-e00a9d8e00c6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00004	2026-12-10 07:34:46+00	Bankkártya	640
-d14e43c3-4a02-4485-a52e-9a2f9f4aa85b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00005	2026-12-10 08:09:02+00	Bankkártya	700
-c974db8c-fdf9-4a94-aae9-e603bbf40d8d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00006	2026-12-10 08:21:08+00	Bankkártya	700
-87268c05-12cb-4a64-bc50-ed0b300cfbad	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00007	2026-12-10 08:31:41+00	Bankkártya	1350
-67abd756-e543-4ad2-b9b6-914803f24848	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00008	2026-12-10 08:49:42+00	Bankkártya	7848
-5d1220b8-be38-43a3-ab0d-d7dac6c1c9a3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00009	2026-12-10 09:36:48+00	Bankkártya	1353
-2597f679-561c-4492-b00c-743dfb68603c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00012	2026-12-10 10:14:40+00	Bankkártya	1440
-e27cdc89-a861-46b0-91cf-a81608883c9c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00013	2026-12-10 10:27:50+00	Bankkártya	4600
-e6313df6-44cd-4062-8e2e-d493e2fd2d94	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00014	2026-12-10 10:32:42+00	Bankkártya	9120
-6490dd07-3f8a-487a-95e7-8fb1bcce79b1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00015	2026-12-10 10:42:03+00	Bankkártya	4612
-40778ab9-2bc6-47fe-8be6-c1080b09d95d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00016	2026-12-10 10:44:20+00	Bankkártya	4640
-1dcaeabc-902b-46cf-9f6e-dd743471844f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00017	2026-12-10 10:48:40+00	Bankkártya	3300
-0325d6b5-a9ce-473b-b019-a1bbeb70bb6c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00018	2026-12-10 11:00:21+00	Bankkártya	4130
-10bfb62f-56db-47cc-ac6c-e3b77444bbfe	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00019	2026-12-10 11:06:14+00	Bankkártya	7381
-69934296-d32d-456a-b38b-725d8eb5231c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00020	2026-12-10 11:29:45+00	Bankkártya	4890
-58e70c5a-0ada-4f94-855a-9c62c7e57024	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00021	2026-12-10 11:30:21+00	Bankkártya	1640
-fc49d928-e22d-4816-996c-0b5a5b66e574	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00032	2026-12-12 11:49:32+00	Készpénz	4825
+42adabcb-eccf-465b-a54f-1641d34e00e2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00016	2026-12-02 13:54:29+00	Készpénz	7640
 4fe69fa4-86f2-4311-bd66-f748822c87f1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00005	2026-12-01 10:17:39+00	Bankkártya	1450
 e0a1dad3-13ca-4419-82a6-85f150ec1af6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00006	2026-12-01 10:23:17+00	Bankkártya	2085
 d2640fd0-899c-4872-9c93-04640e765b0b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00007	2026-12-01 11:04:45+00	Bankkártya	2015
 ee6b81f6-6fc7-4e31-87f6-120c73816198	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4111/00008	2026-12-01 11:26:30+00	Bankkártya	2641
-42adabcb-eccf-465b-a54f-1641d34e00e2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00016	2026-12-02 13:54:29+00	Készpénz	7640
 13626808-79a8-47b9-bfd3-6ce9971c1827	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4112/00017	2026-12-02 14:01:15+00	Bankkártya	1390
-81bb3e71-7640-4eaf-9e56-482d8ad4095a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00001	2026-12-03 06:14:44+00	Bankkártya	8580
-686a67e1-32d6-4427-857b-3b84ceb6b0d5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00002	2026-12-03 07:44:39+00	Bankkártya	3920
-45faa8ec-84cc-493b-8e41-22c030d35c01	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00012	2026-12-03 10:19:41+00	Bankkártya	2253
-eae7dd72-efec-46ce-a46b-eea37663e5f9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00013	2026-12-03 10:20:15+00	Bankkártya	575
-b60f4553-2381-4f18-a3b1-7e133b6766ee	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00014	2026-12-03 10:36:17+00	Bankkártya	973
-895b33e9-562d-40cf-87f6-f524c516173c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00015	2026-12-03 10:54:17+00	Bankkártya	8558
-6275faed-3adf-4e76-b67e-d9e4450fae4c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00032	2026-12-03 15:01:41+00	Bankkártya	5497
-c537cae2-3647-4b94-ac10-a684f7249cb7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00033	2026-12-03 15:01:44+00	Bankkártya	5000
-2de56dd5-5341-4ae4-a25d-e13c0811b456	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00042	2026-12-03 15:32:12+00	Bankkártya	1280
-54992010-2ed1-4e63-9d03-75194de295cc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00043	2026-12-03 15:35:17+00	Bankkártya	5123
-c03c4c16-2832-44ac-bf56-99720eade983	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00044	2026-12-03 16:18:02+00	Bankkártya	6890
-eb174182-22d1-4edf-ac38-d8b06a717ab9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00045	2026-12-03 16:20:10+00	Bankkártya	3535
-a643109c-2704-4053-8e19-8f77de5ab409	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4113/00046	2026-12-03 16:38:48+00	Bankkártya	27
-c083cd94-3b1d-41d0-99ef-52d73408b76a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00001	2026-12-04 06:16:16+00	Bankkártya	1300
-d1563543-8761-4df6-b26e-94bfec7c6fad	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00002	2026-12-04 06:49:19+00	Bankkártya	3942
-88fa710c-ae9e-4007-b726-2bf9f8a389a7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00003	2026-12-04 07:03:06+00	Bankkártya	3932
-9f38335f-b4b5-444b-ba04-c82e88506698	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00004	2026-12-04 07:05:42+00	Bankkártya	2004
-6f41745b-82e7-4c0e-a8a5-60d29c695627	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00006	2026-12-04 08:07:17+00	Bankkártya	1825
-12de15cc-5c17-40ed-b038-cda0fedf6acf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00007	2026-12-04 08:09:52+00	Bankkártya	3652
-512cc329-3352-4b70-90c3-26b1d86a3ac1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00008	2026-12-04 08:17:38+00	Bankkártya	1841
-9aac3642-2ef6-48d7-807e-bfd192d0040d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00009	2026-12-04 08:25:57+00	Bankkártya	6183
-02bf4683-fbed-4a22-ae68-9a2269dfb572	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00010	2026-12-04 08:36:50+00	Bankkártya	3560
-3d36a65e-fa9e-4581-aad0-153de5af906d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00011	2026-12-04 08:37:34+00	Bankkártya	3320
-8913f6a7-3da5-44d3-adcc-e33425285e61	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00017	2026-12-04 09:36:57+00	Bankkártya	1480
-95a306be-3fe1-4107-a95a-8907fab78426	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00019	2026-12-04 09:51:52+00	Bankkártya	2165
-892eb3f7-e4bc-4c96-956f-1a569e647be6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00020	2026-12-04 10:10:19+00	Bankkártya	1530
-d46df3cb-aeda-4c36-993d-ad76570253af	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00021	2026-12-04 10:28:03+00	Bankkártya	2000
-1241d21a-01e0-4b78-b5fb-aa1184ea954d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00022	2026-12-04 10:41:22+00	Bankkártya	5617
-07ab618a-2441-4540-9187-f5ab0dea3dc1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00023	2026-12-04 10:42:23+00	Bankkártya	4705
-837a1f1d-2df5-4911-a10e-43e9fd74850f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00024	2026-12-04 10:42:53+00	Bankkártya	1930
-d5cc0659-52b7-40db-8941-42c1805c860e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00025	2026-12-04 10:45:46+00	Bankkártya	12193
-a721d520-69e7-4b27-9cca-2ab47fd72114	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00026	2026-12-04 11:20:30+00	Bankkártya	525
-2c6c7c47-1165-4b9f-bf9a-8739acdd8b3b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00027	2026-12-04 11:20:56+00	Bankkártya	415
-a4a7b78c-b581-4888-8f21-9a0cfaafaed0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00028	2026-12-04 11:38:00+00	Bankkártya	6331
-c5ff9a3c-7707-48dd-af17-586348eca796	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00029	2026-12-04 11:42:32+00	Bankkártya	515
-32217afd-f7b7-4469-b6bb-017f49948b71	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00030	2026-12-04 11:55:29+00	Bankkártya	1000
-a3077279-8650-4099-9e29-2ab9937ea983	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00031	2026-12-04 11:55:42+00	Bankkártya	250
-1b3711d6-0606-4896-ba2e-a4054cc1edb8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00032	2026-12-04 12:27:44+00	Készpénz	2135
-46041b8c-931d-44c5-b4b6-b5132799996b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00033	2026-12-04 12:32:36+00	Bankkártya	8198
-f2dee41a-3f8a-4e45-995d-019975682a51	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00034	2026-12-04 12:34:38+00	Bankkártya	3030
-3905ae0a-20cf-476c-94d5-d4d26ffdfdd4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00035	2026-12-04 12:49:33+00	Bankkártya	4091
-68330d78-3af7-401b-8509-289130dbc86f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00036	2026-12-04 13:27:39+00	Bankkártya	2350
-f506e7ec-8614-43a5-9c80-3dad81f0cc7c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00040	2026-12-04 14:24:29+00	Bankkártya	7817
-5ac99db4-f0e6-4ca6-b0ef-e4cfc675923c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00041	2026-12-04 14:40:44+00	Bankkártya	4100
-e2cb3443-214e-45d4-91d6-5b0b082a4632	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00042	2026-12-04 14:56:47+00	Bankkártya	1250
-65064c47-dcdf-4581-b345-6a5de2c238cc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00043	2026-12-04 15:11:34+00	Bankkártya	640
-6a7a2f98-999c-43c0-8db6-0a9fdf85d93c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00044	2026-12-04 15:22:13+00	Bankkártya	3425
-ad4cee7a-793e-4143-b206-c0f8d8896061	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00045	2026-12-04 15:26:25+00	Bankkártya	1670
-35390b7e-28b7-49b6-8872-6c15145b0edd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00046	2026-12-04 15:29:27+00	Bankkártya	3360
-7e6f6bd4-b507-4738-8ef8-733c7e4ced98	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00047	2026-12-04 15:55:28+00	Bankkártya	4327
-b895d600-d10c-4a02-b21b-820c8b97915e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00048	2026-12-04 16:27:11+00	Bankkártya	1000
-86061dab-5d07-4202-aae8-71a59fcf9c59	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4114/00049	2026-12-04 16:46:13+00	Bankkártya	23446
-77fcfa8d-6fc4-48f9-917c-b669dfef825f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00001	2026-12-05 07:18:07+00	Bankkártya	4155
-2421bc26-e070-45c2-8568-23a43f708fd5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00002	2026-12-05 07:40:23+00	Bankkártya	4102
-3f3924dd-b787-48d7-be0c-a301443a4951	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4115/00003	2026-12-05 07:47:40+00	Bankkártya	8720
-1906fe52-75f7-4f08-8159-8f7b0a4a798c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00004	2026-12-07 07:02:53+00	Bankkártya	4470
-11033d53-b996-4f73-b9d0-1cd822555190	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00005	2026-12-07 07:05:51+00	Bankkártya	1600
-18a595b3-ef38-46cc-8d10-7ca742e39e15	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00006	2026-12-07 07:18:26+00	Bankkártya	1435
-b32c0a4e-e9e3-4c3e-afa9-6a3ae796400f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00007	2026-12-07 07:34:15+00	Bankkártya	10250
-a5cc76ee-5332-4f18-a58b-6af42b4b0978	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00008	2026-12-07 08:05:01+00	Bankkártya	3067
-f27cc07c-7507-483c-991e-09c45cbda71b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4117/00009	2026-12-07 08:15:37+00	Bankkártya	15290
-2e83eda4-127f-44d7-9187-44350ce69949	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4120/00039	2026-12-10 16:31:24+00	Bankkártya	2930
-b767fed8-1ded-4199-9e04-d47c3e557aba	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00002	2026-12-11 06:20:35+00	Bankkártya	1197
-3f485df2-c9f3-427b-a44f-c2a5b73127c1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00003	2026-12-11 06:43:40+00	Bankkártya	14489
-7f6135e7-1e5e-4bb5-8965-892dbe852cd5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00004	2026-12-11 06:49:19+00	Bankkártya	640
-c1f53f68-4393-4544-bdde-1212c7818aa7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00005	2026-12-11 07:08:56+00	Bankkártya	7737
-ca1876b2-46f6-47d1-9248-62db665f4072	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00006	2026-12-11 07:11:22+00	Bankkártya	9890
-0ff184fd-7285-48e0-9791-a463152da80f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00007	2026-12-11 07:26:37+00	Bankkártya	4870
-dccafaba-24ef-43e5-9ce1-c61efd00f7b3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00008	2026-12-11 08:15:08+00	Bankkártya	4544
 d5039347-8fe6-4be6-9b33-af911daef0a7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00009	2026-12-11 08:36:55+00	Készpénz	1930
-141fc620-7b8a-487e-a891-e832a07c8407	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00010	2026-12-11 08:40:59+00	Bankkártya	2300
-d9530d78-112c-49b9-8258-5cfb81f7d357	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00011	2026-12-11 08:42:44+00	Bankkártya	3725
-aaa604b1-84b2-4233-8c1b-a504b6a3d738	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00012	2026-12-11 09:07:22+00	Bankkártya	2640
-d38655fb-aa38-46a3-91a5-e4a48c66830d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00013	2026-12-11 09:08:33+00	Bankkártya	1010
-1f9e8611-476b-4671-980c-376ba01f6db3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00014	2026-12-11 09:14:37+00	Bankkártya	970
-2725fbb8-b508-4a8a-9594-28d040266fe6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00015	2026-12-11 09:39:10+00	Bankkártya	4766
-5e759064-1af7-4e31-bc84-64ca1b37eef5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00016	2026-12-11 09:52:16+00	Bankkártya	2210
-03e9856d-362f-456f-9d6c-04dcdec01f4f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00017	2026-12-11 10:27:30+00	Bankkártya	2342
-46e06c36-4d31-4ad6-ba1d-15501dbfaa08	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00018	2026-12-11 10:40:46+00	Bankkártya	1239
-ce5bafd7-68b1-498f-bc0a-de9b9bda461a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00019	2026-12-11 11:00:07+00	Bankkártya	3876
-38c99a36-1846-4f7f-b552-0c6820414796	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00020	2026-12-11 11:06:01+00	Bankkártya	2935
-7ff5b2f3-bb46-48c1-ba5b-1b9b98b0dbdf	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00022	2026-12-11 11:26:22+00	Bankkártya	7991
-a2376473-cae8-468b-8d40-e1ef2c6f6cfd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00023	2026-12-11 11:26:59+00	Bankkártya	1630
-e75bd8c7-c805-49c7-834c-e3df7ae9a2a2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00024	2026-12-11 11:29:32+00	Bankkártya	4982
-f87d69aa-6558-42de-b32a-7161ed77c5e0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00025	2026-12-11 11:33:02+00	Bankkártya	10232
-bdddee14-bef8-4bc6-9ddd-3fa77173b673	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00026	2026-12-11 11:52:45+00	Bankkártya	9445
-66f0b410-8829-4d61-82cd-7e15f284890a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00027	2026-12-11 11:56:13+00	Bankkártya	7127
-f8a9697b-f0cb-4b51-8dd3-da98a1e8023e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00028	2026-12-11 12:17:52+00	Bankkártya	4100
-a25c376d-dcba-43dd-b9fb-ea0265fc58af	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00029	2026-12-11 12:19:02+00	Bankkártya	2349
-d87b3f46-941c-4d22-8bae-ce89bfac91ef	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00030	2026-12-11 12:33:45+00	Bankkártya	3910
-1ce2437a-903b-4789-b0f4-77a3c5b2237a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00031	2026-12-11 12:36:26+00	Bankkártya	1981
-39a34052-227c-45a8-a4a0-271ea1109137	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00032	2026-12-11 12:47:09+00	Bankkártya	8255
-457153cd-46e5-48f5-ae4e-00830dcc24fe	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00033	2026-12-11 12:59:01+00	Készpénz	840
-8b010b5a-36d8-4b41-b226-a40b22677c94	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4121/00034	2026-12-11 13:12:55+00	Készpénz	750
-92fd668b-2254-40c1-967c-1e199fc7273e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00003	2026-12-12 07:01:54+00	Bankkártya	2430
-a7a8d646-ae7b-4935-aca9-95dbea90d0df	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00004	2026-12-12 07:04:19+00	Bankkártya	6715
-6a6f2ab8-f371-4093-9b32-638b24ae8af5	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00005	2026-12-12 07:06:55+00	Bankkártya	6755
-be8d9ef1-296d-4ebc-9c7b-e71266e139f0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00006	2026-12-12 07:14:18+00	Bankkártya	6276
-64ec6500-2f74-439b-9532-c40a4c3479b4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00007	2026-12-12 07:46:44+00	Készpénz	6205
-72708af0-e647-4194-a7d4-4f5276d2ee0d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00008	2026-12-12 07:56:02+00	Bankkártya	4930
-35fd5211-8425-4399-aba5-8133e7b163dc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00009	2026-12-12 07:59:20+00	Bankkártya	1125
-df3bfa09-dc82-4c24-95af-59448f92f83e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00010	2026-12-12 08:00:08+00	Bankkártya	1537
-7cbf9bf5-6f4b-4c43-90e3-7650b8963a5d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00011	2026-12-12 08:01:59+00	Bankkártya	3003
-e5761c2c-1016-4b53-b864-823bb55d5e1b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00012	2026-12-12 08:04:11+00	Bankkártya	1632
-4673238c-fa18-4b3d-baf4-7299949f05ba	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00013	2026-12-12 08:29:08+00	Készpénz	1855
-ecb11f72-7cc3-4125-9ffe-83646bf77065	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00014	2026-12-12 08:32:59+00	Bankkártya	7973
-80eaeb81-9422-4385-8593-e27d7682b256	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00015	2026-12-12 08:39:06+00	Bankkártya	3442
-0139199a-6496-471a-8edf-3b154be673dc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00016	2026-12-12 08:39:28+00	Bankkártya	5670
-97745609-8e61-4546-a018-06c40eef23c4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00017	2026-12-12 08:42:18+00	Bankkártya	20910
-7f441b0a-1f5b-454c-a8ad-ccfebe9a73dd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00018	2026-12-12 08:44:58+00	Bankkártya	21854
-3057c462-b6ca-4927-843d-feb3fe7cfaef	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00019	2026-12-12 09:08:38+00	Bankkártya	6692
-595d2ec7-05e6-428a-93c0-356bbd9c1ccb	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00020	2026-12-12 09:47:20+00	Bankkártya	2990
-eef2edc5-5be8-4ac4-bf4a-ef157e053d2b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00021	2026-12-12 09:49:00+00	Bankkártya	2080
-a06c6435-1d27-4d95-b735-c932740b672d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00022	2026-12-12 09:58:02+00	Készpénz	2645
-5a4947d5-f1b9-4c5e-91e7-3373441065f6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00023	2026-12-12 10:04:13+00	Bankkártya	4215
-86c69559-2701-4ccb-bfb9-de7ffb2bc013	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00024	2026-12-12 10:23:06+00	Bankkártya	7470
-d141f621-4278-4987-993f-2b1c54f3f526	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00025	2026-12-12 10:28:08+00	Bankkártya	3140
-100859f9-da64-4f37-807c-6016cba2099a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00026	2026-12-12 10:28:16+00	Bankkártya	2225
-05639409-90bc-499d-877a-29fe5e1ef251	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00027	2026-12-12 10:56:51+00	Bankkártya	9059
-6f6d6685-bb25-4195-b266-68ce196c0ca8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00028	2026-12-12 11:03:34+00	Bankkártya	17990
-f9a89f86-0649-479b-8e38-87e912dbd3b8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00029	2026-12-12 11:07:12+00	Bankkártya	6695
-76714ff4-0a81-434a-a66b-6ae6f25e0727	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00030	2026-12-12 11:22:48+00	Bankkártya	11290
-5adc4217-91d5-4c26-8a84-8106e35fa8c1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4122/00031	2026-12-12 11:38:11+00	Készpénz	1990
-87010532-8817-4430-8a7d-b928ce6b3427	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00001	2026-12-13 06:26:16+00	Bankkártya	7345
-66e5468c-3760-4575-b741-3c277c965081	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00002	2026-12-13 07:30:49+00	Bankkártya	4690
-6d9c21fa-b79b-47ae-b2db-2c6888c3fc69	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00003	2026-12-13 08:32:50+00	Bankkártya	6500
-84b4984b-1b3c-4eb4-8d62-e827d07de3ea	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4123/00004	2026-12-13 08:56:51+00	Bankkártya	3450
-e6656b71-aa0b-498a-8cb9-04071430db09	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00001	2026-12-14 06:30:43+00	Bankkártya	5614
-204849d0-db80-4959-b6ea-8d8c9bf6884b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00002	2026-12-14 06:33:51+00	Készpénz	1200
-cd2005c9-9ea1-42b7-aca5-9d9b2455373e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00003	2026-12-14 06:41:40+00	Bankkártya	250
-6cf77949-c155-42a7-bdce-c5aef99e7f99	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00004	2026-12-14 06:45:52+00	Bankkártya	5265
-bd0ae4d8-0e87-4c23-badc-cb034e9bd472	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00005	2026-12-14 06:55:50+00	Bankkártya	875
-578de9a1-17dd-4dc6-ab3e-3760f251d909	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00006	2026-12-14 06:57:46+00	Bankkártya	609
-bfa48118-afe8-4b70-838c-b14601597516	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00007	2026-12-14 07:07:57+00	Bankkártya	9279
-2bc23772-a1ae-4470-abf1-53f117797ed3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00008	2026-12-14 07:10:52+00	Bankkártya	2427
-05f44f1f-3398-467f-918c-d9efb297475e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00009	2026-12-14 07:12:03+00	Készpénz	3075
-3cd34c98-2352-4d8f-a9af-91fb8e2993b0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00010	2026-12-14 07:26:23+00	Bankkártya	2520
-e94bc3d2-0f63-4a82-bfe3-f3762b17df51	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00011	2026-12-14 07:32:49+00	Bankkártya	2140
-a4b03c6c-356b-4115-aa1a-7a5074d93f85	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00012	2026-12-14 08:32:05+00	Bankkártya	3925
-e85db522-524e-4a26-b182-8aa2c006b647	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00013	2026-12-14 08:34:41+00	Készpénz	3550
-e110c8a6-08fd-4759-a6cb-501f5d31223c	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00014	2026-12-14 08:47:40+00	Bankkártya	1140
-3a9e1f18-5209-4d66-8a96-98884af861b8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00015	2026-12-14 08:56:29+00	Bankkártya	4839
-f1367656-1523-400a-96d3-db6e09eec81b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00016	2026-12-14 09:12:48+00	Bankkártya	8425
-24062132-08f5-44d8-a8a8-211409d9fe93	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00017	2026-12-14 09:24:04+00	Bankkártya	875
-200326b6-94d6-4261-a0e9-6045405c5f4d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00018	2026-12-14 09:26:03+00	Bankkártya	1700
-007c5779-e891-409c-8c51-eb6d681d87b3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00019	2026-12-14 09:37:43+00	Bankkártya	2660
-06ff78cc-4d1a-4cf1-846d-a5c6922715a2	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00020	2026-12-14 09:46:25+00	Készpénz	750
-99c12567-73ba-41a6-b7f4-f6d429bc1b92	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00021	2026-12-14 10:20:00+00	Bankkártya	6412
-fa7aafdc-f45b-432f-9057-28974f568392	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00022	2026-12-14 11:00:38+00	Bankkártya	4884
-109ec463-bdaa-4e70-9a07-1265e26b3ca8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00023	2026-12-14 11:05:13+00	Bankkártya	6014
-c6dc581a-4086-4e67-ba35-51fd93588de1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00024	2026-12-14 11:09:09+00	Bankkártya	755
-26d259f5-e870-4172-9545-f41e93098cc8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00025	2026-12-14 11:15:41+00	Bankkártya	1430
-397a98f0-c364-49c1-a5cd-0abd804eaaca	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00026	2026-12-14 11:28:09+00	Bankkártya	8825
-7a297731-b2fc-4139-ac29-8f022d4bf2ce	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00027	2026-12-14 11:29:49+00	Bankkártya	1460
-064ab8be-9db9-41c2-a2b1-5371d22ae78f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00028	2026-12-14 11:36:49+00	Bankkártya	7380
-36894fab-8612-427e-aaf7-155a83bd4ad6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00029	2026-12-14 12:01:49+00	Készpénz	5790
-e9f2ef86-5b25-41aa-bfc9-1d1ddea9e902	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00030	2026-12-14 12:05:11+00	Bankkártya	12375
-d17ae2c0-523f-4707-8f1c-68f9e4567c34	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00031	2026-12-14 12:31:46+00	Készpénz	5145
-5bbb2a56-ac1c-441c-9727-2612db8f1135	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00032	2026-12-14 12:34:38+00	Készpénz	0
-0fdd8d90-c325-48a7-9a9a-a28a17092dcd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00033	2026-12-14 12:44:43+00	Bankkártya	1893
-c89b4f2c-0bdc-43c4-91bc-d7b6b560d48d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00034	2026-12-14 13:11:27+00	Bankkártya	7395
-6f16e909-95bb-492c-9840-11ffe7af9bbc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00035	2026-12-14 13:32:17+00	Bankkártya	2210
-dbcde62c-f546-4def-94ac-45e0787f4f84	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00036	2026-12-14 13:45:04+00	Bankkártya	1855
-bd038f9d-e50e-419f-b59b-12e8029deaef	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00037	2026-12-14 15:02:18+00	Bankkártya	3377
-52f87cca-ef22-47a2-aa07-ed41e42553a9	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00038	2026-12-14 15:09:46+00	Bankkártya	4945
-92740a2f-1b63-4779-91bb-d6aef1cd4cf1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00039	2026-12-14 15:22:19+00	Bankkártya	3070
-6399a5bc-9a3d-4086-83a6-e503f1fad346	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00040	2026-12-14 15:25:06+00	Bankkártya	1740
-5a325750-fce4-4dbc-91c4-92d7dc12b2a8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00041	2026-12-14 15:29:08+00	Bankkártya	4480
-6a39f339-b6bc-4ebb-87e7-92f72804c314	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00042	2026-12-14 15:35:25+00	Bankkártya	9482
-5ad36e2b-20e9-455e-aa9c-3dfe73f206c6	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00043	2026-12-14 15:47:31+00	Bankkártya	13558
-46766b13-182f-41c1-a257-bcb828d36e24	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00044	2026-12-14 15:50:22+00	Bankkártya	4650
-c0cf885d-ef65-4d1d-a2d3-f6d6af7ac692	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00045	2026-12-14 15:53:25+00	Készpénz	3840
-b04ae472-6230-48b6-848d-af8bfb5b38fb	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4124/00046	2026-12-14 15:57:33+00	Bankkártya	4724
-68781158-257a-4f7f-975a-14ceb62bfb61	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00001	2026-12-15 06:40:25+00	Bankkártya	700
-42ca6a3c-dfa8-4578-bfcf-74583c320a63	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00002	2026-12-15 06:45:39+00	Bankkártya	660
-33ece638-abbe-4c7d-bdfa-ac4b2ddfb22f	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00003	2026-12-15 07:01:33+00	Bankkártya	2352
-9689c3c7-134a-44a3-8072-b64ccdf6e690	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00004	2026-12-15 07:45:01+00	Bankkártya	10531
-866638aa-7dc9-464b-9849-0f5ca84fd150	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00005	2026-12-15 07:45:43+00	Bankkártya	1500
-3da56dc7-b71b-4762-b90e-4d7c03e00808	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00006	2026-12-15 08:08:11+00	Bankkártya	4655
-67bf676a-ac95-4b0e-a894-8f0f8e7ec989	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00007	2026-12-15 08:40:00+00	Bankkártya	50
-c8010abf-96be-42cd-8730-e7477eb62ab1	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00008	2026-12-15 09:06:06+00	Bankkártya	1835
-6405bd0c-0547-4aa8-b7e0-cd2cfc368f9d	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00009	2026-12-15 09:26:03+00	Bankkártya	1516
-af243ea6-fb8c-4f0d-a34e-aec90d6614e4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00010	2026-12-15 09:30:59+00	Bankkártya	10750
-efcfe3d8-eced-49e4-8b1e-acdaeafafc9b	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00011	2026-12-15 09:33:26+00	Készpénz	3585
-1fb4713b-fd8d-4f58-9e3e-aa5f7100d17a	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00012	2026-12-15 09:49:57+00	Bankkártya	812
-d61cc377-00e5-4d8f-b070-f92f6a0561ba	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00013	2026-12-15 09:53:24+00	Bankkártya	4500
-474ed4c0-1855-40f0-a736-3b20b7603490	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00014	2026-12-15 09:56:10+00	Bankkártya	10920
-39e10ca9-7a48-4fe3-9b40-100b5507aab4	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00015	2026-12-15 10:13:13+00	Bankkártya	8410
-17fc0c1e-5d52-482c-831f-628b634eca98	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00016	2026-12-15 10:16:59+00	Bankkártya	14632
-585d068c-e0ca-4e3b-a7b5-db7dafd176cd	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00017	2026-12-15 10:48:12+00	Bankkártya	2085
-9fd58806-14e5-4e0a-9fb5-d3e07b890bcc	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00018	2026-12-15 10:54:41+00	Bankkártya	2981
-8c280791-7196-4d24-abc4-f31d1d1378a0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00019	2026-12-15 11:01:47+00	Bankkártya	1095
-f2478bf4-30d9-49f2-9256-7e4e224fda40	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00020	2026-12-15 11:53:12+00	Bankkártya	8902
-356d53ff-58a0-4214-a82e-ce7a16935ba8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00021	2026-12-15 12:21:23+00	Készpénz	2870
-68be799b-d89c-419e-8c11-cdcd3f4833a8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00022	2026-12-15 12:25:09+00	Bankkártya	6555
-755673d9-e1e6-45ca-94bd-77f094fcfab3	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00023	2026-12-15 12:45:39+00	Bankkártya	13215
-dbdb735b-0577-43e0-a77d-9e81bc00509e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00024	2026-12-15 13:11:03+00	Készpénz	2890
-e1aa73b7-ed7f-4b4f-a337-cc49b591c186	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00025	2026-12-15 13:14:24+00	Bankkártya	2177
-94cee45e-8374-4de0-9349-fd3f275daa5e	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00026	2026-12-15 13:15:25+00	Bankkártya	750
-4a293174-000b-40b9-b8cd-fd25d039fd95	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00027	2026-12-15 13:37:21+00	Bankkártya	1500
-dea274a1-4030-494d-b9ea-1ab0f1d383a7	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00028	2026-12-15 13:43:52+00	Készpénz	1495
-067d7f01-3225-4e59-ac6b-b201d2b660d8	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00029	2026-12-15 13:57:22+00	Készpénz	850
 55f911e2-0949-4330-91ac-9b8ee13120ce	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00030	2026-12-15 14:00:16+00	Bankkártya	7090
 7319a540-97ae-4a0c-b9be-14f07b123d30	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00031	2026-12-15 14:32:13+00	Bankkártya	11360
 c13f8e1b-72c7-4e5e-a49e-043e9322e6a0	a9d23ad5-2c8d-48ce-8089-3b95902a3632	A00813560	4125/00032	2026-12-15 14:35:28+00	Bankkártya	5395
@@ -25486,6 +25607,7 @@ COPY public.sync_runs (id, company_id, source, run_at, items_found, items_failed
 438	a9d23ad5-2c8d-48ce-8089-3b95902a3632	opg	2026-12-13 19:45:36.277479+00	1095	0	2026-11-29 07:22:50+00	2026-12-13 09:43:27+00	\N
 442	a9d23ad5-2c8d-48ce-8089-3b95902a3632	invoice_inbound	2026-12-14 22:02:23.908712+00	114	0	2026-11-10 00:00:00+00	2026-12-14 00:00:00+00	\N
 443	a9d23ad5-2c8d-48ce-8089-3b95902a3632	invoice_outbound	2026-12-14 22:02:23.908712+00	5	0	2026-11-10 00:00:00+00	2026-12-14 00:00:00+00	\N
+447	a9d23ad5-2c8d-48ce-8089-3b95902a3632	opg	2026-12-16 15:50:50.934326+00	1252	0	2026-12-02 06:42:32+00	2026-12-16 10:03:24+00	\N
 330	a9d23ad5-2c8d-48ce-8089-3b95902a3632	opg	2026-11-11 12:29:38.64328+00	1381	0	2026-10-28 06:40:32+00	2026-11-10 16:53:49+00	\N
 341	a9d23ad5-2c8d-48ce-8089-3b95902a3632	invoice_inbound	2026-11-11 12:30:12.734747+00	108	0	2026-10-08 00:00:00+00	2026-11-11 00:00:00+00	\N
 342	a9d23ad5-2c8d-48ce-8089-3b95902a3632	invoice_outbound	2026-11-11 12:30:12.734747+00	0	0	2026-10-08 00:00:00+00	2026-11-11 00:00:00+00	\N
@@ -25498,6 +25620,8 @@ COPY public.sync_runs (id, company_id, source, run_at, items_found, items_failed
 439	a9d23ad5-2c8d-48ce-8089-3b95902a3632	invoice_inbound	2026-12-13 19:46:48.142528+00	111	0	2026-11-09 00:00:00+00	2026-12-13 00:00:00+00	\N
 440	a9d23ad5-2c8d-48ce-8089-3b95902a3632	invoice_outbound	2026-12-13 19:46:48.142528+00	4	0	2026-11-09 00:00:00+00	2026-12-13 00:00:00+00	\N
 444	a9d23ad5-2c8d-48ce-8089-3b95902a3632	opg	2026-12-16 00:57:05.011675+00	1209	0	2026-12-01 07:39:25+00	2026-12-15 16:41:48+00	\N
+448	a9d23ad5-2c8d-48ce-8089-3b95902a3632	invoice_inbound	2026-12-16 15:51:35.450515+00	116	0	2026-11-12 00:00:00+00	2026-12-16 00:00:00+00	\N
+449	a9d23ad5-2c8d-48ce-8089-3b95902a3632	invoice_outbound	2026-12-16 15:51:35.450515+00	5	0	2026-11-12 00:00:00+00	2026-12-16 00:00:00+00	\N
 345	a9d23ad5-2c8d-48ce-8089-3b95902a3632	opg	2026-11-12 13:34:06.320196+00	1401	0	2026-10-29 06:13:52+00	2026-11-11 16:46:46+00	\N
 346	a9d23ad5-2c8d-48ce-8089-3b95902a3632	invoice_inbound	2026-11-12 13:34:50.320151+00	103	0	2026-10-09 00:00:00+00	2026-11-12 00:00:00+00	\N
 347	a9d23ad5-2c8d-48ce-8089-3b95902a3632	invoice_outbound	2026-11-12 13:34:50.320151+00	0	0	2026-10-09 00:00:00+00	2026-11-12 00:00:00+00	\N
@@ -25578,28 +25702,28 @@ COPY public.sync_runs (id, company_id, source, run_at, items_found, items_failed
 -- Name: invoice_line_items_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.invoice_line_items_id_seq', 27106, true);
+SELECT pg_catalog.setval('public.invoice_line_items_id_seq', 28053, true);
 
 
 --
 -- Name: invoice_vat_lines_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.invoice_vat_lines_id_seq', 13969, true);
+SELECT pg_catalog.setval('public.invoice_vat_lines_id_seq', 14090, true);
 
 
 --
 -- Name: opg_receipt_items_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.opg_receipt_items_id_seq', 147925, true);
+SELECT pg_catalog.setval('public.opg_receipt_items_id_seq', 149177, true);
 
 
 --
 -- Name: sync_runs_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.sync_runs_id_seq', 446, true);
+SELECT pg_catalog.setval('public.sync_runs_id_seq', 449, true);
 
 
 --
@@ -26614,5 +26738,5 @@ ALTER TABLE public.sync_runs ENABLE ROW LEVEL SECURITY;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict tGcGlAI6ul5jZO4DAJMQ5stN2UOWMqHDMNcFl0EP9BtWetJ2a7ANIdww4v6JUfK
+\unrestrict acSIb95ET4J2I6diAddFoYf79mMGBYGeHCFFfZNVkCEEj4UpOdUFTWqKhfHH153
 
